@@ -8,7 +8,7 @@ if ( !empty( $comments_by_type['comment'] ) ) :
 <section id="comments-list" class="comments">
 <h2 class="comments-title"><?php comments_number(); ?></h2>
 <?php if ( get_comment_pages_count() > 1 ) : ?>
-<nav id="comments-nav-above" class="comments-navigation" role="navigation" aria-label="<?php esc_attr_e( 'Comments Navigation', 'blankslate' ); ?>">
+<nav id="comments-nav-above" class="comments-navigation" role="navigation" aria-label="<?php esc_attr_e( 'Comments Navigation', 'pbt' ); ?>">
 <div class="paginated-comments-links"><?php paginate_comments_links(); ?></div>
 </nav>
 <?php endif; ?>
@@ -16,7 +16,7 @@ if ( !empty( $comments_by_type['comment'] ) ) :
 <?php wp_list_comments( 'type=comment' ); ?>
 </ul>
 <?php if ( get_comment_pages_count() > 1 ) : ?>
-<nav id="comments-nav-below" class="comments-navigation" role="navigation" aria-label="<?php esc_attr_e( 'Comments Navigation', 'blankslate' ); ?>">
+<nav id="comments-nav-below" class="comments-navigation" role="navigation" aria-label="<?php esc_attr_e( 'Comments Navigation', 'pbt' ); ?>">
 <div class="paginated-comments-links"><?php paginate_comments_links(); ?></div>
 </nav>
 <?php endif; ?>
@@ -27,7 +27,7 @@ if ( !empty( $comments_by_type['pings'] ) ) :
 $ping_count = count( $comments_by_type['pings'] );
 ?>
 <section id="trackbacks-list" class="comments">
-<h2 class="comments-title"><?php echo '<span class="ping-count">' . esc_html( $ping_count ) . '</span> ' . esc_html( _nx( 'Trackback or Pingback', 'Trackbacks and Pingbacks', $ping_count, 'comments count', 'blankslate' ) ); ?></h2>
+<h2 class="comments-title"><?php echo '<span class="ping-count">' . esc_html( $ping_count ) . '</span> ' . esc_html( _nx( 'Trackback or Pingback', 'Trackbacks and Pingbacks', $ping_count, 'comments count', 'pbt' ) ); ?></h2>
 <ul>
 <?php wp_list_comments( 'type=pings&callback=blankslate_custom_pings' ); ?>
 </ul>

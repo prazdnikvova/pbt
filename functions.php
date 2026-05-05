@@ -1,7 +1,7 @@
 <?php
 add_action( 'after_setup_theme', 'blankslate_setup' );
 function blankslate_setup() {
-load_theme_textdomain( 'blankslate', get_template_directory() . '/languages' );
+load_theme_textdomain( 'pbt', get_template_directory() . '/languages' );
 add_theme_support( 'title-tag' );
 add_theme_support( 'automatic-feed-links' );
 add_theme_support( 'post-thumbnails' );
@@ -18,23 +18,7 @@ global $content_width;
 if ( !isset( $content_width ) ) {
 $content_width = 1920;
 }
-register_nav_menus( array( 'main-menu' => esc_html__( 'Main Menu', 'blankslate' ) ) );
-}
-add_action( 'admin_notices', 'blankslate_notice' );
-function blankslate_notice() {
-$user_id = get_current_user_id();
-if ( !$user_id || !current_user_can( 'manage_options' ) || get_user_meta( $user_id, 'blankslate_notice_dismissed_2026', true ) ) {
-return;
-}
-$dismiss_url = add_query_arg( array( 'blankslate_dismiss' => '1', 'blankslate_nonce' => wp_create_nonce( 'blankslate_dismiss_notice' ) ), admin_url() );
-echo '<div class="notice notice-info"><p><a href="' . esc_url( $dismiss_url ) . '" class="alignright" style="text-decoration:none"><big>' . esc_html__( '×', 'blankslate' ) . '</big></a><big><strong>' . esc_html__( '📝 Thank you for using BlankSlate!', 'blankslate' ) . '</strong></big><p>' . esc_html__( 'Powering over 10k websites! Buy me a sandwich! 🥪', 'blankslate' ) . '</p><a href="https://github.com/webguyio/blankslate/issues/57" class="button-primary" target="_blank" rel="noopener noreferrer"><strong>' . esc_html__( 'How do you use BlankSlate?', 'blankslate' ) . '</strong></a> <a href="https://opencollective.com/blankslate" class="button-primary" style="background-color:green;border-color:green" target="_blank" rel="noopener noreferrer"><strong>' . esc_html__( 'Donate', 'blankslate' ) . '</strong></a> <a href="https://wordpress.org/support/theme/blankslate/reviews/#new-post" class="button-primary" style="background-color:purple;border-color:purple" target="_blank" rel="noopener noreferrer"><strong>' . esc_html__( 'Review', 'blankslate' ) . '</strong></a> <a href="https://github.com/webguyio/blankslate/issues" class="button-primary" style="background-color:orange;border-color:orange" target="_blank" rel="noopener noreferrer"><strong>' . esc_html__( 'Support', 'blankslate' ) . '</strong></a></p></div>';
-}
-add_action( 'admin_init', 'blankslate_notice_dismissed' );
-function blankslate_notice_dismissed() {
-$user_id = get_current_user_id();
-if ( isset( $_GET['blankslate_dismiss'], $_GET['blankslate_nonce'] ) && wp_verify_nonce( $_GET['blankslate_nonce'], 'blankslate_dismiss_notice' ) && current_user_can( 'manage_options' ) ) {
-add_user_meta( $user_id, 'blankslate_notice_dismissed_2026', 'true', true );
-}
+register_nav_menus( array( 'main-menu' => esc_html__( 'Main Menu', 'pbt' ) ) );
 }
 add_action( 'wp_enqueue_scripts', 'blankslate_enqueue' );
 function blankslate_enqueue() {
@@ -118,14 +102,14 @@ do_action( 'wp_body_open' );
 add_filter( 'the_content_more_link', 'blankslate_read_more_link' );
 function blankslate_read_more_link() {
 if ( !is_admin() ) {
-return ' <a href="' . esc_url( get_permalink() ) . '" class="more-link">' . sprintf( __( '...%s', 'blankslate' ), '<span class="screen-reader-text">  ' . esc_html( get_the_title() ) . '</span>' ) . '</a>';
+return ' <a href="' . esc_url( get_permalink() ) . '" class="more-link">' . sprintf( __( '...%s', 'pbt' ), '<span class="screen-reader-text">  ' . esc_html( get_the_title() ) . '</span>' ) . '</a>';
 }
 }
 add_filter( 'excerpt_more', 'blankslate_excerpt_read_more_link' );
 function blankslate_excerpt_read_more_link( $more ) {
 if ( !is_admin() ) {
 global $post;
-return ' <a href="' . esc_url( get_permalink( $post->ID ) ) . '" class="more-link">' . sprintf( __( '...%s', 'blankslate' ), '<span class="screen-reader-text">  ' . esc_html( get_the_title() ) . '</span>' ) . '</a>';
+return ' <a href="' . esc_url( get_permalink( $post->ID ) ) . '" class="more-link">' . sprintf( __( '...%s', 'pbt' ), '<span class="screen-reader-text">  ' . esc_html( get_the_title() ) . '</span>' ) . '</a>';
 }
 }
 add_filter( 'big_image_size_threshold', '__return_false' );
@@ -139,7 +123,7 @@ return $sizes;
 add_action( 'widgets_init', 'blankslate_widgets_init' );
 function blankslate_widgets_init() {
 register_sidebar( array(
-'name' => esc_html__( 'Sidebar Widget Area', 'blankslate' ),
+'name' => esc_html__( 'Sidebar Widget Area', 'pbt' ),
 'id' => 'primary-widget-area',
 'before_widget' => '<li id="%1$s" class="widget-container %2$s">',
 'after_widget' => '</li>',
@@ -204,19 +188,3 @@ add_action( 'wp_enqueue_scripts', 'wgl_child_scripts' );
 
 require_once get_template_directory() . '/blocks/acf-blocks.php';
 require_once get_template_directory() . '/breadcrumbs.php';
-
-add_filter( 'ai1wm_http_export_timeout', fn() => 300 );
-add_filter( 'ai1wm_http_import_timeout', fn() => 300 );
-add_filter( 'ai1wm_completed_timeout',   fn() => 300 );
-
-register_shutdown_function( function () {
-    $e = error_get_last();
-    if ( $e && in_array( $e['type'], array( E_ERROR, E_PARSE, E_COMPILE_ERROR, E_CORE_ERROR ), true ) ) {
-        update_option( 'pbt_last_fatal', $e, false );
-    }
-} );
-add_action( 'admin_notices', function () {
-    if ( ! current_user_can('manage_options') || ! isset($_GET['ai1wm_show_log']) ) return;
-    echo '<div class="notice notice-error"><pre style="white-space:pre-wrap;max-height:460px;overflow:auto">'
-       . esc_html( print_r( get_option('pbt_last_fatal'), true ) ) . '</pre></div>';
-});

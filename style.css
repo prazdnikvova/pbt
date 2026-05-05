@@ -1,20 +1,18 @@
 /*
-Theme Name: BlankSlate
-Theme URI: https://opencollective.com/blankslate
-Author: Web Guy
-Author URI: https://opencollective.com/blankslate#section-contributors
-Description: Donate: https://opencollective.com/blankslate. Learn: https://blankslate.me/. BlankSlate is the definitive WordPress boilerplate starter theme. I've carefully constructed the most clean and minimalist theme possible for designers and developers to use as a base to build websites for clients or to build completely custom themes from scratch. Clean, simple, unstyled, semi-minified, unformatted, and valid code, SEO-friendly, jQuery-enabled, no programmer comments, standardized and as white label as possible, and most importantly, the CSS is reset for cross-browser-compatability, with no intrusive visual CSS styles added whatsoever. A perfect skeleton theme. For support and suggestions, go to: https://github.com/webguyio/blankslate/issues. Thank you.
-Tags: accessibility-ready, one-column, two-columns, custom-menu, featured-images, microformats, sticky-post, threaded-comments, translation-ready
-Version: 2026
-Requires at least: 5.2
-Tested up to: 6.8
-Requires PHP: 7.4
+Theme Name: PBT
+Theme URI: https://github.com/prazdnikvova/pbt
+Author: Volodymyr Prazdnikov
+Author URI: https://www.linkedin.com/in/volodymyr-prazdnikov-2516451ab/
+Description: Кастомна тема для pbt.com.ua — системи дозування та IoT-рішення для пралень. Побудована на базі BlankSlate, з ACF Pro та кастомними типами записів (products, additional-product).
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 7.0
+Requires PHP: 8.0
 License: GNU General Public License v3 or Later
 License URI: https://www.gnu.org/licenses/gpl.html
-Text Domain: blankslate
+Text Domain: pbt
 
-BlankSlate WordPress Theme 2011-2026
-BlankSlate is distributed under the terms of the GNU GPL
+PBT theme for pbt.com.ua. Based on BlankSlate (GNU GPL).
 */
 
 @import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
