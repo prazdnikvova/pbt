@@ -1,12 +1,7 @@
-document.addEventListener('DOMContentLoaded', () => {
-    if (typeof Swiper === 'undefined') return;
-
-    const galleries = document.querySelectorAll('.js-product-gallery');
-
-    galleries.forEach((gallery) => {
-      initProductGallery(gallery);
-    });
-});
+/**
+ * Галерея товару: Swiper (основний слайдер + мініатюри) і GLightbox
+ * (блок product-hero-details). Залежить від swiper-bundle і glightbox.
+ */
 function initProductGallery(gallery) {
     const mainEl = gallery.querySelector('.product-gallery__main');
     const thumbsEl = gallery.querySelector('.product-gallery__thumbs');
@@ -52,7 +47,6 @@ function initProductGallery(gallery) {
       },
     });
 }
-
 
 document.addEventListener('DOMContentLoaded', () => {
   if (typeof Swiper !== 'undefined') {

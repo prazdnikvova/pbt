@@ -59,6 +59,7 @@ add_action('acf/init', function () {
      'keywords'    => ['text'],
      'category'    => 'text',
      'template'    => '/blocks/text/seo-text.php',
+     'assets'      => ['pbt-seo-text'],
    ],
    [
      'name'        => 'text',
@@ -239,6 +240,7 @@ add_action('acf/init', function () {
      'keywords'    => ['text', 'banner'],
      'category'    => 'tabs',
      'template'    => '/blocks/tabs/faq-contakt.php',
+     'assets'      => ['pbt-faq'],
    ],
    [
      'name'        => 'vertical-tabs',
@@ -248,6 +250,7 @@ add_action('acf/init', function () {
      'keywords'    => ['text', 'banner'],
      'category'    => 'tabs',
      'template'    => '/blocks/tabs/vertical-tabs.php',
+     'assets'      => ['pbt-ecosystem'],
    ],
    [
      'name'        => 'comparison-table',
@@ -257,6 +260,7 @@ add_action('acf/init', function () {
      'keywords'    => ['text', 'table'],
      'category'    => 'tabs',
      'template'    => '/blocks/tabs/comparison-table.php',
+     'assets'      => ['pbt-plans-table'],
    ],
    [
      'name'        => 'quiz',
@@ -266,6 +270,7 @@ add_action('acf/init', function () {
      'keywords'    => ['text', 'table'],
      'category'    => 'tabs',
      'template'    => '/blocks/tabs/quiz.php',
+     'assets'      => ['pbt-quiz'],
    ],
    [
      'name'        => 'product-hero-details',
@@ -275,6 +280,7 @@ add_action('acf/init', function () {
      'keywords'    => ['product', 'banner'],
      'category'    => 'banners',
      'template'    => '/blocks/banners/product-hero-details.php',
+     'assets'      => ['pbt-slider', 'pbt-swiper', 'pbt-glightbox'],
    ],
    [
      'name'        => 'cta-banner',
@@ -365,11 +371,12 @@ add_action('acf/init', function () {
      'keywords'    => ['text', 'image'],
      'category'    => 'banners',
      'template'    => '/blocks/banners/home-hero.php',
+     'assets'      => ['pbt-home-hero'],
    ],
  ];
 
  foreach ($blocks as $b) {
-  acf_register_block_type([
+  $args = [
     'name'            => $b['name'],
     'title'           => $b['title'],
     'description'     => $b['description'],
@@ -379,7 +386,25 @@ add_action('acf/init', function () {
     'mode'            => 'preview',
     'supports'        => $default_supports,
     'render_template' => get_template_directory() . ($b['template'] ?? ''),
-  ]);
+  ];
+
+  // Асети блока: підключаються лише на сторінках, де блок реально присутній.
+  // Хендли реєструються в pbt_register_assets() (functions.php).
+  if (!empty($b['assets'])) {
+    $asset_handles = $b['assets'];
+    $args['enqueue_assets'] = function () use ($asset_handles) {
+      foreach ($asset_handles as $handle) {
+        if (wp_script_is($handle, 'registered')) {
+          wp_enqueue_script($handle);
+        }
+        if (wp_style_is($handle, 'registered')) {
+          wp_enqueue_style($handle);
+        }
+      }
+    };
+  }
+
+  acf_register_block_type($args);
 }
 
 });

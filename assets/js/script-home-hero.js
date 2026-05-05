@@ -1,19 +1,12 @@
-document.addEventListener('DOMContentLoaded', function () {
-  const btn = document.querySelector('.read-more-btn');
-  const container = document.querySelector('.seo-text-container');
-
-  if (!btn || !container) return;
-
-  btn.addEventListener('click', function () {
-    const isExpanded = container.classList.toggle('expanded');
-
-    btn.textContent = isExpanded ? 'Згорнути' : 'Читати більше';
-    btn.setAttribute('aria-expanded', isExpanded);
-  });
-});
-
+/**
+ * Hero головної: пауза анімації промо-бейджа при ховері/фокусі
+ * та повага до prefers-reduced-motion (блок home-hero).
+ */
 document.addEventListener('DOMContentLoaded', function () {
   const promoLinks = document.querySelectorAll('.laundry-systems-hero__promo');
+
+  if (!promoLinks.length) return;
+
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   function updateMotionPreference() {

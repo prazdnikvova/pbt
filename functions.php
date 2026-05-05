@@ -22,8 +22,7 @@ register_nav_menus( array( 'main-menu' => esc_html__( 'Main Menu', 'pbt' ) ) );
 }
 add_action( 'wp_enqueue_scripts', 'blankslate_enqueue' );
 function blankslate_enqueue() {
-wp_enqueue_style( 'blankslate-style', get_stylesheet_uri() );
-wp_enqueue_script( 'jquery' );
+wp_enqueue_style( 'blankslate-style', get_stylesheet_uri(), array(), pbt_asset_version( '/style.css' ) );
 }
 add_action( 'wp_footer', 'blankslate_footer' );
 function blankslate_footer() {
@@ -160,31 +159,65 @@ return $count;
 }
 }
 
-function wgl_child_scripts() {
-	$directory_url = get_stylesheet_directory_uri();
-  //	wp_enqueue_style( 'wgl-parent-style', get_stylesheet_directory_uri(). '/style.css' );
-
-	//wp_enqueue_style( 'form-order-style', get_stylesheet_directory_uri(). '/form-order/style.css',	[],	'1.0.1');
-	//wp_enqueue_script( 'form-order-script', get_stylesheet_directory_uri(). '/form-order/script.js' );
-
-	wp_enqueue_style('swiper-css',	$directory_url . '/assets/swiper/swiper-bundle.min.css',	[],	'1.0.1');
-	wp_enqueue_script( 'swiper-js', $directory_url. '/assets/swiper/swiper-bundle.min.js' );
-	wp_enqueue_style('glightbox-css',	$directory_url . '/assets/glightbox/glightbox.min.css',	[],	'1.0.1');
-	wp_enqueue_script( 'glightbox-js', $directory_url. '/assets/glightbox/glightbox.min.js' );
-
-	wp_enqueue_script( 'script-js', $directory_url. '/assets/js/script.js' );
-	wp_enqueue_script( 'script-head-footer-form-js', $directory_url. '/assets/js/script-head-footer-form.js' );
-	wp_enqueue_script( 'script-slider', $directory_url. '/assets/js/script-slider.js' );
-	wp_enqueue_script( 'script-page', $directory_url. '/assets/js/script-page.js' );
-
-	wp_enqueue_style('style-new',	$directory_url . '/assets/css/style.css',	[],	'1.0.1');
-	wp_enqueue_style('style-head-footer-form',	$directory_url . '/assets/css/style-head-footer-form.css',	[],	'1.0.1');
-	wp_enqueue_style('style-page',	$directory_url . '/assets/css/style-page.css',	[],	'1.0.1');
-	wp_enqueue_style('style-all',	$directory_url . '/assets/css/style-all.css',	[],	'1.0.1');
-
-
+/**
+ * Версія асета з mtime файлу — правка файлу автоматично пробиває кеш браузера.
+ */
+function pbt_asset_version( $relative_path ) {
+	$file = get_template_directory() . $relative_path;
+	return file_exists( $file ) ? (string) filemtime( $file ) : null;
 }
-add_action( 'wp_enqueue_scripts', 'wgl_child_scripts' );
+
+/**
+ * Реєстрація всіх скриптів/стилів теми (на init — доступно і фронту, і редактору).
+ * Скрипти блоків НЕ підключаються тут — їх вмикає сам блок через enqueue_assets
+ * (див. blocks/acf-blocks.php), тож на сторінку їде лише те, що на ній реально є.
+ */
+function pbt_register_assets() {
+	$dir    = get_template_directory_uri();
+	$footer = array( 'in_footer' => true, 'strategy' => 'defer' );
+
+	// Вендори (тільки для галереї товару)
+	wp_register_style( 'pbt-swiper', $dir . '/assets/swiper/swiper-bundle.min.css', array(), pbt_asset_version( '/assets/swiper/swiper-bundle.min.css' ) );
+	wp_register_script( 'pbt-swiper', $dir . '/assets/swiper/swiper-bundle.min.js', array(), pbt_asset_version( '/assets/swiper/swiper-bundle.min.js' ), $footer );
+	wp_register_style( 'pbt-glightbox', $dir . '/assets/glightbox/glightbox.min.css', array(), pbt_asset_version( '/assets/glightbox/glightbox.min.css' ) );
+	wp_register_script( 'pbt-glightbox', $dir . '/assets/glightbox/glightbox.min.js', array(), pbt_asset_version( '/assets/glightbox/glightbox.min.js' ), $footer );
+
+	// Глобальні скрипти
+	wp_register_script( 'pbt-layout', $dir . '/assets/js/script-layout.js', array(), pbt_asset_version( '/assets/js/script-layout.js' ), $footer );
+	wp_register_script( 'pbt-tracking', $dir . '/assets/js/script-tracking.js', array(), pbt_asset_version( '/assets/js/script-tracking.js' ), $footer );
+
+	// Скрипти блоків (вмикаються блоками)
+	wp_register_script( 'pbt-slider', $dir . '/assets/js/script-slider.js', array( 'pbt-swiper', 'pbt-glightbox' ), pbt_asset_version( '/assets/js/script-slider.js' ), $footer );
+	wp_register_script( 'pbt-quiz', $dir . '/assets/js/script-quiz.js', array(), pbt_asset_version( '/assets/js/script-quiz.js' ), $footer );
+	wp_register_script( 'pbt-faq', $dir . '/assets/js/script-faq.js', array( 'pbt-layout' ), pbt_asset_version( '/assets/js/script-faq.js' ), $footer );
+	wp_register_script( 'pbt-seo-text', $dir . '/assets/js/script-seo-text.js', array(), pbt_asset_version( '/assets/js/script-seo-text.js' ), $footer );
+	wp_register_script( 'pbt-home-hero', $dir . '/assets/js/script-home-hero.js', array(), pbt_asset_version( '/assets/js/script-home-hero.js' ), $footer );
+	wp_register_script( 'pbt-ecosystem', $dir . '/assets/js/script-ecosystem.js', array(), pbt_asset_version( '/assets/js/script-ecosystem.js' ), $footer );
+	wp_register_script( 'pbt-plans-table', $dir . '/assets/js/script-plans-table.js', array(), pbt_asset_version( '/assets/js/script-plans-table.js' ), $footer );
+}
+add_action( 'init', 'pbt_register_assets' );
+
+function pbt_enqueue_assets() {
+	$dir = get_template_directory_uri();
+
+	// Базові стилі (глобальні)
+	wp_enqueue_style( 'style-new', $dir . '/assets/css/style.css', array(), pbt_asset_version( '/assets/css/style.css' ) );
+	wp_enqueue_style( 'style-head-footer-form', $dir . '/assets/css/style-head-footer-form.css', array(), pbt_asset_version( '/assets/css/style-head-footer-form.css' ) );
+	wp_enqueue_style( 'style-page', $dir . '/assets/css/style-page.css', array(), pbt_asset_version( '/assets/css/style-page.css' ) );
+	wp_enqueue_style( 'style-all', $dir . '/assets/css/style-all.css', array(), pbt_asset_version( '/assets/css/style-all.css' ) );
+
+	// Стилі галереї — заздалегідь (у head) на сторінках товарів, щоб уникнути FOUC;
+	// на інших сторінках блок product-hero-details підключить їх сам (у footer).
+	if ( is_singular( array( 'products', 'additional-product' ) ) ) {
+		wp_enqueue_style( 'pbt-swiper' );
+		wp_enqueue_style( 'pbt-glightbox' );
+	}
+
+	// Глобальні скрипти
+	wp_enqueue_script( 'pbt-layout' );
+	wp_enqueue_script( 'pbt-tracking' );
+}
+add_action( 'wp_enqueue_scripts', 'pbt_enqueue_assets' );
 
 require_once get_template_directory() . '/blocks/acf-blocks.php';
 require_once get_template_directory() . '/breadcrumbs.php';
