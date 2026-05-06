@@ -1,0 +1,13 @@
+{
+  "name": "pbt-theme-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "smoke": "node js-smoke.mjs",
+    "recaptcha": "node recaptcha-delay.mjs",
+    "test": "node js-smoke.mjs && node recaptcha-delay.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0"
+  }
+}
