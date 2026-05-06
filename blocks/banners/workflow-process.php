@@ -27,7 +27,7 @@
         <figure class="workflow-process-card__media">
           <img
             class="workflow-process-card__image"
-            src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-21.png' ) ); ?>"
+            src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-21.webp' ) ); ?>"
             alt="Дозуюче обладнання CM2W"
             loading="lazy"
             width="620"
@@ -54,7 +54,7 @@
           <figure class="workflow-process-card__media">
             <img
               class="workflow-process-card__image"
-              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-22.png' ) ); ?>"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-22.webp' ) ); ?>"
               alt="Онлайн платформа CM2W"
               loading="lazy"
               width="420"
@@ -77,7 +77,7 @@
           <figure class="workflow-process-card__media">
             <img
               class="workflow-process-card__image"
-              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-23.png' ) ); ?>"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-23.webp' ) ); ?>"
               alt="Аналітика та звіти"
               loading="lazy"
               width="420"
@@ -102,7 +102,7 @@
         <figure class="workflow-process-card__media">
           <img
             class="workflow-process-card__image"
-            src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/05/image-fgr1112.png' ) ); ?>"
+            src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/05/image-fgr1112.webp' ) ); ?>"
             alt="Онлайн контроль через смартфон"
             loading="lazy"
             width="720"
