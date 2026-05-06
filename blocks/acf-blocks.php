@@ -414,3 +414,6 @@ add_action('acf/init', function () {
 }
 
 });
+
+// Групи полів блоків, зареєстровані через PHP (замість acf-json)
+require_once __DIR__ . '/fields/faq-contakt-fields.php';
