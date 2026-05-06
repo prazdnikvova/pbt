@@ -1,6 +1,6 @@
 /**
  * Глобальний layout-скрипт: мобільне меню, стан хедера, плавний скрол до якорів,
- * акордеон футера, текстовий блок «читати більше», попап консультації.
+ * акордеон футера, попап консультації.
  * Vanilla-порт колишніх інлайн-скриптів із footer.php (без jQuery).
  */
 (function () {
@@ -218,75 +218,6 @@
     });
   }
 
-  /* --- Текстовий блок з обмеженням висоти («Читати більше» / «Приховати») --- */
-
-  function initTextInfoBlocks() {
-    document.querySelectorAll('.text-info-block').forEach(function (block) {
-      var content = block.querySelector('.text-info-block__content');
-      var text = block.querySelector('.text-info-block__text');
-      var btn = block.querySelector('.text-info-block__btn');
-
-      if (!content || !text || !btn) return;
-
-      function getCollapsedHeight() {
-        var lineHeight = parseFloat(window.getComputedStyle(text).lineHeight) || 27;
-        var lines = window.innerWidth <= 767 ? 4 : 3;
-        return Math.round(lineHeight * lines);
-      }
-
-      function setInitialState() {
-        var collapsedHeight = getCollapsedHeight();
-        var fullHeight = text.scrollHeight;
-
-        if (fullHeight <= collapsedHeight + 4) {
-          text.style.maxHeight = 'none';
-          btn.style.display = 'none';
-          content.classList.remove('is-collapsed', 'is-open');
-          return;
-        }
-
-        content.classList.add('is-collapsed');
-        content.classList.remove('is-open');
-        text.style.transition = 'max-height 300ms ease';
-        text.style.maxHeight = collapsedHeight + 'px';
-        btn.textContent = 'Читати більше';
-        btn.style.display = '';
-      }
-
-      setInitialState();
-
-      btn.addEventListener('click', function (e) {
-        e.preventDefault();
-
-        var collapsedHeight = getCollapsedHeight();
-        var fullHeight = text.scrollHeight;
-
-        if (content.classList.contains('is-open')) {
-          content.classList.remove('is-open');
-          content.classList.add('is-collapsed');
-          text.style.maxHeight = collapsedHeight + 'px';
-          btn.textContent = 'Читати більше';
-        } else {
-          content.classList.remove('is-collapsed');
-          content.classList.add('is-open');
-          text.style.maxHeight = fullHeight + 'px';
-          btn.textContent = 'Приховати';
-        }
-      });
-
-      window.addEventListener('resize', function () {
-        var collapsedHeight = getCollapsedHeight();
-        var fullHeight = text.scrollHeight;
-
-        if (content.classList.contains('is-open')) {
-          text.style.maxHeight = fullHeight + 'px';
-        } else if (btn.style.display !== 'none') {
-          text.style.maxHeight = collapsedHeight + 'px';
-        }
-      });
-    });
-  }
-
   /* --- Попап консультації --- */
 
   function initContactPopup() {
@@ -352,7 +283,6 @@
   document.addEventListener('DOMContentLoaded', function () {
     initMenu();
     initFooterAccordion();
-    initTextInfoBlocks();
     initContactPopup();
   });
 })();
