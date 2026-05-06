@@ -3,7 +3,7 @@
     <div class="plans-comparison__scroll">
       <table class="plans-table">
         <caption class="visually-hidden" id="plans-comparison-title">
-          Порівняння тарифів платформи
+          <?php esc_html_e( 'Порівняння тарифів платформи', 'pbt' ); ?>
         </caption>
 
         <colgroup>
@@ -17,7 +17,7 @@
         <thead class="plans-table__head">
           <tr>
             <th scope="col" class="plans-table__head-cell plans-table__head-cell--feature">
-              Характеристики
+              <?php esc_html_e( 'Характеристики', 'pbt' ); ?>
             </th>
             <th scope="col" class="plans-table__head-cell">Test (Free trial)</th>
             <th scope="col" class="plans-table__head-cell">Basic</th>
@@ -36,7 +36,7 @@
                 aria-expanded="true"
                 aria-controls="plans-group-1"
               >
-                <span class="plans-table__section-title">Основні функції</span>
+                <span class="plans-table__section-title"><?php esc_html_e( 'Основні функції', 'pbt' ); ?></span>
                 <span class="plans-table__chevron" aria-hidden="true"></span>
               </button>
             </th>
@@ -54,77 +54,77 @@
                   </colgroup>
                   <tbody>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Кількість підключених пристроїв</th>
-                      <td>Безліміт</td>
-                      <td>До 50</td>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Кількість підключених пристроїв', 'pbt' ); ?></th>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'До 50', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Кількість користувачів</th>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Кількість користувачів', 'pbt' ); ?></th>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Кількість об'єктів</th>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Кількість об\'єктів', 'pbt' ); ?></th>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Кількість організацій</th>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
-                      <td>Безліміт</td>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Кількість організацій', 'pbt' ); ?></th>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Налаштування та функції додатка</th>
-                      <td><span class="plans-table__dot" aria-hidden="true"></span></td>
-                      <td><span class="plans-table__dot" aria-hidden="true"></span></td>
-                      <td><span class="plans-table__dot" aria-hidden="true"></span></td>
-                      <td><span class="plans-table__dot" aria-hidden="true"></span></td>
-                    </tr>
-                    <tr>
-                      <th scope="row" class="plans-table__feature">Сповіщення про тривоги</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Налаштування та функції додатка', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Стандартні звіти</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Сповіщення про тривоги', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Експорт стандартних звітів (PDF / Excel)</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Стандартні звіти', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Дашборди для локального телебачення</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Експорт стандартних звітів (PDF / Excel)', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Інтеграція датчиків рівня</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Дашборди для локального телебачення', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Інтеграція датчиків температури</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Інтеграція датчиків рівня', 'pbt' ); ?></th>
+                      <td><span class="plans-table__dot" aria-hidden="true"></span></td>
+                      <td><span class="plans-table__dot" aria-hidden="true"></span></td>
+                      <td><span class="plans-table__dot" aria-hidden="true"></span></td>
+                      <td><span class="plans-table__dot" aria-hidden="true"></span></td>
+                    </tr>
+                    <tr>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Інтеграція датчиків температури', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
@@ -145,7 +145,7 @@
                 aria-expanded="false"
                 aria-controls="plans-group-2"
               >
-                <span class="plans-table__section-title">Звітність</span>
+                <span class="plans-table__section-title"><?php esc_html_e( 'Звітність', 'pbt' ); ?></span>
                 <span class="plans-table__chevron" aria-hidden="true"></span>
               </button>
             </th>
@@ -163,35 +163,35 @@
                   </colgroup>
                   <tbody>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Пристрої та дашборди (включно з функцією спільного доступу)</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Пристрої та дашборди (включно з функцією спільного доступу)', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Звіти за розкладом</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Звіти за розкладом', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Звіт про ефективність обладнання</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Звіт про ефективність обладнання', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Звіт про активність користувачів</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Звіт про активність користувачів', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Загальний огляд</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Загальний огляд', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
@@ -212,7 +212,7 @@
                 aria-expanded="false"
                 aria-controls="plans-group-3"
               >
-                <span class="plans-table__section-title">Управління платформою</span>
+                <span class="plans-table__section-title"><?php esc_html_e( 'Управління платформою', 'pbt' ); ?></span>
                 <span class="plans-table__chevron" aria-hidden="true"></span>
               </button>
             </th>
@@ -230,21 +230,21 @@
                   </colgroup>
                   <tbody>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Групи користувачів</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Групи користувачів', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Ролі та права доступу</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Ролі та права доступу', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Історія налаштувань пристроїв</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Історія налаштувань пристроїв', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
@@ -265,7 +265,7 @@
                 aria-expanded="false"
                 aria-controls="plans-group-4"
               >
-                <span class="plans-table__section-title">Дані</span>
+                <span class="plans-table__section-title"><?php esc_html_e( 'Дані', 'pbt' ); ?></span>
                 <span class="plans-table__chevron" aria-hidden="true"></span>
               </button>
             </th>
@@ -283,14 +283,14 @@
                   </colgroup>
                   <tbody>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Зберігання даних</th>
-                      <td>3 місяці</td>
-                      <td>1 рік</td>
-                      <td>3 роки</td>
-                      <td>Безліміт</td>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Зберігання даних', 'pbt' ); ?></th>
+                      <td><?php esc_html_e( '3 місяці', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( '1 рік', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( '3 роки', 'pbt' ); ?></td>
+                      <td><?php esc_html_e( 'Безліміт', 'pbt' ); ?></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Експорт необроблених даних</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Експорт необроблених даних', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
@@ -329,28 +329,28 @@
                   </colgroup>
                   <tbody>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Для програмної платформи</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Для програмної платформи', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Для апаратного забезпечення</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Для апаратного забезпечення', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Хостинг платформи під власним доменом</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Хостинг платформи під власним доменом', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Для друкованих плат (електроніка)</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Для друкованих плат (електроніка)', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
@@ -372,8 +372,8 @@
                 aria-controls="plans-group-6"
               >
                 <span class="plans-table__section-title">
-                  Можливості індивідуальної розробки
-                  <span class="plans-table__section-note">(за додатковою домовленістю)</span>
+                  <?php esc_html_e( 'Можливості індивідуальної розробки', 'pbt' ); ?>
+                  <span class="plans-table__section-note"><?php esc_html_e( '(за додатковою домовленістю)', 'pbt' ); ?></span>
                 </span>
                 <span class="plans-table__chevron" aria-hidden="true"></span>
               </button>
@@ -392,49 +392,49 @@
                   </colgroup>
                   <tbody>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Доступ до документації щодо API CM2W</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Доступ до документації щодо API CM2W', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Індивідуальна інтеграція з ERP-системами</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Індивідуальна інтеграція з ERP-системами', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Інфраструктура виділених серверів</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Інфраструктура виділених серверів', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Інструмент штучного інтелекту (у розробці)</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Інструмент штучного інтелекту (у розробці)', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Інструмент бізнес-аналітики (у розробці)</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Інструмент бізнес-аналітики (у розробці)', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Розробка програмного забезпечення та функцій на замовлення</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Розробка програмного забезпечення та функцій на замовлення', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot" aria-hidden="true"></span></td>
                     </tr>
                     <tr>
-                      <th scope="row" class="plans-table__feature">Розробка друкованих плат</th>
+                      <th scope="row" class="plans-table__feature"><?php esc_html_e( 'Розробка друкованих плат', 'pbt' ); ?></th>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>
                       <td><span class="plans-table__dot plans-table__dot--off" aria-hidden="true"></span></td>

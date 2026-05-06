@@ -28,8 +28,7 @@ $title_id = 'seo-title-' . $uid;
             aria-expanded="false"
             aria-controls="<?php echo esc_attr($text_id); ?>"
           >
-            Читати більше
-          </button>
+            <?php esc_html_e( 'Читати більше', 'pbt' ); ?>          </button>
         </div>
       <?php endif; ?>
 

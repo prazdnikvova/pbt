@@ -2,13 +2,10 @@
   <div class="container">
     <div class="pricing__head">
       <h3 class="pricing__title h2">
-        Оберіть пакет доступу,<br>
-        який підходить вашому бізнесу
-      </h3>
+        <?php esc_html_e( 'Оберіть пакет доступу,', 'pbt' ); ?><br>        <?php esc_html_e( 'який підходить вашому бізнесу', 'pbt' ); ?>      </h3>
 
       <p class="pricing__subtitle">
-        Ми пропонуємо гнучкі пакети впровадження залежно від масштабу об’єкта, рівня автоматизації та потреб у контролі й аналітиці.
-      </p>
+        <?php esc_html_e( 'Ми пропонуємо гнучкі пакети впровадження залежно від масштабу об’єкта, рівня автоматизації та потреб у контролі й аналітиці.', 'pbt' ); ?>      </p>
     </div>
 
     <div class="pricing__grid">
@@ -16,36 +13,35 @@
         <div class="pricing-card__top">
           <div class="pricing-card__name">Test (Free Trial)</div>
           <p class="pricing-card__desc">
-            Для швидкого старту та оцінки платформи
-          </p>
+            <?php esc_html_e( 'Для швидкого старту та оцінки платформи', 'pbt' ); ?>          </p>
         </div>
 
         <div class="pricing-card__stats">
           <div class="pricing-stat">
             <div class="pricing-stat__value">∞</div>
-            <div class="pricing-stat__label">Пристрої</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Пристрої', 'pbt' ); ?></div>
           </div>
 
           <div class="pricing-stat">
             <div class="pricing-stat__value">1</div>
-            <div class="pricing-stat__label">Організації</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Організації', 'pbt' ); ?></div>
           </div>
 
           <div class="pricing-stat">
-            <div class="pricing-stat__value">3 міс</div>
-            <div class="pricing-stat__label">Зберігання даних</div>
+            <div class="pricing-stat__value"><?php esc_html_e( '3 міс', 'pbt' ); ?></div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Зберігання даних', 'pbt' ); ?></div>
           </div>
         </div>
 
         <ul class="pricing-card__list">
-          <li>Безкоштовно до 3 місяців</li>
-          <li>Базовий моніторинг і сповіщення</li>
-          <li>Стандартні звіти</li>
-          <li>Доступ до API</li>
+          <li><?php esc_html_e( 'Безкоштовно до 3 місяців', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Базовий моніторинг і сповіщення', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Стандартні звіти', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Доступ до API', 'pbt' ); ?></li>
         </ul>
 
         <div class="pricing-card__actions">
-          <a href="#" class="pricing-card__btn pricing-card__btn--primary popup-form-open">Замовити</a>
+          <a href="#" class="pricing-card__btn pricing-card__btn--primary popup-form-open"><?php esc_html_e( 'Замовити', 'pbt' ); ?></a>
         </div>
       </article>
 
@@ -53,36 +49,35 @@
         <div class="pricing-card__top">
           <div class="pricing-card__name">Basic</div>
           <p class="pricing-card__desc">
-            Для малих команд та пілотних проєктів
-          </p>
+            <?php esc_html_e( 'Для малих команд та пілотних проєктів', 'pbt' ); ?>          </p>
         </div>
 
         <div class="pricing-card__stats">
           <div class="pricing-stat">
             <div class="pricing-stat__value">50</div>
-            <div class="pricing-stat__label">Пристрої</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Пристрої', 'pbt' ); ?></div>
           </div>
 
           <div class="pricing-stat">
             <div class="pricing-stat__value">5</div>
-            <div class="pricing-stat__label">Організацій</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Організацій', 'pbt' ); ?></div>
           </div>
 
           <div class="pricing-stat">
-            <div class="pricing-stat__value">1 р</div>
-            <div class="pricing-stat__label">Зберігання даних</div>
+            <div class="pricing-stat__value"><?php esc_html_e( '1 р', 'pbt' ); ?></div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Зберігання даних', 'pbt' ); ?></div>
           </div>
         </div>
 
         <ul class="pricing-card__list">
-          <li>Базовий функціонал і стандартні звіти</li>
-          <li>Сповіщення та дашборди</li>
-          <li>Доступ до API</li>
-          <li>Без розширеної аналітики та керування ролями</li>
+          <li><?php esc_html_e( 'Базовий функціонал і стандартні звіти', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Сповіщення та дашборди', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Доступ до API', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Без розширеної аналітики та керування ролями', 'pbt' ); ?></li>
         </ul>
 
         <div class="pricing-card__actions">
-          <a href="#" class="pricing-card__btn pricing-card__btn--primary popup-form-open">Замовити</a>
+          <a href="#" class="pricing-card__btn pricing-card__btn--primary popup-form-open"><?php esc_html_e( 'Замовити', 'pbt' ); ?></a>
         </div>
       </article>
 
@@ -90,40 +85,39 @@
         <div class="pricing-card__top">
           <div class="pricing-card__row">
             <div class="pricing-card__name">Pro</div>
-            <span class="pricing-card__badge">Популярний</span>
+            <span class="pricing-card__badge"><?php esc_html_e( 'Популярний', 'pbt' ); ?></span>
           </div>
 
           <p class="pricing-card__desc">
-            Для зростаючого бізнесу та операційного контролю
-          </p>
+            <?php esc_html_e( 'Для зростаючого бізнесу та операційного контролю', 'pbt' ); ?>          </p>
         </div>
 
         <div class="pricing-card__stats">
           <div class="pricing-stat">
             <div class="pricing-stat__value">∞</div>
-            <div class="pricing-stat__label">Пристрої</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Пристрої', 'pbt' ); ?></div>
           </div>
 
           <div class="pricing-stat">
             <div class="pricing-stat__value">∞</div>
-            <div class="pricing-stat__label">Організації</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Організації', 'pbt' ); ?></div>
           </div>
 
           <div class="pricing-stat">
-            <div class="pricing-stat__value">3 р</div>
-            <div class="pricing-stat__label">Зберігання даних</div>
+            <div class="pricing-stat__value"><?php esc_html_e( '3 р', 'pbt' ); ?></div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Зберігання даних', 'pbt' ); ?></div>
           </div>
         </div>
 
         <ul class="pricing-card__list">
-          <li>Розширений функціонал</li>
-          <li>Ролі та права доступу користувачів</li>
-          <li>Аналітична ефективність та актинні повідомлення</li>
-          <li>White-label (ПЗ та обладнання)</li>
+          <li><?php esc_html_e( 'Розширений функціонал', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Ролі та права доступу користувачів', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Аналітична ефективність та актинні повідомлення', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'White-label (ПЗ та обладнання)', 'pbt' ); ?></li>
         </ul>
 
         <div class="pricing-card__actions">
-          <a href="#" class="pricing-card__btn pricing-card__btn--primary popup-form-open">Замовити</a>
+          <a href="#" class="pricing-card__btn pricing-card__btn--primary popup-form-open"><?php esc_html_e( 'Замовити', 'pbt' ); ?></a>
         </div>
       </article>
 
@@ -131,36 +125,35 @@
         <div class="pricing-card__top">
           <div class="pricing-card__name">Enterprise</div>
           <p class="pricing-card__desc">
-            Для масштабних рішень та кастомної інфраструктури
-          </p>
+            <?php esc_html_e( 'Для масштабних рішень та кастомної інфраструктури', 'pbt' ); ?>          </p>
         </div>
 
         <div class="pricing-card__stats">
           <div class="pricing-stat">
             <div class="pricing-stat__value">∞</div>
-            <div class="pricing-stat__label">Пристрої</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Пристрої', 'pbt' ); ?></div>
           </div>
 
           <div class="pricing-stat">
             <div class="pricing-stat__value">∞</div>
-            <div class="pricing-stat__label">Організації</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Організації', 'pbt' ); ?></div>
           </div>
 
           <div class="pricing-stat">
             <div class="pricing-stat__value">∞</div>
-            <div class="pricing-stat__label">Зберігання даних</div>
+            <div class="pricing-stat__label"><?php esc_html_e( 'Зберігання даних', 'pbt' ); ?></div>
           </div>
         </div>
 
         <ul class="pricing-card__list">
-          <li>Усе з пакету Pro</li>
-          <li>Повний white-label (домен, плати, брендинг)</li>
-          <li>Інтеграції з ERP-системами</li>
-          <li>Глобальна аналітика (Helicopter view)</li>
+          <li><?php esc_html_e( 'Усе з пакету Pro', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Повний white-label (домен, плати, брендинг)', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Інтеграції з ERP-системами', 'pbt' ); ?></li>
+          <li><?php esc_html_e( 'Глобальна аналітика (Helicopter view)', 'pbt' ); ?></li>
         </ul>
 
         <div class="pricing-card__actions">
-          <a href="#" class="pricing-card__btn pricing-card__btn--primary popup-form-open">Замовити</a>
+          <a href="#" class="pricing-card__btn pricing-card__btn--primary popup-form-open"><?php esc_html_e( 'Замовити', 'pbt' ); ?></a>
         </div>
       </article>
     </div>

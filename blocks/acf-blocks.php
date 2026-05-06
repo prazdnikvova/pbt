@@ -35,7 +35,7 @@ add_action('acf/init', function () {
     return;
   }
 
-   $textdomain = 'additional-fields';
+   $textdomain = 'pbt';
    $default_supports = [
     'align'  => true,
     'anchor' => true,

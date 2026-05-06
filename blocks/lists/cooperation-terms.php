@@ -2,57 +2,43 @@
   <div class="container">
     <header class="cooperation-terms__header">
       <h2 id="cooperation-terms-title" class="cooperation-terms__title">
-        Умови співпраці
-      </h2>
+        <?php esc_html_e( 'Умови співпраці', 'pbt' ); ?>      </h2>
 
       <p class="cooperation-terms__description">
-        Ми будуємо партнерські відносини на прозорих умовах, технічній підтримці та
-        спільному розвитку ринку.
-      </p>
+        <?php esc_html_e( 'Ми будуємо партнерські відносини на прозорих умовах, технічній підтримці та', 'pbt' ); ?>        <?php esc_html_e( 'спільному розвитку ринку.', 'pbt' ); ?>      </p>
     </header>
 
     <div class="cooperation-terms__grid">
       <article class="cooperation-term-card">
         <h4 class="cooperation-term-card__title">
-          Офіційний статус дистриб’ютора
-        </h3>
+          <?php esc_html_e( 'Офіційний статус дистриб’ютора', 'pbt' ); ?>        </h3>
 
         <p class="cooperation-term-card__text">
-          Ви отримуєте доступ до сертифікованого обладнання, платформи CM2W та
-          актуальної технічної документації.
-        </p>
+          <?php esc_html_e( 'Ви отримуєте доступ до сертифікованого обладнання, платформи CM2W та', 'pbt' ); ?>          <?php esc_html_e( 'актуальної технічної документації.', 'pbt' ); ?>        </p>
       </article>
 
       <article class="cooperation-term-card">
         <h4 class="cooperation-term-card__title">
-          Технічний супровід і підтримка
-        </h3>
+          <?php esc_html_e( 'Технічний супровід і підтримка', 'pbt' ); ?>        </h3>
 
         <p class="cooperation-term-card__text">
-          PBT супроводжує вас на етапах проєктування, впровадження та подальшої
-          експлуатації рішень.
-        </p>
+          <?php esc_html_e( 'PBT супроводжує вас на етапах проєктування, впровадження та подальшої', 'pbt' ); ?>          <?php esc_html_e( 'експлуатації рішень.', 'pbt' ); ?>        </p>
       </article>
 
       <article class="cooperation-term-card">
         <h4 class="cooperation-term-card__title">
-          Навчання та сертифікація
-        </h3>
+          <?php esc_html_e( 'Навчання та сертифікація', 'pbt' ); ?>        </h3>
 
         <p class="cooperation-term-card__text">
-          Ми проводимо навчання для вашої команди та допомагаємо підтримувати
-          експертизу відповідно до розвитку технологій.
-        </p>
+          <?php esc_html_e( 'Ми проводимо навчання для вашої команди та допомагаємо підтримувати', 'pbt' ); ?>          <?php esc_html_e( 'експертизу відповідно до розвитку технологій.', 'pbt' ); ?>        </p>
       </article>
 
       <article class="cooperation-term-card">
         <h4 class="cooperation-term-card__title">
-          Гнучка модель співпраці
-        </h3>
+          <?php esc_html_e( 'Гнучка модель співпраці', 'pbt' ); ?>        </h3>
 
         <p class="cooperation-term-card__text">
-          Умови співпраці адаптуються під масштаб бізнесу, регіон та тип клієнтів.
-        </p>
+          <?php esc_html_e( 'Умови співпраці адаптуються під масштаб бізнесу, регіон та тип клієнтів.', 'pbt' ); ?>        </p>
       </article>
     </div>
   </div>

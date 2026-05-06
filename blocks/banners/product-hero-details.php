@@ -13,10 +13,10 @@ $files_box = get_field('files_box')   ?? '';
       <div class="product-hero__media">
 
         <?php if ($gallery_items) : ?>
-          <section class="product-gallery js-product-gallery" aria-label="Галерея товару">
+          <section class="product-gallery js-product-gallery" aria-label="<?php esc_attr_e( 'Галерея товару', 'pbt' ); ?>">
             <div class="product-gallery__layout">
 
-              <div class="product-gallery__main swiper" aria-label="Основні зображення товару">
+              <div class="product-gallery__main swiper" aria-label="<?php esc_attr_e( 'Основні зображення товару', 'pbt' ); ?>">
                 <div class="swiper-wrapper">
                   <?php foreach ($gallery_items as $item) : ?>
                     <?php if (!empty($item['image']) || !empty($item['video'])) : ?>
@@ -43,7 +43,7 @@ $files_box = get_field('files_box')   ?? '';
                             data-gallery="product-gallery-<?php echo esc_attr(get_the_ID()); ?>"
                             data-type="image"
                             data-title="<?php echo esc_attr($image_alt); ?>"
-                            aria-label="Відкрити зображення на весь екран"
+                            aria-label="<?php esc_attr_e( 'Відкрити зображення на весь екран', 'pbt' ); ?>"
                           >
                             <?php
                             echo wp_get_attachment_image(
@@ -65,7 +65,7 @@ $files_box = get_field('files_box')   ?? '';
                 </div>
               </div>
 
-              <div class="product-gallery__thumbs swiper" aria-label="Мініатюри слайдів">
+              <div class="product-gallery__thumbs swiper" aria-label="<?php esc_attr_e( 'Мініатюри слайдів', 'pbt' ); ?>">
                 <div class="swiper-wrapper">
                   <?php foreach ($gallery_items as $index => $item) : ?>
                     <?php if (!empty($item['image']) || !empty($item['video'])) : ?>
@@ -208,7 +208,7 @@ $files_box = get_field('files_box')   ?? '';
                         </span>
                         <span class="product-files__name"><?php echo esc_html($item['item_title']); ?></span>
                       </span>
-                      <span class="product-files__action">Завантажити</span>
+                      <span class="product-files__action"><?php esc_html_e( 'Завантажити', 'pbt' ); ?></span>
                     </a>
                   </li>
                 <?php endif; ?>

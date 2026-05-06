@@ -1,0 +1,14 @@
+<wpml-config>
+    <!-- Режим перекладу CPT одразу після встановлення WPML.
+         translate="2" = display as translated: неперекладений товар
+         показується українською, нічого не зникає з каталогу. -->
+    <custom-types>
+        <custom-type translate="2">products</custom-type>
+        <custom-type translate="2">additional-product</custom-type>
+    </custom-types>
+    <!-- Yoast metadesc/title перекладаються по постах (copy-once, потім редагуються) -->
+    <custom-fields>
+        <custom-field action="copy-once">_yoast_wpseo_metadesc</custom-field>
+        <custom-field action="copy-once">_yoast_wpseo_title</custom-field>
+    </custom-fields>
+</wpml-config>

@@ -40,7 +40,7 @@ $form_shortcode = get_field('form_shortcode')   ?? '';
     <?php endif; ?>
 
     <div class="pbt-selection-quiz__shell">
-      <aside class="pbt-selection-quiz__aside" aria-label="Результат після проходження опитування">
+      <aside class="pbt-selection-quiz__aside" aria-label="<?php esc_attr_e( 'Результат після проходження опитування', 'pbt' ); ?>">
         <?php if ($left_title) : ?>
           <p class="pbt-selection-quiz__aside-title">
             <?php echo esc_html($left_title); ?>
@@ -123,7 +123,7 @@ $form_shortcode = get_field('form_shortcode')   ?? '';
         <div class="pbt-selection-quiz__progress" aria-live="polite">
           <span class="pbt-selection-quiz__progress-fill js-pbt-quiz-progress-fill" aria-hidden="true"></span>
           <span class="pbt-selection-quiz__progress-text js-pbt-quiz-progress-text">
-            <?php echo esc_html(sprintf('Лишилось %d питань', count($steps))); ?>
+            <?php echo esc_html( sprintf( /* translators: %d — кількість питань */ __( 'Лишилось %d питань', 'pbt' ), count( $steps ) ) ); ?>
           </span>
         </div>
 
@@ -224,12 +224,11 @@ $form_shortcode = get_field('form_shortcode')   ?? '';
 
         <footer class="pbt-selection-quiz__footer js-pbt-quiz-footer">
           <p class="pbt-selection-quiz__hint">
-            Оберіть один варіант відповіді<br>
-            і <strong>натисніть кнопку “Далі”</strong>
+            <?php esc_html_e( 'Оберіть один варіант відповіді', 'pbt' ); ?><br>            і <strong>натисніть кнопку “Далі”</strong>
           </p>
 
           <button class="pbt-selection-quiz__button js-pbt-quiz-next" type="button" disabled>
-            <span class="js-pbt-quiz-next-text">Далі</span>
+            <span class="js-pbt-quiz-next-text"><?php esc_html_e( 'Далі', 'pbt' ); ?></span>
             <svg class="pbt-selection-quiz__button-icon" viewBox="0 0 24 24" aria-hidden="true">
               <path fill="currentColor" d="M13.3 5.3a1 1 0 0 1 1.4 0l6 6a1 1 0 0 1 0 1.4l-6 6a1 1 0 1 1-1.4-1.4l4.29-4.3H4a1 1 0 1 1 0-2h13.59L13.3 6.7a1 1 0 0 1 0-1.4Z"/>
             </svg>

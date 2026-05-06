@@ -10,14 +10,10 @@ Template Name: Contacts Page
   <div class="container">
     <div class="contacts-page-block__inner">
       <div class="contacts-page-block__info">
-        <h1 class="contacts-page-block__title">Наші контакти</h1>
+        <h1 class="contacts-page-block__title"><?php esc_html_e( 'Наші контакти', 'pbt' ); ?></h1>
 
         <p class="contacts-page-block__text">
-          Ми відкриті до співпраці та завжди на зв’язку з нашими клієнтами й
-          партнерами. Звертайтесь до нас, якщо вам потрібна консультація, підбір
-          рішення або детальніша інформація про впровадження та можливості
-          платформи. Наша команда допоможе зорієнтуватися в рішеннях, відповість
-          на запитання та підкаже оптимальний сценарій для вашого бізнесу.
+          <?php esc_html_e( 'Ми відкриті до співпраці та завжди на зв’язку з нашими клієнтами й партнерами. Звертайтесь до нас, якщо вам потрібна консультація, підбір рішення або детальніша інформація про впровадження та можливості платформи. Наша команда допоможе зорієнтуватися в рішеннях, відповість на запитання та підкаже оптимальний сценарій для вашого бізнесу.', 'pbt' ); ?>
         </p>
 
         <ul class="contacts-page-block__list">
@@ -25,7 +21,7 @@ Template Name: Contacts Page
             <span class="contacts-page-block__icon">
               <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/tdesign_location-filled.png' ) ); ?>" alt="" aria-hidden="true" loading="lazy">
             </span>
-            <span>м. Київ, вул. Олекси Тихого, 94</span>
+            <span><?php esc_html_e( 'м. Київ, вул. Олекси Тихого, 94', 'pbt' ); ?></span>
           </li>
 
           <li class="contacts-page-block__item">
@@ -45,11 +41,10 @@ Template Name: Contacts Page
       </div>
 
       <div class="contacts-page-block__form-box">
-        <h2 class="contacts-page-block__form-title">Форма зворотного зв’язку</h2>
+        <h2 class="contacts-page-block__form-title"><?php esc_html_e( 'Форма зворотного зв’язку', 'pbt' ); ?></h2>
 
         <p class="contacts-page-block__form-subtitle">
-          Заповність форму і ми зв’яжимось з вами найближчим часом
-        </p>
+          <?php esc_html_e( 'Заповність форму і ми зв’яжимось з вами найближчим часом', 'pbt' ); ?>        </p>
 
         <?php echo do_shortcode('[contact-form-7 id="b149f15" title="Контакти"]'); ?>
       </div>
@@ -65,7 +60,7 @@ Template Name: Contacts Page
         allowfullscreen=""
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
-        title="Карта розташування Pro Business Technologies">
+        title="<?php esc_attr_e( 'Карта розташування Pro Business Technologies', 'pbt' ); ?>">
       </iframe>
     </div>
   </div>
@@ -76,22 +71,18 @@ Template Name: Contacts Page
     <div class="dealer-cta__box">
       <div class="dealer-cta__content">
         <h2 class="dealer-cta__title">
-          Приєднуйся до нашої<br>
-          партнерської мережі
+          <?php echo wp_kses( __( 'Приєднуйся до нашої<br>партнерської мережі', 'pbt' ), array( 'br' => array() ) ); ?>
         </h2>
 
         <p class="dealer-cta__text">
-            Ми допоможемо підібрати оптимальну конфігурацію обладнання та платформи, впровадити рішення під ваші задачі й забезпечити стабільний результат.
-        </p>
+            <?php esc_html_e( 'Ми допоможемо підібрати оптимальну конфігурацію обладнання та платформи, впровадити рішення під ваші задачі й забезпечити стабільний результат.', 'pbt' ); ?>        </p>
 
         <div class="dealer-cta__actions">
           <a href="#" class="dealer-cta__btn dealer-cta__btn--primary popup-form-open">
-            Дізнатись більше
-          </a>
+            <?php esc_html_e( 'Дізнатись більше', 'pbt' ); ?>          </a>
 
           <a href="#" class="dealer-cta__btn dealer-cta__btn--secondary popup-form-open">
-            Стати партнером
-          </a>
+            <?php esc_html_e( 'Стати партнером', 'pbt' ); ?>          </a>
         </div>
       </div>
     </div>

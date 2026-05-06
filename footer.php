@@ -14,14 +14,13 @@
           </a>
 
           <p class="site-footer__about">
-            Українська B2B-компанія. Обладнання, платформа та експертна підтримка
-            для керованої автоматизації бізнес-процесів
+            <?php esc_html_e( 'Українська B2B-компанія. Обладнання, платформа та експертна підтримка для керованої автоматизації бізнес-процесів', 'pbt' ); ?>
           </p>
         </div>
 
         <div class="footer-menu">
           <button class="footer-menu__toggle" type="button" aria-expanded="false">
-            <span>Компанія</span>
+            <span><?php esc_html_e( 'Компанія', 'pbt' ); ?></span>
             <span class="footer-menu__arrow">
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
                 <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -31,19 +30,19 @@
 
           <div class="footer-menu__body">
             <ul class="footer-menu__list">
-              <li><a href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>">Про компанію</a></li>
-              <li><a href="<?php echo esc_url( home_url( '/contacts/' ) ); ?>">Контакти</a></li>
-              <li><a href="<?php echo esc_url( home_url( '/products/' ) ); ?>">Каталог</a></li>
-              <li><a href="<?php echo esc_url( home_url( '/pro-platformu/' ) ); ?>">Платформа</a></li>
-              <li><a href="<?php echo esc_url( home_url( '/paketni-rishennya/' ) ); ?>">Пакетні рішення</a></li>
-              <li><a href="<?php echo esc_url( home_url( '/partneram/' ) ); ?>">Дистриб'юторам</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>"><?php esc_html_e( 'Про компанію', 'pbt' ); ?></a></li>
+              <li><a href="<?php echo esc_url( home_url( '/contacts/' ) ); ?>"><?php esc_html_e( 'Контакти', 'pbt' ); ?></a></li>
+              <li><a href="<?php echo esc_url( home_url( '/products/' ) ); ?>"><?php esc_html_e( 'Каталог', 'pbt' ); ?></a></li>
+              <li><a href="<?php echo esc_url( home_url( '/pro-platformu/' ) ); ?>"><?php esc_html_e( 'Платформа', 'pbt' ); ?></a></li>
+              <li><a href="<?php echo esc_url( home_url( '/paketni-rishennya/' ) ); ?>"><?php esc_html_e( 'Пакетні рішення', 'pbt' ); ?></a></li>
+              <li><a href="<?php echo esc_url( home_url( '/partneram/' ) ); ?>"><?php esc_html_e( "Дистриб'юторам", 'pbt' ); ?></a></li>
             </ul>
           </div>
         </div>
 
         <div class="footer-menu">
           <button class="footer-menu__toggle" type="button" aria-expanded="false">
-            <span>Дозуючі системи</span>
+            <span><?php esc_html_e( 'Дозуючі системи', 'pbt' ); ?></span>
             <span class="footer-menu__arrow">
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
                 <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -64,14 +63,14 @@
         </div>
 
         <div class="footer-contacts">
-          <div class="footer-title">Контактні дані</div>
+          <div class="footer-title"><?php esc_html_e( 'Контактні дані', 'pbt' ); ?></div>
 
           <ul class="footer-contact-list">
             <li>
               <span class="footer-contact-list__icon">
                 <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/tdesign_location-filled.png' ) ); ?>" alt="" aria-hidden="true" loading="lazy">
               </span>
-              <span>м. Київ, вул. Олекси Тихого, 94</span>
+              <span><?php esc_html_e( 'м. Київ, вул. Олекси Тихого, 94', 'pbt' ); ?></span>
             </li>
 
             <li>
@@ -107,8 +106,8 @@
         </div>
 
         <div class="site-footer__bottom-links">
-          <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Політика Конфіденційності</a>
-          <a href="<?php echo esc_url( home_url( '/umovy-korystuvannya-sajtom/' ) ); ?>">Правила користування</a>
+          <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>"><?php esc_html_e( 'Політика Конфіденційності', 'pbt' ); ?></a>
+          <a href="<?php echo esc_url( home_url( '/umovy-korystuvannya-sajtom/' ) ); ?>"><?php esc_html_e( 'Правила користування', 'pbt' ); ?></a>
         </div>
       </div>
     </div>
@@ -122,18 +121,18 @@
   <div class="contact-popup__overlay"></div>
 
   <div class="contact-popup__dialog" role="dialog" aria-modal="true" aria-labelledby="contactPopupTitle">
-    <button class="contact-popup__close" type="button" aria-label="Закрити">
-      <span>Закрити</span>
+    <button class="contact-popup__close" type="button" aria-label="<?php esc_attr_e( 'Закрити', 'pbt' ); ?>">
+      <span><?php esc_html_e( 'Закрити', 'pbt' ); ?></span>
       <span class="contact-popup__close-icon">×</span>
     </button>
 
     <div class="contact-popup__content">
       <div class="contact-popup__title" id="contactPopupTitle">
-        Форма зворотнього зв’язку
+        <?php esc_html_e( 'Форма зворотнього зв’язку', 'pbt' ); ?>
       </div>
 
       <p class="contact-popup__subtitle">
-        Заповність форму і ми зв’яжимося з вами найближчим часом:
+        <?php esc_html_e( 'Заповність форму і ми зв’яжимося з вами найближчим часом:', 'pbt' ); ?>
       </p>
 
       <div class="contact-popup__form">
