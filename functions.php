@@ -323,3 +323,4 @@ add_action( 'wp_enqueue_scripts', 'pbt_enqueue_assets' );
 
 require_once get_template_directory() . '/blocks/acf-blocks.php';
 require_once get_template_directory() . '/breadcrumbs.php';
+require_once get_template_directory() . '/inc/security.php';
