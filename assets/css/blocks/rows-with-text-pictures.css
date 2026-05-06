@@ -1,3 +1,65 @@
+/* — з кореневого style.css (вантажилось раніше, тому зверху) — */
+.platform-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.platform-feature__icon {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.platform-feature__icon img {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.platform-feature__title {
+  margin: 0 0 4px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: #1f3348;
+}
+
+.platform-feature__text {
+  margin: 0;
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.55;
+  letter-spacing: 0;
+  color: #7f8c99;
+}
+
+@media (max-width: 767px) {
+  .platform-feature {
+    gap: 10px;
+  }
+
+  .platform-feature__title {
+    font-size: 16px;
+    line-height: 1.35;
+  }
+
+  .platform-feature__text {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+}
+
+/* — основні стилі блока — */
 .platform-features {
   padding: 80px 0;
   background-color: var(--c-blue-bg);

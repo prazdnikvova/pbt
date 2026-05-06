@@ -1,0 +1,248 @@
+.pricing {
+  padding: 40px 0;
+}
+
+.pricing__head {
+  max-width: 860px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.pricing__title {
+  margin: 0 0 14px;
+  letter-spacing: 0;
+}
+
+.pricing__subtitle {
+  margin: 0;
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: #8e98a5;
+}
+
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 14px 10px 12px;
+  border: 1px solid #e2e7ec;
+  border-radius: 12px;
+  background: #f8f8f8;
+}
+
+.pricing-card--accent {
+  background: #f1f5f8;
+}
+
+.pricing-card__top {
+  margin-bottom: 12px;
+}
+
+.pricing-card__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.pricing-card__name {
+  margin: 0 0 8px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #e46032;
+}
+
+.pricing-card__row .pricing-card__name {
+  margin-bottom: 0;
+}
+
+.pricing-card__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 22px;
+  padding: 2px 10px;
+  border: 1px solid #e46032;
+  border-radius: 999px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  color: #e46032;
+  background: #fff4ef;
+  white-space: nowrap;
+}
+
+.pricing-card__desc {
+  margin: 0;
+  min-height: 38px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  color: #4f5f70;
+}
+
+.pricing-card__stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.pricing-stat {
+  min-height: 54px;
+  padding: 8px 4px 6px;
+  border-radius: 8px;
+  background: #eef2f5;
+  text-align: center;
+}
+
+.pricing-stat__value {
+  margin-bottom: 2px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1;
+  color: #7f8b98;
+}
+
+.pricing-stat__label {
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #4f5f70;
+  font-size: 12px;
+}
+
+.pricing-card__list {
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.pricing-card__list li {
+  position: relative;
+  padding-left: 14px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #2d3f52;
+}
+
+.pricing-card__list li + li {
+  margin-top: 6px;
+}
+
+.pricing-card__list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #e46032;
+  font-weight: 700;
+  font-size: 10px;
+}
+
+.pricing-card__actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.pricing-card__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 50%;
+  min-height: 36px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pricing-card__btn--primary {
+  color: #ffffff;
+  background: #e46032;
+}
+
+.pricing-card__btn--primary:hover {
+  background: #cf5428;
+}
+
+.pricing-card__btn--secondary {
+  color: #203449;
+  background: #e9eef2;
+}
+
+.pricing-card__btn--secondary:hover {
+  background: #dde4ea;
+}
+
+@media (max-width: 1100px) {
+  .pricing__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+@media (max-width: 767px) {
+  .pricing {
+    padding: 28px 0 36px;
+  }
+
+  .pricing__head {
+    margin-bottom: 22px;
+  }
+
+  .pricing__title {
+    margin-bottom: 12px;
+    font-size: 24px;
+    line-height: 1.35;
+  }
+
+  .pricing__grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .pricing-card {
+    padding: 14px 10px 10px;
+    border-radius: 12px;
+  }
+
+  .pricing-card__name {
+    font-size: 15px;
+  }
+
+  .pricing-card__desc {
+    min-height: auto;
+  }
+
+  .pricing-stat {
+    min-height: 58px;
+    padding: 8px 4px;
+  }
+
+  .pricing-stat__value {
+    font-size: 22px;
+  }
+
+  .pricing-card__list {
+    margin-bottom: 16px;
+  }
+
+  .pricing-card__btn {
+    min-height: 34px;
+  }
+
+}

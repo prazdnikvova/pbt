@@ -22,7 +22,10 @@ register_nav_menus( array( 'main-menu' => esc_html__( 'Main Menu', 'pbt' ) ) );
 }
 add_action( 'wp_enqueue_scripts', 'blankslate_enqueue' );
 function blankslate_enqueue() {
-wp_enqueue_style( 'blankslate-style', get_stylesheet_uri(), array(), pbt_asset_version( '/style.css' ) );
+// Каркас теми (reset, база, хедер/футер/попап/CF7) — колишній вміст кореневого
+// style.css, який тепер тримає лише шапку теми. Позиція в черзі та сама,
+// що була в blankslate-style — каскад збережено.
+wp_enqueue_style( 'pbt-theme', get_template_directory_uri() . '/assets/css/theme.css', array(), pbt_asset_version( '/assets/css/theme.css' ) );
 }
 add_action( 'wp_footer', 'blankslate_footer' );
 function blankslate_footer() {
@@ -176,6 +179,7 @@ function pbt_asset_version( $relative_path ) {
  */
 function pbt_block_style_map() {
 	return array(
+		'access-package'          => 'access-package',
 		'additions-systems'       => 'additions-systems',
 		'addons-list'             => 'addons-list',
 		'all-products'            => 'all-products',
@@ -186,6 +190,7 @@ function pbt_block_style_map() {
 		'cta-banner'              => 'cta-banner',
 		'cta-banner-blue'         => 'cta-banner',
 		'educational-videos'      => 'educational-videos',
+		'faq-contakt'             => 'faq-contakt',
 		'featured-solution-hero'  => 'featured-solution-hero',
 		'gallery-pictures-links'  => 'gallery-pictures-links',
 		'hero-about-us'           => 'hero-about-us',
@@ -245,8 +250,9 @@ function pbt_register_assets() {
 		wp_register_style( 'pbt-' . $file, $dir . '/assets/css/blocks/' . $file . '.css', $deps, pbt_asset_version( '/assets/css/blocks/' . $file . '.css' ) );
 	}
 
-	// Стилі сторінки 404 (шаблон, не блок)
+	// Стилі шаблонів (не блоки)
 	wp_register_style( 'pbt-404', $dir . '/assets/css/404.css', array(), pbt_asset_version( '/assets/css/404.css' ) );
+	wp_register_style( 'pbt-page-contacts', $dir . '/assets/css/page-contacts.css', array(), pbt_asset_version( '/assets/css/page-contacts.css' ) );
 }
 add_action( 'init', 'pbt_register_assets' );
 
@@ -270,6 +276,10 @@ function pbt_enqueue_assets() {
 
 	if ( is_404() ) {
 		wp_enqueue_style( 'pbt-404' );
+	}
+
+	if ( is_page_template( 'page-contacts.php' ) ) {
+		wp_enqueue_style( 'pbt-page-contacts' );
 	}
 
 	// Стилі галереї — заздалегідь (у head) на сторінках товарів, щоб уникнути FOUC

@@ -1,3 +1,90 @@
+/* — з кореневого style.css (вантажилось раніше, тому зверху) — */
+.automation-benefits {
+  padding: 40px 0 20px;
+  background: #f8f8f8;
+}
+
+.automation-benefits__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 486px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: center;
+}
+
+.automation-benefits__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.automation-benefits__content {
+  max-width: 500px;
+}
+
+.automation-benefits__title {
+  margin: 0 0 22px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 600;
+  font-size: 42px;
+  line-height: 1.12;
+  letter-spacing: 0;
+  color: #203449;
+}
+
+.automation-benefits__text {
+  max-width: 470px;
+  margin: 0;
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0;
+  color: #7f8c99;
+}
+
+@media (max-width: 1100px) {
+  .automation-benefits__inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: start;
+  }
+
+  .automation-benefits__content {
+    max-width: 100%;
+  }
+
+  .automation-benefits__title {
+    font-size: 36px;
+  }
+
+}
+@media (max-width: 767px) {
+  .automation-benefits {
+    padding: 28px 0 36px;
+  }
+
+  .automation-benefits__inner {
+    gap: 18px;
+  }
+
+  .automation-benefits__stats {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .automation-benefits__title {
+    margin-bottom: 14px;
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .automation-benefits__text {
+    max-width: 100%;
+  }
+
+}
+
+/* — основні стилі блока — */
 .automation-solutions {
   padding: 80px 0;
   background-color: var(--c-white);
