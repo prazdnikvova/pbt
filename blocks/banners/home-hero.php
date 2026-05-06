@@ -104,14 +104,17 @@ $promo_link_title = !empty($promo_link['title']) ? $promo_link['title'] : __('П
       <div class="laundry-systems-hero__visual">
         <?php if ($image) : ?>
           <?php
+            // LCP-елемент головної: вантажимо одразу і з пріоритетом,
+            // lazy тут відкладав старт завантаження і давав LCP ~5.5s.
             echo wp_get_attachment_image(
                 $image,
                 'full',
                 false,
                 [
-                    'class'   => 'laundry-systems-hero__image',
-                    'loading' => 'lazy',
-                    'alt'     => esc_attr($image_alt),
+                    'class'         => 'laundry-systems-hero__image',
+                    'loading'       => 'eager',
+                    'fetchpriority' => 'high',
+                    'alt'           => esc_attr($image_alt),
                 ]
             );
           ?>
