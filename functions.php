@@ -321,6 +321,62 @@ function pbt_enqueue_assets() {
 }
 add_action( 'wp_enqueue_scripts', 'pbt_enqueue_assets' );
 
+/**
+ * reCAPTCHA v3 (CF7) — 420КБ на кожній сторінці, найважчий ресурс (~50% трансферу).
+ * Форма (попап «Консультація») є на всіх сторінках, тому dequeue по сторінках не можна —
+ * натомість відкладаємо google api.js до першої взаємодії (pointerdown/keydown/scroll/
+ * touchstart): сабмітнути форму без взаємодії неможливо, тож токен встигає згенеруватись.
+ * Відкладається ЛИШЕ api.js (src → data-pbt-delay-src). CF7-шний wpcf7-recaptcha
+ * НЕ чіпаємо: він увесь у DOMContentLoaded і при довантаженні після події просто
+ * не стартував би. Замість цього перед ним іде офіційний stub grecaptcha.ready
+ * (чергує колбеки в ___grecaptcha_cfg.fns — api.js виконає їх після завантаження).
+ */
+add_filter( 'script_loader_tag', 'pbt_delay_recaptcha_tag', 10, 2 );
+function pbt_delay_recaptcha_tag( $tag, $handle ) {
+	if ( 'google-recaptcha' === $handle ) {
+		$tag = str_replace( ' src=', ' data-pbt-delay-src=', $tag );
+	}
+	return $tag;
+}
+
+add_action( 'wp_enqueue_scripts', 'pbt_recaptcha_ready_stub', 20 );
+function pbt_recaptcha_ready_stub() {
+	if ( ! wp_script_is( 'wpcf7-recaptcha', 'registered' ) && ! wp_script_is( 'wpcf7-recaptcha', 'enqueued' ) ) {
+		return;
+	}
+	// Колбеки чергуються в ___grecaptcha_cfg.fns — api.js виконує їх після завантаження.
+	// Перевірка саме grecaptcha.execute: сніпет з доки Google перевіряє typeof grecaptcha
+	// і бачить власний stub, через що колбек стартує зарано.
+	wp_add_inline_script(
+		'wpcf7-recaptcha',
+		"if(typeof grecaptcha==='undefined'||typeof grecaptcha.execute==='undefined'){window.___grecaptcha_cfg=window.___grecaptcha_cfg||{};window.___grecaptcha_cfg.fns=window.___grecaptcha_cfg.fns||[];window.grecaptcha=window.grecaptcha||{};window.grecaptcha.ready=function(cb){if(window.grecaptcha.execute){cb();}else{window.___grecaptcha_cfg.fns.push(cb);}};}",
+		'before'
+	);
+}
+
+add_action( 'wp_footer', 'pbt_delay_recaptcha_loader', 99 );
+function pbt_delay_recaptcha_loader() {
+	?>
+<script>
+(function(){
+	var fired = false;
+	var events = ['pointerdown','keydown','scroll','touchstart'];
+	function load(){
+		if (fired) return;
+		fired = true;
+		events.forEach(function(e){ window.removeEventListener(e, load, {passive:true}); });
+		document.querySelectorAll('script[data-pbt-delay-src]').forEach(function(stub){
+			var s = document.createElement('script');
+			s.src = stub.getAttribute('data-pbt-delay-src');
+			document.body.appendChild(s);
+		});
+	}
+	events.forEach(function(e){ window.addEventListener(e, load, {passive:true}); });
+})();
+</script>
+	<?php
+}
+
 require_once get_template_directory() . '/blocks/acf-blocks.php';
 require_once get_template_directory() . '/breadcrumbs.php';
 require_once get_template_directory() . '/inc/security.php';
