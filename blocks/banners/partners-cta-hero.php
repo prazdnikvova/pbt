@@ -52,7 +52,7 @@
       <figure class="partners-cta-hero__media">
         <img
           class="partners-cta-hero__image"
-          src="https://pbt.com.ua/wp-content/uploads/2026/04/partners-cta-image.webp"
+          src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/partners-cta-image.webp' ) ); ?>"
           alt="Фахівці налаштовують дозуючу систему в пральні"
           width="760"
           height="700"

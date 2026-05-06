@@ -36,7 +36,7 @@
         </div>
 
         <figure class="platform-feature__media">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/05/cm2w-keruvannya-ta-nalashtuvannya.webp" alt="Схема керування дозуванням у платформі CM2W" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/05/cm2w-keruvannya-ta-nalashtuvannya.webp' ) ); ?>" alt="Схема керування дозуванням у платформі CM2W" loading="lazy">
         </figure>
       </article>
 
@@ -69,7 +69,7 @@
         </div>
 
         <figure class="platform-feature__media">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/04/platform-reports.webp" alt="Звіти та графіки у платформі CM2W" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/platform-reports.webp' ) ); ?>" alt="Звіти та графіки у платформі CM2W" loading="lazy">
         </figure>
       </article>
 
@@ -82,7 +82,7 @@
         </div>
 
         <figure class="platform-feature__media">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/04/platform-notifications.webp" alt="Налаштування сповіщень у платформі CM2W" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/platform-notifications.webp' ) ); ?>" alt="Налаштування сповіщень у платформі CM2W" loading="lazy">
         </figure>
       </article>
 
@@ -95,7 +95,7 @@
         </div>
 
         <figure class="platform-feature__media">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/04/platform-access.webp" alt="Структура доступів у платформі CM2W" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/platform-access.webp' ) ); ?>" alt="Структура доступів у платформі CM2W" loading="lazy">
         </figure>
       </article>
 
@@ -108,7 +108,7 @@
         </div>
 
         <figure class="platform-feature__media">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/04/platform-kpi.webp" alt="KPI та аналітика витрат у платформі CM2W" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/platform-kpi.webp' ) ); ?>" alt="KPI та аналітика витрат у платформі CM2W" loading="lazy">
         </figure>
       </article>
 
@@ -121,7 +121,7 @@
         </div>
 
         <figure class="platform-feature__media">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/04/platform-security.webp" alt="Контроль подій і безпеки у платформі CM2W" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/platform-security.webp' ) ); ?>" alt="Контроль подій і безпеки у платформі CM2W" loading="lazy">
         </figure>
       </article>
     </div>

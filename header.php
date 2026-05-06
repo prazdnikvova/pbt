@@ -15,17 +15,17 @@
 
     <div class="container">
       <div class="header__inner">
-        <a href="https://pbt.com.ua/" class="header__logo" aria-label="Логотип">
+        <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="header__logo" aria-label="Логотип">
           <!-- Постав свій логотип -->
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/03/Leading.png" alt="PBT">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/Leading.png' ) ); ?>" alt="PBT">
         </a>
 
         <nav class="nav" aria-label="Основна навігація">
-          <a class="nav__link" href="https://pbt.com.ua/about-us/">Про компанію</a>
-          <a class="nav__link" href="https://pbt.com.ua/products/">Каталог</a>
-          <a class="nav__link" href="https://pbt.com.ua/pro-platformu/">Платформа</a>
-          <a class="nav__link" href="https://pbt.com.ua/paketni-rishennya/">Пакети доступу</a>
-          <a class="nav__link" href="https://pbt.com.ua/contacts/">Контакти</a>
+          <a class="nav__link" href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>">Про компанію</a>
+          <a class="nav__link" href="<?php echo esc_url( home_url( '/products/' ) ); ?>">Каталог</a>
+          <a class="nav__link" href="<?php echo esc_url( home_url( '/pro-platformu/' ) ); ?>">Платформа</a>
+          <a class="nav__link" href="<?php echo esc_url( home_url( '/paketni-rishennya/' ) ); ?>">Пакети доступу</a>
+          <a class="nav__link" href="<?php echo esc_url( home_url( '/contacts/' ) ); ?>">Контакти</a>
         </nav>
 
         <div class="header__right">
@@ -63,11 +63,11 @@
     <div class="mobile-menu" id="mobile-menu">
       <div class="container">
         <div class="mobile-menu__inner">
-          <a class="mobile-menu__link" href="https://pbt.com.ua/about-us/">Про компанію</a>
-          <a class="mobile-menu__link" href="https://pbt.com.ua/products/">Каталог</a>
-          <a class="mobile-menu__link" href="https://pbt.com.ua/pro-platformu/">Платформа</a>
-          <a class="mobile-menu__link" href="https://pbt.com.ua/paketni-rishennya/">Пакети доступу</a>
-          <a class="mobile-menu__link" href="https://pbt.com.ua/contacts/">Контакти</a>
+          <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>">Про компанію</a>
+          <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/products/' ) ); ?>">Каталог</a>
+          <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/pro-platformu/' ) ); ?>">Платформа</a>
+          <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/paketni-rishennya/' ) ); ?>">Пакети доступу</a>
+          <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/contacts/' ) ); ?>">Контакти</a>
 
           <div class="mobile-menu__bottom">
             <a href="tel:+380504110404" class="contact">

@@ -39,7 +39,7 @@
               процесів і готовність до підключення до платформи CM2W.
             </p>
 
-            <a class="ecosystem-panel__button" href="https://pbt.com.ua/products/">
+            <a class="ecosystem-panel__button" href="<?php echo esc_url( home_url( '/products/' ) ); ?>">
               Дивитись каталог
             </a>
           </div>
@@ -47,7 +47,7 @@
           <figure class="ecosystem-panel__media">
             <img
               class="ecosystem-panel__image"
-              src="https://pbt.com.ua/wp-content/uploads/2026/04/ecosystem-equipment.webp"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/ecosystem-equipment.webp' ) ); ?>"
               alt="Дозуюча система та обладнання"
               loading="lazy"
               width="620"
@@ -82,7 +82,7 @@
               і сповіщення в реальному часі.
             </p>
 
-            <a class="ecosystem-panel__button" href="https://pbt.com.ua/products/">
+            <a class="ecosystem-panel__button" href="<?php echo esc_url( home_url( '/products/' ) ); ?>">
               Дивитись каталог
             </a>
           </div>
@@ -90,7 +90,7 @@
           <figure class="ecosystem-panel__media">
             <img
               class="ecosystem-panel__image"
-              src="https://pbt.com.ua/wp-content/uploads/2026/04/ecosystem-platform.webp"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/ecosystem-platform.webp' ) ); ?>"
               alt="Платформа CM2W"
               loading="lazy"
               width="620"
@@ -125,7 +125,7 @@
               і технічна підтримка — частина нашого підходу.
             </p>
 
-            <a class="ecosystem-panel__button" href="https://pbt.com.ua/products/">
+            <a class="ecosystem-panel__button" href="<?php echo esc_url( home_url( '/products/' ) ); ?>">
               Дивитись каталог
             </a>
           </div>
@@ -133,7 +133,7 @@
           <figure class="ecosystem-panel__media">
             <img
               class="ecosystem-panel__image"
-              src="https://pbt.com.ua/wp-content/uploads/2026/04/ecosystem-service.webp"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/ecosystem-service.webp' ) ); ?>"
               alt="Встановлення і обслуговування систем"
               loading="lazy"
               width="620"

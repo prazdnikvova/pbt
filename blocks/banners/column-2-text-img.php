@@ -21,7 +21,7 @@
     <figure class="platform-info__media">
       <img
         class="platform-info__image"
-        src="https://pbt.com.ua/wp-content/uploads/2026/04/pro-platformu-cm2w.webp"
+        src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/pro-platformu-cm2w.webp' ) ); ?>"
         alt="Інтерфейс платформи CM2W з графіками, звітами та даними моніторингу"
         width="1200"
         height="680"

@@ -23,21 +23,21 @@ Template Name: Contacts Page
         <ul class="contacts-page-block__list">
           <li class="contacts-page-block__item">
             <span class="contacts-page-block__icon">
-              <img src="https://pbt.com.ua/wp-content/uploads/2026/03/tdesign_location-filled.png" alt="" aria-hidden="true">
+              <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/tdesign_location-filled.png' ) ); ?>" alt="" aria-hidden="true">
             </span>
             <span>м. Київ, вул. Олекси Тихого, 94</span>
           </li>
 
           <li class="contacts-page-block__item">
             <span class="contacts-page-block__icon">
-              <img src="https://pbt.com.ua/wp-content/uploads/2026/03/fluent_phone-16-filled.png" alt="" aria-hidden="true">
+              <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/fluent_phone-16-filled.png' ) ); ?>" alt="" aria-hidden="true">
             </span>
             <a href="tel:+380504110404">+38 (050) 411-0404</a>
           </li>
 
           <li class="contacts-page-block__item">
             <span class="contacts-page-block__icon">
-              <img src="https://pbt.com.ua/wp-content/uploads/2026/03/ic_round-mail.png" alt="" aria-hidden="true">
+              <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_round-mail.png' ) ); ?>" alt="" aria-hidden="true">
             </span>
             <a href="mailto:info@pbt.com.ua">info@pbt.com.ua</a>
           </li>

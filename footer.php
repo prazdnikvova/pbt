@@ -9,8 +9,8 @@
     <div class="container">
       <div class="site-footer__top">
         <div class="site-footer__brand">
-          <a href="https://pbt.com.ua/" class="site-footer__logo" aria-label="Pro Business Technologies">
-            <img src="https://pbt.com.ua/wp-content/uploads/2026/03/logo-f.png" alt="Pro Business Technologies">
+          <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="site-footer__logo" aria-label="Pro Business Technologies">
+            <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/logo-f.png' ) ); ?>" alt="Pro Business Technologies">
           </a>
 
           <p class="site-footer__about">
@@ -31,11 +31,11 @@
 
           <div class="footer-menu__body">
             <ul class="footer-menu__list">
-              <li><a href="https://pbt.com.ua/about-us/">Про компанію</a></li>
-              <li><a href="https://pbt.com.ua/contacts/">Контакти</a></li>
-              <li><a href="https://pbt.com.ua/products/">Каталог</a></li>
-              <li><a href="https://pbt.com.ua/pro-platformu/">Платформа</a></li>
-              <li><a href="https://pbt.com.ua/paketni-rishennya/">Пакетні рішення</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>">Про компанію</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/contacts/' ) ); ?>">Контакти</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/products/' ) ); ?>">Каталог</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/pro-platformu/' ) ); ?>">Платформа</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/paketni-rishennya/' ) ); ?>">Пакетні рішення</a></li>
             </ul>
           </div>
         </div>
@@ -52,12 +52,12 @@
 
           <div class="footer-menu__body">
             <ul class="footer-menu__list">
-              <li><a href="https://pbt.com.ua/products/gogo-laundry-dosing-system/">GOGO Laundry</a></li>
-              <li><a href="https://pbt.com.ua/products/mini-multysystem/">Mini MultySystem (MMS)</a></li>
-              <li><a href="https://pbt.com.ua/products/multi-system-ms/">Multi System (MS )</a></li>
-              <li><a href="https://pbt.com.ua/products/ctds-industrial-dosing-system/">Dosyng system (CTDS)</a></li>
-              <li><a href="https://pbt.com.ua/products/multi-channel-system/">Multi Channel System</a></li>
-              <li><a href="https://pbt.com.ua/products/tunnel-dosing-system/">Tunel Dosing System</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/products/gogo-laundry-dosing-system/' ) ); ?>">GOGO Laundry</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/products/mini-multysystem/' ) ); ?>">Mini MultySystem (MMS)</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/products/multi-system-ms/' ) ); ?>">Multi System (MS )</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/products/ctds-industrial-dosing-system/' ) ); ?>">Dosyng system (CTDS)</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/products/multi-channel-system/' ) ); ?>">Multi Channel System</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/products/tunnel-dosing-system/' ) ); ?>">Tunel Dosing System</a></li>
             </ul>
           </div>
         </div>
@@ -68,21 +68,21 @@
           <ul class="footer-contact-list">
             <li>
               <span class="footer-contact-list__icon">
-                <img src="https://pbt.com.ua/wp-content/uploads/2026/03/tdesign_location-filled.png" alt="" aria-hidden="true">
+                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/tdesign_location-filled.png' ) ); ?>" alt="" aria-hidden="true">
               </span>
               <span>м. Київ, вул. Олекси Тихого, 94</span>
             </li>
 
             <li>
               <span class="footer-contact-list__icon">
-                <img src="https://pbt.com.ua/wp-content/uploads/2026/03/fluent_phone-16-filled.png" alt="" aria-hidden="true">
+                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/fluent_phone-16-filled.png' ) ); ?>" alt="" aria-hidden="true">
               </span>
               <a href="tel:+380504110404">+38 (050) 411-0404</a>
             </li>
 
             <li>
               <span class="footer-contact-list__icon">
-                <img src="https://pbt.com.ua/wp-content/uploads/2026/03/ic_round-mail.png" alt="" aria-hidden="true">
+                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_round-mail.png' ) ); ?>" alt="" aria-hidden="true">
               </span>
               <a href="mailto:info@pbt.com.ua">info@pbt.com.ua</a>
             </li>
@@ -90,7 +90,7 @@
 
           <div class="footer-socials">
             <a href="#" aria-label="Telegram">
-              <img src="https://pbt.com.ua/wp-content/uploads/2026/03/ic_baseline-telegram-w.png" alt="" aria-hidden="true">
+              <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_baseline-telegram-w.png' ) ); ?>" alt="" aria-hidden="true">
             </a>
           </div>
         </div>
@@ -106,8 +106,8 @@
         </div>
 
         <div class="site-footer__bottom-links">
-          <a href="https://pbt.com.ua/privacy-policy/">Політика Конфіденційності</a>
-          <a href="https://pbt.com.ua/umovy-korystuvannya-sajtom/">Правила користування</a>
+          <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Політика Конфіденційності</a>
+          <a href="<?php echo esc_url( home_url( '/umovy-korystuvannya-sajtom/' ) ); ?>">Правила користування</a>
         </div>
       </div>
     </div>

@@ -27,7 +27,7 @@
         <figure class="workflow-process-card__media">
           <img
             class="workflow-process-card__image"
-            src="https://pbt.com.ua/wp-content/uploads/2026/03/image-21.png"
+            src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-21.png' ) ); ?>"
             alt="Дозуюче обладнання CM2W"
             loading="lazy"
             width="620"
@@ -54,7 +54,7 @@
           <figure class="workflow-process-card__media">
             <img
               class="workflow-process-card__image"
-              src="https://pbt.com.ua/wp-content/uploads/2026/03/image-22.png"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-22.png' ) ); ?>"
               alt="Онлайн платформа CM2W"
               loading="lazy"
               width="420"
@@ -77,7 +77,7 @@
           <figure class="workflow-process-card__media">
             <img
               class="workflow-process-card__image"
-              src="https://pbt.com.ua/wp-content/uploads/2026/03/image-23.png"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/image-23.png' ) ); ?>"
               alt="Аналітика та звіти"
               loading="lazy"
               width="420"
@@ -102,7 +102,7 @@
         <figure class="workflow-process-card__media">
           <img
             class="workflow-process-card__image"
-            src="https://pbt.com.ua/wp-content/uploads/2026/05/image-fgr1112.png"
+            src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/05/image-fgr1112.png' ) ); ?>"
             alt="Онлайн контроль через смартфон"
             loading="lazy"
             width="720"

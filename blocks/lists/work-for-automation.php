@@ -43,7 +43,7 @@
     <div class="automation-benefits__grid">
       <article class="automation-feature">
         <div class="automation-feature__icon">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/03/icon-71.png" alt="" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/icon-71.png' ) ); ?>" alt="" loading="lazy">
         </div>
 
         <h5 class="automation-feature__title">Повний контроль процесу</h5>
@@ -57,7 +57,7 @@
 
       <article class="automation-feature">
         <div class="automation-feature__icon">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/03/icon-72.png" alt="" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/icon-72.png' ) ); ?>" alt="" loading="lazy">
         </div>
 
         <h5 class="automation-feature__title">Зменшення витрат і втрат</h5>
@@ -70,7 +70,7 @@
 
       <article class="automation-feature">
         <div class="automation-feature__icon">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/03/icon-73.png" alt="" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/icon-73.png' ) ); ?>" alt="" loading="lazy">
         </div>
 
         <h5 class="automation-feature__title">Віддалене керування</h5>
@@ -84,7 +84,7 @@
 
       <article class="automation-feature">
         <div class="automation-feature__icon">
-          <img src="https://pbt.com.ua/wp-content/uploads/2026/03/icon-74.png" alt="" loading="lazy">
+          <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/icon-74.png' ) ); ?>" alt="" loading="lazy">
         </div>
 
         <h5 class="automation-feature__title">Легке масштабування</h5>

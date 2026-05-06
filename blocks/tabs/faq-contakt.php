@@ -22,7 +22,7 @@
             <div class="faq-contact__phones">
               <div class="faq-phone">
                 <div class="faq-phone__icon">
-                  <img src="https://pbt.com.ua/wp-content/uploads/2026/03/icon-v.png" alt="" aria-hidden="true">
+                  <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/icon-v.png' ) ); ?>" alt="" aria-hidden="true">
                 </div>
                 <a href="tel:+380504110404" class="faq-phone__link">+38 (050) 411-0404</a>
               </div>
@@ -30,13 +30,13 @@
 
             <div class="faq-contact__bottom">
               <a href="mailto:info@pbt.com.ua" class="faq-contact__mail">
-                <img src="https://pbt.com.ua/wp-content/uploads/2026/03/ic_round-mail.png" alt="" aria-hidden="true">
+                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_round-mail.png' ) ); ?>" alt="" aria-hidden="true">
                 <span>info@pbt.com.ua</span>
               </a>
 
               <div class="faq-contact__socials">
                 <a href="#" aria-label="Telegram">
-                  <img src="https://pbt.com.ua/wp-content/uploads/2026/03/ic_baseline-telegram.png" alt="" aria-hidden="true">
+                  <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_baseline-telegram.png' ) ); ?>" alt="" aria-hidden="true">
                 </a>
               </div>
             </div>

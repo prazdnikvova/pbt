@@ -16,7 +16,7 @@
           <figure class="company-about__image-wrap">
             <img
               class="company-about__image"
-              src="https://pbt.com.ua/wp-content/uploads/2026/04/promyslova-pralnia-z-dozuiuchym-obladnanniam.webp"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/promyslova-pralnia-z-dozuiuchym-obladnanniam.webp' ) ); ?>"
               alt="Промислова пральня з дозуючим обладнанням"
               loading="lazy"
               width="420"
@@ -27,7 +27,7 @@
           <figure class="company-about__image-wrap">
             <img
               class="company-about__image"
-              src="https://pbt.com.ua/wp-content/uploads/2026/04/fakhivtsi-nalashtovuiut-dozuiuchu-systemu-v-pralni.webp"
+              src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/04/fakhivtsi-nalashtovuiut-dozuiuchu-systemu-v-pralni.webp' ) ); ?>"
               alt="Фахівці налаштовують дозуючу систему в пральні"
               loading="lazy"
               width="420"
