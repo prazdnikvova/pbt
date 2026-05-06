@@ -12,7 +12,7 @@ $step_label = get_field('step_label')   ?? '';
       <?php endif; ?>
 
       <?php if ($description) : ?>
-          <?php echo $description; ?>
+          <?php echo wp_kses_post( $description ); ?>
       <?php endif; ?>
     </div>
 

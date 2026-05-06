@@ -12,7 +12,7 @@ $description = get_field('description')   ?? '';
         <?php endif; ?>
 
         <?php if ($description) : ?>
-            <?php echo $description; ?>
+            <?php echo wp_kses_post( $description ); ?>
         <?php endif; ?>
       </div>
 
@@ -41,7 +41,7 @@ $description = get_field('description')   ?? '';
                   <?php endif; ?>
 
                   <?php if ($item_text) : ?>
-                      <?php echo $item_text; ?>
+                      <?php echo wp_kses_post( $item_text ); ?>
                   <?php endif; ?>
 
                   <?php if ($item_link) : ?>

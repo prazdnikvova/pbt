@@ -8,11 +8,11 @@ $description = get_field('description')   ?? '';
     <div class="problems__header">
       <?php if ($title) : ?>
         <div class="h2">
-          <?php echo $title; ?>
+          <?php echo wp_kses_post( $title ); ?>
         </div>
       <?php endif; ?>
       <?php if ($description) : ?>
-          <?php echo $description; ?>
+          <?php echo wp_kses_post( $description ); ?>
       <?php endif; ?>
     </div>
 
@@ -27,11 +27,11 @@ $description = get_field('description')   ?? '';
               <span class="problems__feature-icon" aria-hidden="true"></span>
 
               <div class="problems__feature-text">
-                <?php echo $feature_text; ?>
+                <?php echo wp_kses_post( $feature_text ); ?>
               </div>
               <?php if ($text_more): ?>
                 <div class="problems__text">
-                  <?php echo $text_more; ?>
+                  <?php echo wp_kses_post( $text_more ); ?>
                 </div>
               <?php endif; ?>
 
@@ -58,7 +58,7 @@ $description = get_field('description')   ?? '';
             <?php endif; ?>
 
             <?php if ($stat_text) : ?>
-                <?php echo $stat_text; ?>
+                <?php echo wp_kses_post( $stat_text ); ?>
             <?php endif; ?>
           </li>
         <?php endwhile; ?>

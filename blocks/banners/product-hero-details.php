@@ -23,7 +23,7 @@ $files_box = get_field('files_box')   ?? '';
                       <div class="swiper-slide">
                         <?php if (!empty($item['media_type']) && $item['media_type'] === 'video' && !empty($item['video'])) : ?>
                           <div class="product-gallery__frame product-gallery__frame--video">
-                            <?php echo wp_oembed_get($item['video']); ?>
+                            <?php echo wp_oembed_get($item['video']); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- oEmbed-розмітка від ядра WP ?>
                           </div>
                         <?php elseif (!empty($item['image'])) : ?>
 
@@ -114,7 +114,7 @@ $files_box = get_field('files_box')   ?? '';
 
           <?php if ($description) : ?>
             <div class="product-hero__description">
-              <?php echo $description; ?>
+              <?php echo wp_kses_post( $description ); ?>
             </div>
           <?php endif; ?>
         </header>
@@ -161,7 +161,7 @@ $files_box = get_field('files_box')   ?? '';
 
             <?php if (!empty($price_box['text'])) : ?>
               <div class="product-hero__text">
-                <?php echo $price_box['text']; ?>
+                <?php echo wp_kses_post( $price_box['text'] ); ?>
               </div>
             <?php endif; ?>
           </div>

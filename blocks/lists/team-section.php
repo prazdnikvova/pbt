@@ -70,7 +70,7 @@ if ($items) :
             <?php endif; ?>
 
             <?php if ($item_description) : ?>
-                <?php echo $item_description; ?>
+                <?php echo wp_kses_post( $item_description ); ?>
             <?php endif; ?>
           </div>
         </article>

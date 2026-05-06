@@ -20,7 +20,7 @@ $title_id = 'seo-title-' . $uid;
       <?php if ($description) : ?>
         <div class="seo-block__content text-block">
           <div class="seo-block__text seo-text-container" id="<?php echo esc_attr($text_id); ?>">
-            <?php echo $description; ?>
+            <?php echo wp_kses_post( $description ); ?>
           </div>
           <button
             class="seo-block__button read-more-btn"

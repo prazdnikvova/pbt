@@ -1,17 +1,1 @@
-# OS / editor
-.DS_Store
-Thumbs.db
-*.swp
-*~
-.idea/
-.vscode/
-
-# Logs / temp
-*.log
-*.bak
-*.tmp
-
-# Build artifacts (if a toolchain is added later)
-node_modules/
 vendor/
-*.map

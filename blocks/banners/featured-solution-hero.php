@@ -89,7 +89,7 @@ if (!$badge_icon_alt) {
 
         <?php if ($description) : ?>
           <div class="featured-solution-hero__description">
-            <?php echo $description; ?>
+            <?php echo wp_kses_post( $description ); ?>
           </div>
         <?php endif; ?>
 

@@ -9,7 +9,7 @@ $description = get_field('description')   ?? '';
       <div class="h2"><?php echo esc_html($title); ?></div>
     <?php endif; ?>
     <?php if ($description) : ?>
-        <?php echo $description; ?>
+        <?php echo wp_kses_post( $description ); ?>
     <?php endif; ?>
 
     <?php if (have_rows('items')) : ?>
@@ -35,7 +35,7 @@ $description = get_field('description')   ?? '';
 
                 <?php if ($item_text) : ?>
                   <div class="scenario-card__text">
-                    <?php echo $item_text; ?>
+                    <?php echo wp_kses_post( $item_text ); ?>
                   </div>
                 <?php endif; ?>
               </div>

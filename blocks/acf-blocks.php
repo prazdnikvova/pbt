@@ -5,23 +5,23 @@ add_filter('block_categories_all', function ($categories, $editor_context) {
   $custom_categories = [
     [
       'slug'  => 'text',
-      'title' => __('Text', 'additional-fields'),
+      'title' => __('Text', 'pbt'),
     ],
     [
       'slug'  => 'lists',
-      'title' => __('Lists', 'additional-fields'),
+      'title' => __('Lists', 'pbt'),
     ],
     [
       'slug'  => 'banners',
-      'title' => __('Banners', 'additional-fields'),
+      'title' => __('Banners', 'pbt'),
     ],
     [
       'slug'  => 'sliders',
-      'title' => __('Sliders', 'additional-fields'),
+      'title' => __('Sliders', 'pbt'),
     ],
     [
       'slug'  => 'tabs',
-      'title' => __('Tabs', 'additional-fields'),
+      'title' => __('Tabs', 'pbt'),
     ]
   ];
 
@@ -35,7 +35,6 @@ add_action('acf/init', function () {
     return;
   }
 
-   $textdomain = 'pbt';
    $default_supports = [
     'align'  => true,
     'anchor' => true,
@@ -44,8 +43,8 @@ add_action('acf/init', function () {
   $blocks = [
     [
       'name'        => 'spacer',
-      'title'       => __('Spacer', $textdomain),
-      'description' => __('Spacer', $textdomain),
+      'title'       => __('Spacer', 'pbt'),
+      'description' => __('Spacer', 'pbt'),
       'icon'        => 'cover-image',
       'keywords'    => ['spacer'],
       'category'    => 'layout',
@@ -53,8 +52,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'seo-text',
-     'title'       => __('SEO Текст', $textdomain),
-     'description' => __('SEO Текст', $textdomain),
+     'title'       => __('SEO Текст', 'pbt'),
+     'description' => __('SEO Текст', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text'],
      'category'    => 'text',
@@ -63,8 +62,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'text',
-     'title'       => __('Текст', $textdomain),
-     'description' => __('Текст', $textdomain),
+     'title'       => __('Текст', 'pbt'),
+     'description' => __('Текст', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text'],
      'category'    => 'text',
@@ -72,8 +71,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'all-products',
-     'title'       => __('All products', $textdomain),
-     'description' => __('Всі товари', $textdomain),
+     'title'       => __('All products', 'pbt'),
+     'description' => __('Всі товари', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'product'],
      'category'    => 'lists',
@@ -81,8 +80,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'additions-systems',
-     'title'       => __('Additions to systems', $textdomain),
-     'description' => __('Доповнення до систем', $textdomain),
+     'title'       => __('Additions to systems', 'pbt'),
+     'description' => __('Доповнення до систем', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'product'],
      'category'    => 'lists',
@@ -90,8 +89,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'problems-section',
-     'title'       => __('Problems Section', $textdomain),
-     'description' => __('Які проблеми вирішує', $textdomain),
+     'title'       => __('Problems Section', 'pbt'),
+     'description' => __('Які проблеми вирішує', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -99,8 +98,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'addons-list',
-     'title'       => __('Addons List', $textdomain),
-     'description' => __('Опції та додаткові модулі', $textdomain),
+     'title'       => __('Addons List', 'pbt'),
+     'description' => __('Опції та додаткові модулі', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -108,8 +107,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'integration-steps',
-     'title'       => __('Integration Steps', $textdomain),
-     'description' => __('Як інтегрується з платформою', $textdomain),
+     'title'       => __('Integration Steps', 'pbt'),
+     'description' => __('Як інтегрується з платформою', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -117,8 +116,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'how-we-work',
-     'title'       => __('How We Work', $textdomain),
-     'description' => __('Як ми працюємо', $textdomain),
+     'title'       => __('How We Work', 'pbt'),
+     'description' => __('Як ми працюємо', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'steps', 'process'],
      'category'    => 'lists',
@@ -126,8 +125,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'scenarios-grid',
-     'title'       => __('Scenarios Grid', $textdomain),
-     'description' => __('Сценарії використання', $textdomain),
+     'title'       => __('Scenarios Grid', 'pbt'),
+     'description' => __('Сценарії використання', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -135,8 +134,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'title-column-list-right',
-     'title'       => __('Title column and list on the right', $textdomain),
-     'description' => __('Колонка з назвою та список справа', $textdomain),
+     'title'       => __('Title column and list on the right', 'pbt'),
+     'description' => __('Колонка з назвою та список справа', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -144,8 +143,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'access-package',
-     'title'       => __('Access package', $textdomain),
-     'description' => __('Пакет доступу', $textdomain),
+     'title'       => __('Access package', 'pbt'),
+     'description' => __('Пакет доступу', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -153,8 +152,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'work-for-automation',
-     'title'       => __('Work for your automation', $textdomain),
-     'description' => __('Працюємо для вашої автоматизації', $textdomain),
+     'title'       => __('Work for your automation', 'pbt'),
+     'description' => __('Працюємо для вашої автоматизації', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -162,8 +161,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'gallery-pictures-links',
-     'title'       => __('Gallery of pictures and links', $textdomain),
-     'description' => __('Галерея з картинок і посилань', $textdomain),
+     'title'       => __('Gallery of pictures and links', 'pbt'),
+     'description' => __('Галерея з картинок і посилань', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'image'],
      'category'    => 'lists',
@@ -171,8 +170,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'team-section',
-     'title'       => __('Team section', $textdomain),
-     'description' => __('Розділ команди', $textdomain),
+     'title'       => __('Team section', 'pbt'),
+     'description' => __('Розділ команди', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'image'],
      'category'    => 'lists',
@@ -180,8 +179,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'list-certificates',
-     'title'       => __('List of certificates', $textdomain),
-     'description' => __('Список сертифікатів', $textdomain),
+     'title'       => __('List of certificates', 'pbt'),
+     'description' => __('Список сертифікатів', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'image'],
      'category'    => 'lists',
@@ -189,8 +188,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'cooperation-terms',
-     'title'       => __('Cooperation terms', $textdomain),
-     'description' => __('Умови співпраці', $textdomain),
+     'title'       => __('Cooperation terms', 'pbt'),
+     'description' => __('Умови співпраці', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -198,8 +197,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'partnership-advantages',
-     'title'       => __('Partnership advantages', $textdomain),
-     'description' => __('Переваги партнерства', $textdomain),
+     'title'       => __('Partnership advantages', 'pbt'),
+     'description' => __('Переваги партнерства', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -207,8 +206,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'results-metrics',
-     'title'       => __('Results metrics', $textdomain),
-     'description' => __('Показники результатів', $textdomain),
+     'title'       => __('Results metrics', 'pbt'),
+     'description' => __('Показники результатів', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -216,8 +215,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'usage-spheres',
-     'title'       => __('Usage spheres', $textdomain),
-     'description' => __('Сфери використання', $textdomain),
+     'title'       => __('Usage spheres', 'pbt'),
+     'description' => __('Сфери використання', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['lists', 'banner'],
      'category'    => 'lists',
@@ -225,8 +224,8 @@ add_action('acf/init', function () {
    ],
   [
     'name'        => 'automation-solutions',
-    'title'       => __('Automation solutions', $textdomain),
-    'description' => __('Рішення для автоматизації промислового прання', $textdomain),
+    'title'       => __('Automation solutions', 'pbt'),
+    'description' => __('Рішення для автоматизації промислового прання', 'pbt'),
     'icon'        => 'cover-image',
     'keywords'    => ['lists', 'automation', 'solutions'],
     'category'    => 'lists',
@@ -234,8 +233,8 @@ add_action('acf/init', function () {
   ],
    [
      'name'        => 'faq-contakt',
-     'title'       => __('FAQ and Contakt', $textdomain),
-     'description' => __('FAQ and Контакти', $textdomain),
+     'title'       => __('FAQ and Contakt', 'pbt'),
+     'description' => __('FAQ and Контакти', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'banner'],
      'category'    => 'tabs',
@@ -244,8 +243,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'vertical-tabs',
-     'title'       => __('Vertical opening tabs', $textdomain),
-     'description' => __('Таби з вертикальним відкриванням', $textdomain),
+     'title'       => __('Vertical opening tabs', 'pbt'),
+     'description' => __('Таби з вертикальним відкриванням', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'banner'],
      'category'    => 'tabs',
@@ -254,8 +253,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'comparison-table',
-     'title'       => __('Comparison table', $textdomain),
-     'description' => __('Таблиця з порівнянням', $textdomain),
+     'title'       => __('Comparison table', 'pbt'),
+     'description' => __('Таблиця з порівнянням', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'table'],
      'category'    => 'tabs',
@@ -264,8 +263,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'quiz',
-     'title'       => __('Quiz', $textdomain),
-     'description' => __('Опитування і форма', $textdomain),
+     'title'       => __('Quiz', 'pbt'),
+     'description' => __('Опитування і форма', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'table'],
      'category'    => 'tabs',
@@ -274,8 +273,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'product-hero-details',
-     'title'       => __('Product Hero Details', $textdomain),
-     'description' => __('Product Hero Details', $textdomain),
+     'title'       => __('Product Hero Details', 'pbt'),
+     'description' => __('Product Hero Details', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['product', 'banner'],
      'category'    => 'banners',
@@ -284,8 +283,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'cta-banner',
-     'title'       => __('CTA banner', $textdomain),
-     'description' => __('Помарвнчевий банер', $textdomain),
+     'title'       => __('CTA banner', 'pbt'),
+     'description' => __('Помарвнчевий банер', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'banner'],
      'category'    => 'banners',
@@ -293,8 +292,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'cta-banner-blue',
-     'title'       => __('CTA banner blue', $textdomain),
-     'description' => __('Синій банер', $textdomain),
+     'title'       => __('CTA banner blue', 'pbt'),
+     'description' => __('Синій банер', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'banner'],
      'category'    => 'banners',
@@ -302,8 +301,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'workflow-process',
-     'title'       => __('Workflow process', $textdomain),
-     'description' => __('Робочий процес', $textdomain),
+     'title'       => __('Workflow process', 'pbt'),
+     'description' => __('Робочий процес', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'banner'],
      'category'    => 'banners',
@@ -311,8 +310,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'featured-solution-hero',
-     'title'       => __('Featured solution hero', $textdomain),
-     'description' => __('Блок рекомендованих рішень', $textdomain),
+     'title'       => __('Featured solution hero', 'pbt'),
+     'description' => __('Блок рекомендованих рішень', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'banner'],
      'category'    => 'banners',
@@ -320,8 +319,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'column-2-text-img',
-     'title'       => __('2 column text and big image', $textdomain),
-     'description' => __('2 стовпці тексту та велике зображення', $textdomain),
+     'title'       => __('2 column text and big image', 'pbt'),
+     'description' => __('2 стовпці тексту та велике зображення', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'image'],
      'category'    => 'banners',
@@ -329,8 +328,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'rows-with-text-pictures',
-     'title'       => __('Rows with text and pictures', $textdomain),
-     'description' => __('Ряди з текстом та картинками', $textdomain),
+     'title'       => __('Rows with text and pictures', 'pbt'),
+     'description' => __('Ряди з текстом та картинками', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'image'],
      'category'    => 'banners',
@@ -338,8 +337,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'educational-videos',
-     'title'       => __('Educational videos', $textdomain),
-     'description' => __('Навчальні відео', $textdomain),
+     'title'       => __('Educational videos', 'pbt'),
+     'description' => __('Навчальні відео', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'image'],
      'category'    => 'banners',
@@ -347,8 +346,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'hero-about-us',
-     'title'       => __('Hero Section about us', $textdomain),
-     'description' => __('Головний блок про нас', $textdomain),
+     'title'       => __('Hero Section about us', 'pbt'),
+     'description' => __('Головний блок про нас', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'image'],
      'category'    => 'banners',
@@ -356,8 +355,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'partners-cta-hero',
-     'title'       => __('Partners hero CTA', $textdomain),
-     'description' => __('Перший блок партнерам', $textdomain),
+     'title'       => __('Partners hero CTA', 'pbt'),
+     'description' => __('Перший блок партнерам', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'image'],
      'category'    => 'banners',
@@ -365,8 +364,8 @@ add_action('acf/init', function () {
    ],
    [
      'name'        => 'home-hero',
-     'title'       => __('Home hero', $textdomain),
-     'description' => __('Перший блок головна', $textdomain),
+     'title'       => __('Home hero', 'pbt'),
+     'description' => __('Перший блок головна', 'pbt'),
      'icon'        => 'cover-image',
      'keywords'    => ['text', 'image'],
      'category'    => 'banners',

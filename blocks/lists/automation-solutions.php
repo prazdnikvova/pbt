@@ -43,7 +43,7 @@ if (!$items || !is_array($items)) {
 
         $card_tag = $link_url ? 'a' : 'div';
         ?>
-        <<?php echo $card_tag; ?>
+        <<?php echo tag_escape( $card_tag ); ?>
           class="automation-solution-card<?php echo $link_url ? ' automation-solution-card--link' : ''; ?>"
           <?php if ($link_url) : ?>
             href="<?php echo esc_url($link_url); ?>"
@@ -74,7 +74,7 @@ if (!$items || !is_array($items)) {
               </h6>
             <?php endif; ?>
           </div>
-        </<?php echo $card_tag; ?>>
+        </<?php echo tag_escape( $card_tag ); ?>>
       <?php endforeach; ?>
     </div>
   </div>

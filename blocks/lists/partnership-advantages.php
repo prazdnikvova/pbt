@@ -17,7 +17,7 @@ if ($items) :
       </h2>
 
       <?php if ($description) : ?>
-          <?php echo $description; ?>
+          <?php echo wp_kses_post( $description ); ?>
       <?php endif; ?>
     </header>
 
@@ -68,7 +68,7 @@ if ($items) :
             <?php endif; ?>
 
             <?php if ($item_description) : ?>
-                <?php echo $item_description; ?>
+                <?php echo wp_kses_post( $item_description ); ?>
             <?php endif; ?>
           </div>
         </article>

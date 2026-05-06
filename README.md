@@ -1,5 +1,7 @@
 # PBT — WordPress theme for [pbt.com.ua](https://pbt.com.ua)
 
+[![CI](https://github.com/prazdnikvova/pbt/actions/workflows/ci.yml/badge.svg)](https://github.com/prazdnikvova/pbt/actions/workflows/ci.yml)
+
 Custom WordPress theme for a Ukrainian B2B company selling dosing systems and
 IoT solutions for industrial laundries. Started from an inherited codebase and
 turned into a fast, secure, i18n-ready theme — this README is a short case study

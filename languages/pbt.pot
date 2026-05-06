@@ -1,0 +1,1835 @@
+# Copyright (C) 2026 Volodymyr Prazdnikov
+# This file is distributed under the GNU General Public License v3 or Later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PBT 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/pbt\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-05-06T21:37:01+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: pbt\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "PBT"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/prazdnikvova/pbt"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Кастомна тема для pbt.com.ua — системи дозування та IoT-рішення для пралень. Побудована на базі BlankSlate, з ACF Pro та кастомними типами записів (products, additional-product)."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Volodymyr Prazdnikov"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.linkedin.com/in/volodymyr-prazdnikov-2516451ab/"
+msgstr ""
+
+#: 404.php:10
+#: breadcrumbs.php:157
+msgid "Сторінку не знайдено"
+msgstr ""
+
+#: 404.php:13
+msgid "Схоже, такої сторінки не існує або її було переміщено. Перейдіть на"
+msgstr ""
+
+#: 404.php:13
+msgid "головну сторінку або поверніться назад."
+msgstr ""
+
+#: 404.php:17
+msgid "На головну"
+msgstr ""
+
+#: 404.php:24
+msgid "Повернутися назад"
+msgstr ""
+
+#. translators: %s: назва батьківського запису
+#: attachment.php:8
+#, php-format
+msgid "Return to %s"
+msgstr ""
+
+#. translators: %s: назва батьківського запису
+#: attachment.php:8
+msgid "Return to"
+msgstr ""
+
+#: blocks/acf-blocks.php:8
+msgid "Text"
+msgstr ""
+
+#: blocks/acf-blocks.php:12
+msgid "Lists"
+msgstr ""
+
+#: blocks/acf-blocks.php:16
+msgid "Banners"
+msgstr ""
+
+#: blocks/acf-blocks.php:20
+msgid "Sliders"
+msgstr ""
+
+#: blocks/acf-blocks.php:24
+msgid "Tabs"
+msgstr ""
+
+#: blocks/acf-blocks.php:46
+#: blocks/acf-blocks.php:47
+msgid "Spacer"
+msgstr ""
+
+#: blocks/acf-blocks.php:55
+#: blocks/acf-blocks.php:56
+msgid "SEO Текст"
+msgstr ""
+
+#: blocks/acf-blocks.php:65
+#: blocks/acf-blocks.php:66
+msgid "Текст"
+msgstr ""
+
+#: blocks/acf-blocks.php:74
+msgid "All products"
+msgstr ""
+
+#: blocks/acf-blocks.php:75
+msgid "Всі товари"
+msgstr ""
+
+#: blocks/acf-blocks.php:83
+msgid "Additions to systems"
+msgstr ""
+
+#: blocks/acf-blocks.php:84
+msgid "Доповнення до систем"
+msgstr ""
+
+#: blocks/acf-blocks.php:92
+msgid "Problems Section"
+msgstr ""
+
+#: blocks/acf-blocks.php:93
+msgid "Які проблеми вирішує"
+msgstr ""
+
+#: blocks/acf-blocks.php:101
+msgid "Addons List"
+msgstr ""
+
+#: blocks/acf-blocks.php:102
+msgid "Опції та додаткові модулі"
+msgstr ""
+
+#: blocks/acf-blocks.php:110
+msgid "Integration Steps"
+msgstr ""
+
+#: blocks/acf-blocks.php:111
+msgid "Як інтегрується з платформою"
+msgstr ""
+
+#: blocks/acf-blocks.php:119
+msgid "How We Work"
+msgstr ""
+
+#: blocks/acf-blocks.php:120
+#: blocks/banners/workflow-process.php:6
+msgid "Як ми працюємо"
+msgstr ""
+
+#: blocks/acf-blocks.php:128
+msgid "Scenarios Grid"
+msgstr ""
+
+#: blocks/acf-blocks.php:129
+msgid "Сценарії використання"
+msgstr ""
+
+#: blocks/acf-blocks.php:137
+msgid "Title column and list on the right"
+msgstr ""
+
+#: blocks/acf-blocks.php:138
+msgid "Колонка з назвою та список справа"
+msgstr ""
+
+#: blocks/acf-blocks.php:146
+msgid "Access package"
+msgstr ""
+
+#: blocks/acf-blocks.php:147
+msgid "Пакет доступу"
+msgstr ""
+
+#: blocks/acf-blocks.php:155
+msgid "Work for your automation"
+msgstr ""
+
+#: blocks/acf-blocks.php:156
+msgid "Працюємо для вашої автоматизації"
+msgstr ""
+
+#: blocks/acf-blocks.php:164
+msgid "Gallery of pictures and links"
+msgstr ""
+
+#: blocks/acf-blocks.php:165
+msgid "Галерея з картинок і посилань"
+msgstr ""
+
+#: blocks/acf-blocks.php:173
+msgid "Team section"
+msgstr ""
+
+#: blocks/acf-blocks.php:174
+msgid "Розділ команди"
+msgstr ""
+
+#: blocks/acf-blocks.php:182
+msgid "List of certificates"
+msgstr ""
+
+#: blocks/acf-blocks.php:183
+msgid "Список сертифікатів"
+msgstr ""
+
+#: blocks/acf-blocks.php:191
+msgid "Cooperation terms"
+msgstr ""
+
+#: blocks/acf-blocks.php:192
+#: blocks/lists/cooperation-terms.php:5
+msgid "Умови співпраці"
+msgstr ""
+
+#: blocks/acf-blocks.php:200
+msgid "Partnership advantages"
+msgstr ""
+
+#: blocks/acf-blocks.php:201
+msgid "Переваги партнерства"
+msgstr ""
+
+#: blocks/acf-blocks.php:209
+msgid "Results metrics"
+msgstr ""
+
+#: blocks/acf-blocks.php:210
+msgid "Показники результатів"
+msgstr ""
+
+#: blocks/acf-blocks.php:218
+msgid "Usage spheres"
+msgstr ""
+
+#: blocks/acf-blocks.php:219
+msgid "Сфери використання"
+msgstr ""
+
+#: blocks/acf-blocks.php:227
+msgid "Automation solutions"
+msgstr ""
+
+#: blocks/acf-blocks.php:228
+#: blocks/lists/automation-solutions.php:7
+msgid "Рішення для автоматизації промислового прання"
+msgstr ""
+
+#: blocks/acf-blocks.php:236
+msgid "FAQ and Contakt"
+msgstr ""
+
+#: blocks/acf-blocks.php:237
+msgid "FAQ and Контакти"
+msgstr ""
+
+#: blocks/acf-blocks.php:246
+msgid "Vertical opening tabs"
+msgstr ""
+
+#: blocks/acf-blocks.php:247
+msgid "Таби з вертикальним відкриванням"
+msgstr ""
+
+#: blocks/acf-blocks.php:256
+msgid "Comparison table"
+msgstr ""
+
+#: blocks/acf-blocks.php:257
+msgid "Таблиця з порівнянням"
+msgstr ""
+
+#: blocks/acf-blocks.php:266
+msgid "Quiz"
+msgstr ""
+
+#: blocks/acf-blocks.php:267
+msgid "Опитування і форма"
+msgstr ""
+
+#: blocks/acf-blocks.php:276
+#: blocks/acf-blocks.php:277
+msgid "Product Hero Details"
+msgstr ""
+
+#: blocks/acf-blocks.php:286
+msgid "CTA banner"
+msgstr ""
+
+#: blocks/acf-blocks.php:287
+msgid "Помарвнчевий банер"
+msgstr ""
+
+#: blocks/acf-blocks.php:295
+msgid "CTA banner blue"
+msgstr ""
+
+#: blocks/acf-blocks.php:296
+msgid "Синій банер"
+msgstr ""
+
+#: blocks/acf-blocks.php:304
+msgid "Workflow process"
+msgstr ""
+
+#: blocks/acf-blocks.php:305
+msgid "Робочий процес"
+msgstr ""
+
+#: blocks/acf-blocks.php:313
+msgid "Featured solution hero"
+msgstr ""
+
+#: blocks/acf-blocks.php:314
+msgid "Блок рекомендованих рішень"
+msgstr ""
+
+#: blocks/acf-blocks.php:322
+msgid "2 column text and big image"
+msgstr ""
+
+#: blocks/acf-blocks.php:323
+msgid "2 стовпці тексту та велике зображення"
+msgstr ""
+
+#: blocks/acf-blocks.php:331
+msgid "Rows with text and pictures"
+msgstr ""
+
+#: blocks/acf-blocks.php:332
+msgid "Ряди з текстом та картинками"
+msgstr ""
+
+#: blocks/acf-blocks.php:340
+msgid "Educational videos"
+msgstr ""
+
+#: blocks/acf-blocks.php:341
+#: blocks/banners/educational-videos.php:5
+msgid "Навчальні відео"
+msgstr ""
+
+#: blocks/acf-blocks.php:349
+msgid "Hero Section about us"
+msgstr ""
+
+#: blocks/acf-blocks.php:350
+msgid "Головний блок про нас"
+msgstr ""
+
+#: blocks/acf-blocks.php:358
+msgid "Partners hero CTA"
+msgstr ""
+
+#: blocks/acf-blocks.php:359
+msgid "Перший блок партнерам"
+msgstr ""
+
+#: blocks/acf-blocks.php:367
+msgid "Home hero"
+msgstr ""
+
+#: blocks/acf-blocks.php:368
+msgid "Перший блок головна"
+msgstr ""
+
+#: blocks/banners/column-2-text-img.php:7
+msgid "Про платформу"
+msgstr ""
+
+#: blocks/banners/column-2-text-img.php:11
+msgid "Платформа CM2W — це веб-платформа для онлайн-контролю та керування"
+msgstr ""
+
+#: blocks/banners/column-2-text-img.php:11
+msgid "дозуючими системами: ви бачите дані в реальному часі з IoT-пристроїв,"
+msgstr ""
+
+#: blocks/banners/column-2-text-img.php:11
+msgid "віддалено налаштовуєте програми прання та отримуєте звітність,"
+msgstr ""
+
+#: blocks/banners/column-2-text-img.php:11
+msgid "сповіщення і аналітику по витратах та подіях в системі — з телефону,"
+msgstr ""
+
+#: blocks/banners/column-2-text-img.php:11
+msgid "планшета або ПК."
+msgstr ""
+
+#: blocks/banners/column-2-text-img.php:19
+msgid "Інтерфейс платформи CM2W з графіками, звітами та даними моніторингу"
+msgstr ""
+
+#: blocks/banners/educational-videos.php:8
+msgid "Короткі відео допоможуть швидко розібратись з основними можливостями"
+msgstr ""
+
+#: blocks/banners/educational-videos.php:8
+msgid "платформи та сценаріями використання."
+msgstr ""
+
+#: blocks/banners/educational-videos.php:17
+msgid "Огляд платформи CM2W"
+msgstr ""
+
+#: blocks/banners/educational-videos.php:25
+msgid "Налаштування обладнання та підключення"
+msgstr ""
+
+#: blocks/banners/educational-videos.php:32
+msgid "Дивись повний плейлист"
+msgstr ""
+
+#: blocks/banners/educational-videos.php:35
+msgid "Тут ви знайдете повний відеогайд, який допоможе розібратись з устаткуванням."
+msgstr ""
+
+#: blocks/banners/educational-videos.php:38
+msgid "Перейти в плейлист"
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:5
+msgid "Офіційний дистриб’ютор компанії CM2W в Україні."
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:8
+msgid "Технології, що працюють для Людей"
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:18
+msgid "Промислова пральня з дозуючим обладнанням"
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:29
+#: blocks/banners/partners-cta-hero.php:47
+msgid "Фахівці налаштовують дозуючу систему в пральні"
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:37
+msgid "Ключові показники компанії"
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:40
+#: blocks/lists/work-for-automation.php:7
+msgid "Досвід роботи в галузі"
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:45
+#: blocks/banners/partners-cta-hero.php:30
+#: blocks/lists/work-for-automation.php:12
+msgid "Девайсів онлайн"
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:52
+msgid "Pro Business Technologies (PBT) — українська B2B-компанія та технологічний партнер сервісного бізнесу. Ми є офіційним дистриб’ютором CM2W в Україні та забезпечуємо повний цикл впровадження: IoT-рішень для контролю дозування, постачання дозуючого обладнання, підключення до онлайн-платформи CM2W, налаштування, навчання та підтримку. Ми працюємо з компаніями, де важливі рішення для промислового прання: комерційні пральні , HoReCa, клінінгові компанії, промислові комплекси та медичні заклади."
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:55
+msgid "Наша мета — зробити дозування керованим і вимірюваним,<br> а витрати — прозорими та прогнозованими."
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:59
+msgid "Що ми робимо на практиці? Ми постачаємо передові дозуючі системи, контролери, сенсори та підключаємо їх до єдиної онлайн - платформи CM2W. Це дозволяє віддалено контролювати дозування, моніторити витрати миючих засобів та оперативно реагувати на події в системі — все це в одному зручному інтерфейсі."
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:62
+msgid "PBT — ваш технологічний партнер, що поєднує надійність європейського"
+msgstr ""
+
+#: blocks/banners/hero-about-us.php:62
+msgid "обладнання з експертним сервісом."
+msgstr ""
+
+#: blocks/banners/home-hero.php:50
+msgid "Промо відео"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:6
+msgid "Партнерам"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:10
+msgid "PBT співпрацює з компаніями, які працюють із сервісним, промисловим"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:10
+msgid "та HoReCa-бізнесом. Ми надаємо не просто обладнання, а готову"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:10
+msgid "екосистему: дозуючі системи CM2W, платформу управління, навчання та"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:10
+msgid "технічний супровід для масштабування вашого бізнесу."
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:15
+msgid "Офіційні рішення CM2W з повною підтримкою"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:17
+msgid "Технічна та комерційна експертиза від PBT"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:19
+msgid "Готові сценарії для різних типів об’єктів"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:22
+#: blocks/lists/work-for-automation.php:4
+msgid "Ключові показники"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:25
+msgid "Досвід роботи"
+msgstr ""
+
+#: blocks/banners/partners-cta-hero.php:40
+msgid "Стати дилером"
+msgstr ""
+
+#: blocks/banners/product-hero-details.php:16
+msgid "Галерея товару"
+msgstr ""
+
+#: blocks/banners/product-hero-details.php:19
+msgid "Основні зображення товару"
+msgstr ""
+
+#: blocks/banners/product-hero-details.php:46
+msgid "Відкрити зображення на весь екран"
+msgstr ""
+
+#: blocks/banners/product-hero-details.php:68
+msgid "Мініатюри слайдів"
+msgstr ""
+
+#: blocks/banners/product-hero-details.php:211
+msgid "Завантажити"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:5
+msgid "Платформа, яка робить дозування керованим і вимірюваним"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:8
+msgid "CM2W — Це веб-платформа з простим інтерфейсом, яка збирає дані в реальному часі з підключених дозуючих систем і відображає їх у вигляді зрозумілої інформаційної панелі та звітів. Вона створена для задач, де важливі дисципліна процесу, контроль витрат миючих засобів та стабільна якість процесу."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:14
+msgid "Керування та налаштування"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:18
+msgid "Віддалена конфігурація:"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:18
+msgid "Змінюйте налаштування дозування та програми дистанційно — без виїзду на об’єкт."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:21
+msgid "Схематичні налаштування:"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:21
+msgid "Платформа дозволяє візуально налаштовувати логіку й схеми, зміни синхронізуються та застосовуються одразу."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:24
+msgid "Налаштування за шаблоном:"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:24
+msgid "Використовуйте готові шаблони, щоб уніфікувати налаштування та швидше запускати нові об’єкти."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:27
+msgid "Постійний зв’язок і підтримка:"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:27
+msgid "Платформа працює онлайн безперервно та забезпечує оперативну підтримку в режимі 24/7."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:33
+msgid "Схема керування дозуванням у платформі CM2W"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:39
+msgid "Моніторинг і звітність"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:42
+msgid "Платформа робить дані “відчутними”: не просто показує цифри, а допомагає швидко зрозуміти, що відбувається на об’єкті, і приймати рішення на основі фактів."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:46
+msgid "Контроль продуктивності (flow rate та error tracking):"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:46
+msgid "Відстеження подачі засобів для прання, щоб вчасно помічати відхилення та не допускати зривів процесу."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:49
+msgid "Детальні звіти:"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:49
+msgid "Автоматичні регулярні звіти на рівні пристрію, об’єкту, організації. Контроль споживання, залишків та збереження історичних даних."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:52
+msgid "Налаштовувані інформаційні панелі:"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:52
+msgid "Дашборд з віджетами що показує активність, витрати, потоки, помилки, програми, час роботи."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:55
+msgid "Передача даних та інтеграції:"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:55
+msgid "Можливість інтеграцій з зовнішніми системами через API/обмін даними."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:61
+msgid "Звіти та графіки у платформі CM2W"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:67
+msgid "Сповіщення, які не губляться (PNF)"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:69
+msgid "<strong>PNF (Progressive Notification Filter)</strong> — це розумний фільтр сповіщень, який відсіює другорядні повідомлення і надсилає важливі попередження саме тим людям, які відповідають за їх вирішення (наприклад, сервісу чи керівнику об’єкта). Це скорочує час реакції, допомагає швидше усувати проблеми та працювати на випередження, запобігаючи збоям."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:74
+msgid "Налаштування сповіщень у платформі CM2W"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:80
+msgid "Структура доступів і масштабування для мережі"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:82
+msgid "Платформа підтримує зручну систему ролей і прав доступу: ви можете розділити користувачів та їхні права за компанією, філіями та окремими об’єктами. Це дозволяє керувати програмами й налаштуваннями та переглядати звіти на потрібному рівні — від одного об’єкта до всієї мережі."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:86
+msgid "Структура доступів у платформі CM2W"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:92
+msgid "Сенсори та KPI: не тільки “скільки хімії”, а й “чому так”"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:94
+msgid "CM2W передбачає підключення сенсорів для контролю важливих KPI: температура, pH, провідність, вода/енергія, рівень продукту (level alarm) — дані з них використовуються для моніторингу та планування ресурсів."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:98
+msgid "KPI та аналітика витрат у платформі CM2W"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:104
+msgid "Надійність і безпека"
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:106
+msgid "Платформа використовує окрему (виділену) серверну інфраструктуру: дані, пристрої та користувачі ізольовані в межах вашої організації."
+msgstr ""
+
+#: blocks/banners/rows-with-text-pictures.php:110
+msgid "Контроль подій і безпеки у платформі CM2W"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:9
+msgid "Забезпечуємо впровадження та супровід: підбір обладнання,"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:9
+msgid "налаштування, підключення до онлайн платформи та підтримка."
+msgstr ""
+
+#: blocks/banners/workflow-process.php:14
+msgid "Обладнання"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:17
+msgid "Дозуючі системи різних типів і конфігурацій з функціями"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:17
+msgid "температурного вимірювання, контролю залишку засобів, Air Flush."
+msgstr ""
+
+#: blocks/banners/workflow-process.php:19
+msgid "Крок 1"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:26
+msgid "Дозуюче обладнання CM2W"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:39
+#: blocks/tabs/vertical-tabs.php:58
+#: blocks/tabs/vertical-tabs.php:66
+#: footer.php:36
+#: header.php:26
+#: header.php:69
+msgid "Платформа"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:42
+msgid "Підключення до онлайн платформи для віддаленого керування,"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:42
+msgid "моніторингу та контролю."
+msgstr ""
+
+#: blocks/banners/workflow-process.php:44
+msgid "Крок 2"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:51
+msgid "Онлайн платформа CM2W"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:61
+msgid "Аналітика"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:64
+msgid "Звіти про витрати, статуси та ефективність кожного процесу."
+msgstr ""
+
+#: blocks/banners/workflow-process.php:66
+msgid "Крок 3"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:73
+msgid "Аналітика та звіти"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:84
+msgid "Онлайн контроль"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:87
+msgid "Моніторинг систем у реальному часі, зміна налаштувань онлайн,"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:87
+msgid "відстеження помилок та повний контроль бізнесу зі смартфона."
+msgstr ""
+
+#: blocks/banners/workflow-process.php:89
+msgid "Крок 4"
+msgstr ""
+
+#: blocks/banners/workflow-process.php:96
+msgid "Онлайн контроль через смартфон"
+msgstr ""
+
+#: blocks/lists/access-package.php:5
+msgid "Оберіть пакет доступу,"
+msgstr ""
+
+#: blocks/lists/access-package.php:5
+msgid "який підходить вашому бізнесу"
+msgstr ""
+
+#: blocks/lists/access-package.php:8
+msgid "Ми пропонуємо гнучкі пакети впровадження залежно від масштабу об’єкта, рівня автоматизації та потреб у контролі й аналітиці."
+msgstr ""
+
+#: blocks/lists/access-package.php:16
+msgid "Для швидкого старту та оцінки платформи"
+msgstr ""
+
+#: blocks/lists/access-package.php:22
+#: blocks/lists/access-package.php:58
+#: blocks/lists/access-package.php:98
+#: blocks/lists/access-package.php:134
+msgid "Пристрої"
+msgstr ""
+
+#: blocks/lists/access-package.php:27
+#: blocks/lists/access-package.php:103
+#: blocks/lists/access-package.php:139
+msgid "Організації"
+msgstr ""
+
+#: blocks/lists/access-package.php:31
+msgid "3 міс"
+msgstr ""
+
+#: blocks/lists/access-package.php:32
+#: blocks/lists/access-package.php:68
+#: blocks/lists/access-package.php:108
+#: blocks/lists/access-package.php:144
+#: blocks/tabs/comparison-table.php:286
+msgid "Зберігання даних"
+msgstr ""
+
+#: blocks/lists/access-package.php:37
+msgid "Безкоштовно до 3 місяців"
+msgstr ""
+
+#: blocks/lists/access-package.php:38
+msgid "Базовий моніторинг і сповіщення"
+msgstr ""
+
+#: blocks/lists/access-package.php:39
+#: blocks/tabs/comparison-table.php:99
+msgid "Стандартні звіти"
+msgstr ""
+
+#: blocks/lists/access-package.php:40
+#: blocks/lists/access-package.php:75
+msgid "Доступ до API"
+msgstr ""
+
+#: blocks/lists/access-package.php:44
+#: blocks/lists/access-package.php:80
+#: blocks/lists/access-package.php:120
+#: blocks/lists/access-package.php:156
+msgid "Замовити"
+msgstr ""
+
+#: blocks/lists/access-package.php:52
+msgid "Для малих команд та пілотних проєктів"
+msgstr ""
+
+#: blocks/lists/access-package.php:63
+msgid "Організацій"
+msgstr ""
+
+#: blocks/lists/access-package.php:67
+msgid "1 р"
+msgstr ""
+
+#: blocks/lists/access-package.php:73
+msgid "Базовий функціонал і стандартні звіти"
+msgstr ""
+
+#: blocks/lists/access-package.php:74
+msgid "Сповіщення та дашборди"
+msgstr ""
+
+#: blocks/lists/access-package.php:76
+msgid "Без розширеної аналітики та керування ролями"
+msgstr ""
+
+#: blocks/lists/access-package.php:88
+msgid "Популярний"
+msgstr ""
+
+#: blocks/lists/access-package.php:92
+msgid "Для зростаючого бізнесу та операційного контролю"
+msgstr ""
+
+#: blocks/lists/access-package.php:107
+msgid "3 р"
+msgstr ""
+
+#: blocks/lists/access-package.php:113
+msgid "Розширений функціонал"
+msgstr ""
+
+#: blocks/lists/access-package.php:114
+msgid "Ролі та права доступу користувачів"
+msgstr ""
+
+#: blocks/lists/access-package.php:115
+msgid "Аналітична ефективність та актинні повідомлення"
+msgstr ""
+
+#: blocks/lists/access-package.php:116
+msgid "White-label (ПЗ та обладнання)"
+msgstr ""
+
+#: blocks/lists/access-package.php:128
+msgid "Для масштабних рішень та кастомної інфраструктури"
+msgstr ""
+
+#: blocks/lists/access-package.php:149
+msgid "Усе з пакету Pro"
+msgstr ""
+
+#: blocks/lists/access-package.php:150
+msgid "Повний white-label (домен, плати, брендинг)"
+msgstr ""
+
+#: blocks/lists/access-package.php:151
+msgid "Інтеграції з ERP-системами"
+msgstr ""
+
+#: blocks/lists/access-package.php:152
+msgid "Глобальна аналітика (Helicopter view)"
+msgstr ""
+
+#: blocks/lists/additions-systems.php:6
+msgid "Доукомплектуйте свої системи"
+msgstr ""
+
+#: blocks/lists/additions-systems.php:42
+#: blocks/lists/all-products.php:100
+msgid "Дивитись деталі"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:8
+msgid "Ми будуємо партнерські відносини на прозорих умовах, технічній підтримці та"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:8
+msgid "спільному розвитку ринку."
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:14
+msgid "Офіційний статус дистриб’ютора"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:17
+msgid "Ви отримуєте доступ до сертифікованого обладнання, платформи CM2W та"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:17
+msgid "актуальної технічної документації."
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:22
+msgid "Технічний супровід і підтримка"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:25
+msgid "PBT супроводжує вас на етапах проєктування, впровадження та подальшої"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:25
+msgid "експлуатації рішень."
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:30
+msgid "Навчання та сертифікація"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:33
+msgid "Ми проводимо навчання для вашої команди та допомагаємо підтримувати"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:33
+msgid "експертизу відповідно до розвитку технологій."
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:38
+msgid "Гнучка модель співпраці"
+msgstr ""
+
+#: blocks/lists/cooperation-terms.php:41
+msgid "Умови співпраці адаптуються під масштаб бізнесу, регіон та тип клієнтів."
+msgstr ""
+
+#: blocks/lists/gallery-pictures-links.php:6
+msgid "Наші партнери"
+msgstr ""
+
+#: blocks/lists/how-we-work.php:5
+msgid "Крок"
+msgstr ""
+
+#: blocks/lists/list-certificates.php:7
+msgid "Гарантія нашої якості"
+msgstr ""
+
+#: blocks/lists/partnership-advantages.php:7
+msgid "Переваги співпраці з нами"
+msgstr ""
+
+#: blocks/lists/results-metrics.php:4
+msgid "Результати впровадження"
+msgstr ""
+
+#: blocks/lists/results-metrics.php:10
+msgid "Менше часу на налаштування програм завдяки віддаленій конфігурації."
+msgstr ""
+
+#: blocks/lists/results-metrics.php:16
+msgid "Швидший монтаж без зайвих кабелів (у середньому) завдяки бездротовій"
+msgstr ""
+
+#: blocks/lists/results-metrics.php:16
+msgid "інфраструктурі (DIS)."
+msgstr ""
+
+#: blocks/lists/results-metrics.php:22
+msgid "Менші транспортні витрати: менше зайвих виїздів і краща організація"
+msgstr ""
+
+#: blocks/lists/results-metrics.php:22
+msgid "потрібних візитів."
+msgstr ""
+
+#: blocks/lists/results-metrics.php:28
+msgid "Економія часу на контролі та звітності (на прикладі вже існуючих"
+msgstr ""
+
+#: blocks/lists/results-metrics.php:28
+msgid "впроваджень)."
+msgstr ""
+
+#: blocks/lists/results-metrics.php:33
+msgid "*Цифри залежать від типу об’єкта, налаштувань і побудови процесу; вони наведені як результат впроваджень."
+msgstr ""
+
+#: blocks/lists/team-section.php:7
+msgid "Наша команда"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:6
+msgid "Як почати користуватись платформою"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:9
+msgid "Початок роботи з CM2W не потребує складних технічних дій."
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:12
+msgid "Ми супроводжуємо клієнта на кожному етапі — від першого підключення"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:12
+msgid "до повноцінної експлуатації системи."
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:22
+msgid "Отримати консультацію"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:26
+msgid "Етапи початку роботи з платформою"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:31
+msgid "Підключення обладнання"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:33
+msgid "Ми підключаємо дозуючі системи та перевіряємо коректність передачі даних."
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:41
+msgid "Базове налаштування"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:43
+msgid "Платформа налаштовується під ваші процеси, об’єкти та ролі доступу."
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:51
+msgid "Навчання користувачів"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:53
+msgid "Команда отримує інструкції та доступи для щоденної роботи."
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:61
+msgid "Запуск і контроль"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:63
+msgid "Система переходить у робочий режим з повним моніторингом і сповіщеннями."
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:71
+msgid "Підтримка та розвиток"
+msgstr ""
+
+#: blocks/lists/title-column-list-right.php:73
+msgid "Ми супроводжуємо клієнта після запуску та допомагаємо масштабувати рішення."
+msgstr ""
+
+#: blocks/lists/usage-spheres.php:6
+msgid "Сфера використання"
+msgstr ""
+
+#: blocks/lists/usage-spheres.php:42
+msgid "Деталі"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:18
+msgid "Контроль процесу дозування без людського фактору"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:24
+msgid "Моніторинг обладнання та аналітика в реальному часі"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:30
+msgid "Працюємо для вас та вашої автоматизації"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:33
+msgid "Ми впроваджуємо рішення, які допомагають бізнесу контролювати"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:33
+msgid "процеси, зменшувати витрати та масштабуватись без втрати якості й"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:33
+msgid "стандартів."
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:43
+msgid "Повний контроль процесу"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:46
+msgid "Отримуйте прозорість кожного циклу дозування: від об’єму подачі до"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:46
+msgid "вартості використаних мийних засобів. Усі дані доступні в одному"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:46
+msgid "інтерфейсі 24/7."
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:54
+msgid "Зменшення витрат і втрат"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:57
+msgid "Точне дозування мінімізує перевитрати мийних засобів, знижує кількість"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:57
+msgid "помилок персоналу та допомагає оптимізувати операційні витрати."
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:65
+msgid "Віддалене керування"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:68
+msgid "Змінюйте налаштування, коригуйте параметри та реагуйте на інциденти"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:68
+msgid "дистанційно. Це економить час сервісної команди та зменшує витрати на"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:68
+msgid "обслуговування."
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:76
+msgid "Легке масштабування"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:79
+msgid "Платформа легко підключає нові об’єкти, пристрої та локації. Ви"
+msgstr ""
+
+#: blocks/lists/work-for-automation.php:79
+msgid "зберігаєте централізований контроль навіть при зростанні бізнесу."
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:6
+msgid "Порівняння тарифів платформи"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:20
+msgid "Характеристики"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:39
+msgid "Основні функції"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:57
+msgid "Кількість підключених пристроїв"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:58
+#: blocks/tabs/comparison-table.php:60
+#: blocks/tabs/comparison-table.php:61
+#: blocks/tabs/comparison-table.php:65
+#: blocks/tabs/comparison-table.php:66
+#: blocks/tabs/comparison-table.php:67
+#: blocks/tabs/comparison-table.php:68
+#: blocks/tabs/comparison-table.php:72
+#: blocks/tabs/comparison-table.php:73
+#: blocks/tabs/comparison-table.php:74
+#: blocks/tabs/comparison-table.php:75
+#: blocks/tabs/comparison-table.php:79
+#: blocks/tabs/comparison-table.php:80
+#: blocks/tabs/comparison-table.php:81
+#: blocks/tabs/comparison-table.php:82
+#: blocks/tabs/comparison-table.php:290
+msgid "Безліміт"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:59
+msgid "До 50"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:64
+msgid "Кількість користувачів"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:71
+msgid "Кількість об'єктів"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:78
+msgid "Кількість організацій"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:85
+msgid "Налаштування та функції додатка"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:92
+msgid "Сповіщення про тривоги"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:106
+msgid "Експорт стандартних звітів (PDF / Excel)"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:113
+msgid "Дашборди для локального телебачення"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:120
+msgid "Інтеграція датчиків рівня"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:127
+msgid "Інтеграція датчиків температури"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:148
+msgid "Звітність"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:166
+msgid "Пристрої та дашборди (включно з функцією спільного доступу)"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:173
+msgid "Звіти за розкладом"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:180
+msgid "Звіт про ефективність обладнання"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:187
+msgid "Звіт про активність користувачів"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:194
+msgid "Загальний огляд"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:215
+msgid "Управління платформою"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:233
+msgid "Групи користувачів"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:240
+msgid "Ролі та права доступу"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:247
+msgid "Історія налаштувань пристроїв"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:268
+msgid "Дані"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:287
+msgid "3 місяці"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:288
+msgid "1 рік"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:289
+msgid "3 роки"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:293
+msgid "Експорт необроблених даних"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:332
+msgid "Для програмної платформи"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:339
+msgid "Для апаратного забезпечення"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:346
+msgid "Хостинг платформи під власним доменом"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:353
+msgid "Для друкованих плат (електроніка)"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:375
+msgid "Можливості індивідуальної розробки"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:376
+msgid "(за додатковою домовленістю)"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:395
+msgid "Доступ до документації щодо API CM2W"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:402
+msgid "Індивідуальна інтеграція з ERP-системами"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:409
+msgid "Інфраструктура виділених серверів"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:416
+msgid "Інструмент штучного інтелекту (у розробці)"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:423
+msgid "Інструмент бізнес-аналітики (у розробці)"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:430
+msgid "Розробка програмного забезпечення та функцій на замовлення"
+msgstr ""
+
+#: blocks/tabs/comparison-table.php:437
+msgid "Розробка друкованих плат"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:6
+msgid "Чи можна підключити вже встановлену систему дозування до платформи?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:7
+msgid "Так. Платформа підтримує інтеграцію з більшістю існуючих систем через IoT-модуль або API. У більшості випадків заміна обладнання не потрібна."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:10
+msgid "Скільки часу займає підключення?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:11
+msgid "Залежно від конфігурації об’єкта, базове підключення може займати від кількох годин до кількох днів."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:14
+msgid "Чи можна керувати системою дозування віддалено?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:15
+msgid "Так, наші розумні дозатори оснащені WiFi/GSM-модулями та інтегровані з IoT-платформою. Ви можете в режимі реального часу відстежувати облік витрат засобів для прання в пральні, змінювати програми прання віддалено та отримувати сповіщення про порожні каністри прямо на смартфон."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:18
+msgid "Що таке система дозування і для чого вона використовується?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:19
+msgid "Це система, яка автоматично подає потрібну кількість мийного або хімічного засобу для стабільної якості процесу та економії ресурсу."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:22
+msgid "Які типи систем дозування існують?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:23
+msgid "Є локальні, централізовані, багатоканальні та промислові системи — вибір залежить від масштабу об’єкта та задачі."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:26
+msgid "Яке обслуговування потрібне для системи дозування?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:27
+msgid "Рекомендовані регулярна перевірка магістралей, калібрування, очищення вузлів та контроль залишку засобів."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:30
+msgid "Який термін служби системи дозування?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:31
+msgid "За коректної експлуатації та сервісного обслуговування система може працювати багато років без втрати точності."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:34
+msgid "Як система дозування допомагає економити на професійному пранні?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:35
+msgid "Автоматизація зменшує «людський фактор» та перевитрати засобів для прання. Системи дозують рідкі засоби з високою точністю. Це дозволяє зменшити витрати та знизити навантаження на персонал."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:38
+msgid "У чому перевага перистальтичних насосів у ваших системах?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:39
+msgid "Ми використовуємо високопродуктивні перистальтичні дозуючі насоси (до 600 мл/хв), оскільки вони ідеально підходять для в’язких та агресивних рідин. Засоби для прання контактують лише з трубкою, що робить насос надійним, легким у заміні та стійким до лугів, кислот і гіпохлориту натрію."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:42
+msgid "Для яких типів пральних машин підходить наше обладнання?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:43
+msgid "Наше обладнання універсальне та інтегрується з професійними пральними машинами будь-яких типів і торговельних марок. Вибір систем залежить від кількості пральних машин на об’єкті. Mini Multi System (MMS) розроблена для невеликих пралень (1–2 машини), Multi System (MS) — для комерційних об’єктів середнього розміру, а пневматична система CTDS — для індустріальних тунельних машин та завантажень від 50 кг."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:46
+msgid "Як захистити систему від кристалізації хімії в трубках?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:47
+msgid "У системах, які постачає компанія PBT, реалізовано технології Air Flush (продувка повітрям) та Water Flush (промивання водою). Після кожного циклу магістралі очищуються, що запобігає змішуванню реагентів та кристалізації агресивних пральних засобів, значно подовжуючи термін служби всієї станції."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:56
+msgid "Часті питання про<br>системи дозування"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:60
+msgid "Тут зібрані відповіді на найпоширеніші запитання про роботу платформи CM2W, її можливості, доступи та технічну підтримку."
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:65
+msgid "Залишились питання або маєте пропозиції?"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:69
+msgid "Зв’яжіться з нашою підтримкою:"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:96
+msgid "Або заповніть форму, надішліть запит і наші менеджери зв’яжуться з Bами"
+msgstr ""
+
+#: blocks/tabs/faq-contakt.php:99
+msgid "Надіслати запит"
+msgstr ""
+
+#: blocks/tabs/quiz.php:43
+msgid "Результат після проходження опитування"
+msgstr ""
+
+#. translators: %d — кількість питань
+#: blocks/tabs/quiz.php:126
+#, php-format
+msgid "Лишилось %d питань"
+msgstr ""
+
+#: blocks/tabs/quiz.php:227
+msgid "Оберіть один варіант відповіді"
+msgstr ""
+
+#: blocks/tabs/quiz.php:231
+msgid "Далі"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:5
+msgid "Наша екосистема"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:8
+msgid "PBT будує цілісну екосистему рішень для автоматизації та контролю сервісних процесів."
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:8
+msgid "Ми поєднуємо обладнання, програмну платформу та експертний супровід, щоб клієнт"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:8
+msgid "отримував стабільний результат, а не набір окремих компонентів."
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:20
+#: blocks/tabs/vertical-tabs.php:28
+msgid "Системи і обладнання"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:31
+msgid "Ми постачаємо професійні дозуючі системи, контролери та сенсори,"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:31
+msgid "розроблені для безперервної роботи в умовах високого навантаження."
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:31
+msgid "Обладнання забезпечує точне дозування хімії, стабільну якість"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:31
+msgid "процесів і готовність до підключення до платформи CM2W."
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:34
+#: blocks/tabs/vertical-tabs.php:72
+#: blocks/tabs/vertical-tabs.php:110
+msgid "Дивитись каталог"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:41
+msgid "Дозуюча система та обладнання"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:69
+msgid "Хмарна платформа CM2W об’єднує всі об’єкти в єдиному інтерфейсі."
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:69
+msgid "Вона забезпечує віддалений контроль, аналітику витрат, аудит подій"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:69
+msgid "і сповіщення в реальному часі."
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:79
+msgid "Платформа CM2W"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:96
+#: blocks/tabs/vertical-tabs.php:104
+msgid "Встановлення і обслуговування"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:107
+msgid "Ми супроводжуємо клієнта на всіх етапах: від налаштування"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:107
+msgid "обладнання до підтримки після запуску. Навчання персоналу, сервіс"
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:107
+msgid "і технічна підтримка — частина нашого підходу."
+msgstr ""
+
+#: blocks/tabs/vertical-tabs.php:117
+msgid "Встановлення і обслуговування систем"
+msgstr ""
+
+#: blocks/text/seo-text.php:31
+msgid "Читати більше"
+msgstr ""
+
+#: breadcrumbs.php:10
+#: single-products.php:17
+#: single.php:17
+msgid "Головна"
+msgstr ""
+
+#: breadcrumbs.php:27
+#: breadcrumbs.php:61
+msgid "Блог"
+msgstr ""
+
+#. translators: %s: пошуковий запит
+#: breadcrumbs.php:152
+#, php-format
+msgid "Пошук: %s"
+msgstr ""
+
+#. translators: %s: імʼя автора
+#: breadcrumbs.php:166
+#, php-format
+msgid "Автор: %s"
+msgstr ""
+
+#: breadcrumbs.php:191
+#: single-products.php:7
+#: single.php:7
+msgid "Хлібні крихти"
+msgstr ""
+
+#: comments.php:11
+#: comments.php:19
+msgid "Comments Navigation"
+msgstr ""
+
+#: comments.php:30
+msgctxt "comments count"
+msgid "Trackback or Pingback"
+msgid_plural "Trackbacks and Pingbacks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: entry-footer.php:2
+msgid "Categories: "
+msgstr ""
+
+#: entry-footer.php:4
+msgid "Comments"
+msgstr ""
+
+#: footer.php:17
+msgid "Українська B2B-компанія. Обладнання, платформа та експертна підтримка для керованої автоматизації бізнес-процесів"
+msgstr ""
+
+#: footer.php:23
+msgid "Компанія"
+msgstr ""
+
+#: footer.php:33
+#: header.php:24
+#: header.php:67
+msgid "Про компанію"
+msgstr ""
+
+#: footer.php:34
+#: header.php:29
+#: header.php:72
+msgid "Контакти"
+msgstr ""
+
+#: footer.php:35
+#: header.php:25
+#: header.php:68
+#: single-products.php:28
+#: single.php:28
+msgid "Каталог"
+msgstr ""
+
+#: footer.php:37
+msgid "Пакетні рішення"
+msgstr ""
+
+#: footer.php:38
+#: header.php:28
+#: header.php:71
+msgid "Дистриб'юторам"
+msgstr ""
+
+#: footer.php:45
+msgid "Дозуючі системи"
+msgstr ""
+
+#: footer.php:66
+msgid "Контактні дані"
+msgstr ""
+
+#: footer.php:73
+#: page-contacts.php:24
+msgid "м. Київ, вул. Олекси Тихого, 94"
+msgstr ""
+
+#: footer.php:109
+msgid "Політика Конфіденційності"
+msgstr ""
+
+#: footer.php:110
+msgid "Правила користування"
+msgstr ""
+
+#: footer.php:124
+#: footer.php:125
+msgid "Закрити"
+msgstr ""
+
+#: footer.php:131
+msgid "Форма зворотнього зв’язку"
+msgstr ""
+
+#: footer.php:135
+msgid "Заповність форму і ми зв’яжимося з вами найближчим часом:"
+msgstr ""
+
+#: functions.php:21
+msgid "Main Menu"
+msgstr ""
+
+#. translators: %s: прихований текст «читати далі»
+#: functions.php:133
+#: functions.php:140
+#, php-format
+msgid "...%s"
+msgstr ""
+
+#: functions.php:154
+msgid "Sidebar Widget Area"
+msgstr ""
+
+#: header.php:18
+msgid "Логотип"
+msgstr ""
+
+#: header.php:23
+msgid "Основна навігація"
+msgstr ""
+
+#: header.php:27
+#: header.php:70
+msgid "Пакети доступу"
+msgstr ""
+
+#: header.php:33
+msgid "Зв’язатися з нами"
+msgstr ""
+
+#: header.php:40
+#: header.php:82
+msgid "Зв’яжіться з нами"
+msgstr ""
+
+#: header.php:45
+#: header.php:87
+msgid "Консультація"
+msgstr ""
+
+#: header.php:47
+msgid "Подзвонити"
+msgstr ""
+
+#: header.php:53
+msgid "Відкрити меню"
+msgstr ""
+
+#. translators: %s: стрілка навігації
+#: nav-below.php:3
+#, php-format
+msgid "%s older"
+msgstr ""
+
+#. translators: %s: стрілка навігації
+#: nav-below.php:5
+#, php-format
+msgid "newer %s"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Contacts Page"
+msgstr ""
+
+#: page-contacts.php:13
+msgid "Наші контакти"
+msgstr ""
+
+#: page-contacts.php:16
+msgid "Ми відкриті до співпраці та завжди на зв’язку з нашими клієнтами й партнерами. Звертайтесь до нас, якщо вам потрібна консультація, підбір рішення або детальніша інформація про впровадження та можливості платформи. Наша команда допоможе зорієнтуватися в рішеннях, відповість на запитання та підкаже оптимальний сценарій для вашого бізнесу."
+msgstr ""
+
+#: page-contacts.php:44
+msgid "Форма зворотного зв’язку"
+msgstr ""
+
+#: page-contacts.php:47
+msgid "Заповність форму і ми зв’яжимось з вами найближчим часом"
+msgstr ""
+
+#: page-contacts.php:63
+msgid "Карта розташування Pro Business Technologies"
+msgstr ""
+
+#: page-contacts.php:74
+msgid "Приєднуйся до нашої<br>партнерської мережі"
+msgstr ""
+
+#: page-contacts.php:78
+msgid "Ми допоможемо підібрати оптимальну конфігурацію обладнання та платформи, впровадити рішення під ваші задачі й забезпечити стабільний результат."
+msgstr ""
+
+#: page-contacts.php:82
+msgid "Дізнатись більше"
+msgstr ""
+
+#: page-contacts.php:85
+msgid "Стати партнером"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Home Page"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Text Page"
+msgstr ""
+
+#. translators: %s: пошуковий запит
+#: search.php:4
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: search.php:13
+msgid "Nothing Found"
+msgstr ""
+
+#: search.php:16
+msgid "Sorry, nothing matched your search. Please try again."
+msgstr ""

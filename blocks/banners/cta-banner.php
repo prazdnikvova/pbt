@@ -15,7 +15,7 @@ $tekst_knopky = get_field('tekst_knopky')   ?? '';
         <?php endif; ?>
         <?php if ($description) : ?>
           <div class="cta-banner__text">
-              <?php echo $description; ?>
+              <?php echo wp_kses_post( $description ); ?>
           </div>
         <?php endif; ?>
         <?php if ($description) : ?>

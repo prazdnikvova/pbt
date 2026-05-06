@@ -2,7 +2,7 @@
 $title = trim((string) (get_field('title') ?? ''));
 $description = get_field('description') ?? '';
 $items = get_field('items');
-$step_label = trim((string) (get_field('step_label') ?? __('Крок', 'additional-fields')));
+$step_label = trim((string) (get_field('step_label') ?? __('Крок', 'pbt')));
 $section_id = !empty($block['anchor']) ? $block['anchor'] : 'how-we-work-' . $block['id'];
 
 if (!$items || !is_array($items)) {
@@ -22,7 +22,7 @@ if (!$items || !is_array($items)) {
 
         <?php if ($description) : ?>
           <div class="how-we-work__description">
-            <?php echo $description; ?>
+            <?php echo wp_kses_post( $description ); ?>
           </div>
         <?php endif; ?>
       </header>

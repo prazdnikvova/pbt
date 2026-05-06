@@ -148,6 +148,7 @@ if (!function_exists('pbt_the_breadcrumbs')) {
             }
         } elseif (is_search()) {
             $items[] = [
+                /* translators: %s: пошуковий запит */
                 'label' => sprintf(__('Пошук: %s', 'pbt'), get_search_query()),
                 'url'   => '',
             ];
@@ -161,7 +162,8 @@ if (!function_exists('pbt_the_breadcrumbs')) {
 
             if ($author) {
                 $items[] = [
-                    'label' => sprintf(__('Автор: %s', 'pbt'), $author->display_name),
+                    /* translators: %s: імʼя автора */
+                'label' => sprintf(__('Автор: %s', 'pbt'), $author->display_name),
                     'url'   => '',
                 ];
             }

@@ -31,6 +31,7 @@ function pbt_close_rest_users( $endpoints ) {
  */
 add_action( 'template_redirect', 'pbt_block_author_pages', 0 );
 function pbt_block_author_pages() {
+	// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- лише читання ознаки enumeration-спроби, не обробка форми
 	if ( is_author() || ( ! is_admin() && isset( $_GET['author'] ) ) ) {
 		global $wp_query;
 		$wp_query->set_404();
@@ -42,6 +43,7 @@ function pbt_block_author_pages() {
 // Не дати canonical-редіректу перетворити ?author=N на /author/<login>/
 add_filter( 'redirect_canonical', 'pbt_no_author_canonical' );
 function pbt_no_author_canonical( $redirect_url ) {
+	// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- лише читання ознаки enumeration-спроби, не обробка форми
 	if ( isset( $_GET['author'] ) || false !== strpos( (string) $redirect_url, '/author/' ) ) {
 		return false;
 	}

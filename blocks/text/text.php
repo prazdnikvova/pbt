@@ -7,11 +7,11 @@ $description = get_field('description')   ?? '';
   <div class="container">
     <article>
       <?php if ($title) : ?>
-          <?php echo $title; ?>
+          <?php echo wp_kses_post( $title ); ?>
       <?php endif; ?>
       <?php if ($description) : ?>
         <div class="text-block">
-            <?php echo $description; ?>
+            <?php echo wp_kses_post( $description ); ?>
         </div>
       <?php endif; ?>
     </article>

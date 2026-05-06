@@ -40,7 +40,7 @@ if ($products_query->have_posts()) :
       <?php endif; ?>
     <?php endif; ?>
     <?php if ($description) : ?>
-        <?php echo $description; ?>
+        <?php echo wp_kses_post( $description ); ?>
     <?php endif; ?>
     <div class="systems-overview__grid">
       <?php while ($products_query->have_posts()) : $products_query->the_post(); ?>
