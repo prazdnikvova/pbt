@@ -10,7 +10,7 @@
       <div class="site-footer__top">
         <div class="site-footer__brand">
           <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="site-footer__logo" aria-label="Pro Business Technologies">
-            <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/logo-f.png' ) ); ?>" alt="Pro Business Technologies">
+            <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/logo-f.png' ) ); ?>" alt="Pro Business Technologies" loading="lazy">
           </a>
 
           <p class="site-footer__about">
@@ -69,21 +69,21 @@
           <ul class="footer-contact-list">
             <li>
               <span class="footer-contact-list__icon">
-                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/tdesign_location-filled.png' ) ); ?>" alt="" aria-hidden="true">
+                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/tdesign_location-filled.png' ) ); ?>" alt="" aria-hidden="true" loading="lazy">
               </span>
               <span>м. Київ, вул. Олекси Тихого, 94</span>
             </li>
 
             <li>
               <span class="footer-contact-list__icon">
-                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/fluent_phone-16-filled.png' ) ); ?>" alt="" aria-hidden="true">
+                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/fluent_phone-16-filled.png' ) ); ?>" alt="" aria-hidden="true" loading="lazy">
               </span>
               <a href="tel:+380504110404">+38 (050) 411-0404</a>
             </li>
 
             <li>
               <span class="footer-contact-list__icon">
-                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_round-mail.png' ) ); ?>" alt="" aria-hidden="true">
+                <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_round-mail.png' ) ); ?>" alt="" aria-hidden="true" loading="lazy">
               </span>
               <a href="mailto:info@pbt.com.ua">info@pbt.com.ua</a>
             </li>
@@ -91,7 +91,7 @@
 
           <div class="footer-socials">
             <a href="#" aria-label="Telegram">
-              <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_baseline-telegram-w.png' ) ); ?>" alt="" aria-hidden="true">
+              <img src="<?php echo esc_url( home_url( '/wp-content/uploads/2026/03/ic_baseline-telegram-w.png' ) ); ?>" alt="" aria-hidden="true" loading="lazy">
             </a>
           </div>
         </div>

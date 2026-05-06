@@ -79,6 +79,7 @@ $files_box = get_field('files_box')   ?? '';
                             <img
                               src="<?php echo esc_url($item['image']['sizes']['thumbnail']); ?>"
                               alt="<?php echo esc_attr($item['image']['title']); ?>"
+                              loading="lazy"
                             >
                           <?php endif; ?>
 
@@ -87,6 +88,7 @@ $files_box = get_field('files_box')   ?? '';
                               <img
                                 src="<?php echo esc_url($item['image']['sizes']['thumbnail']); ?>"
                                 alt="<?php echo esc_attr($item['image']['title']); ?>"
+                                loading="lazy"
                               >
                             <?php endif; ?>
                             <span class="product-gallery__play-badge" aria-hidden="true"></span>
@@ -198,9 +200,10 @@ $files_box = get_field('files_box')   ?? '';
                             <img
                               src="<?php echo esc_url($item['icon']['url']); ?>"
                               alt="<?php echo esc_attr($item['item_title']); ?>"
+                              loading="lazy"
                             >
                           <?php else : ?>
-                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/icons/proicons_document.svg'); ?>" alt="">
+                            <img src="<?php echo esc_url(get_template_directory_uri() . '/assets/icons/proicons_document.svg'); ?>" alt="" loading="lazy">
                           <?php endif; ?>
                         </span>
                         <span class="product-files__name"><?php echo esc_html($item['item_title']); ?></span>
