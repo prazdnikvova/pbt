@@ -36,6 +36,7 @@
               <li><a href="<?php echo esc_url( home_url( '/products/' ) ); ?>">Каталог</a></li>
               <li><a href="<?php echo esc_url( home_url( '/pro-platformu/' ) ); ?>">Платформа</a></li>
               <li><a href="<?php echo esc_url( home_url( '/paketni-rishennya/' ) ); ?>">Пакетні рішення</a></li>
+              <li><a href="<?php echo esc_url( home_url( '/partneram/' ) ); ?>">Дистриб'юторам</a></li>
             </ul>
           </div>
         </div>

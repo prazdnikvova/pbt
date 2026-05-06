@@ -25,6 +25,7 @@
           <a class="nav__link" href="<?php echo esc_url( home_url( '/products/' ) ); ?>">Каталог</a>
           <a class="nav__link" href="<?php echo esc_url( home_url( '/pro-platformu/' ) ); ?>">Платформа</a>
           <a class="nav__link" href="<?php echo esc_url( home_url( '/paketni-rishennya/' ) ); ?>">Пакети доступу</a>
+          <a class="nav__link" href="<?php echo esc_url( home_url( '/partneram/' ) ); ?>">Дистриб'юторам</a>
           <a class="nav__link" href="<?php echo esc_url( home_url( '/contacts/' ) ); ?>">Контакти</a>
         </nav>
 
@@ -67,6 +68,7 @@
           <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/products/' ) ); ?>">Каталог</a>
           <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/pro-platformu/' ) ); ?>">Платформа</a>
           <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/paketni-rishennya/' ) ); ?>">Пакети доступу</a>
+          <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/partneram/' ) ); ?>">Дистриб'юторам</a>
           <a class="mobile-menu__link" href="<?php echo esc_url( home_url( '/contacts/' ) ); ?>">Контакти</a>
 
           <div class="mobile-menu__bottom">
