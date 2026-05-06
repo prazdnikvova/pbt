@@ -1,0 +1,247 @@
+.training-videos {
+  padding: 88px 0;
+  background-color: var(--c-blue-bg);
+}
+
+.training-videos__header {
+  max-width: 760px;
+  margin: 0 auto 72px;
+  text-align: center;
+}
+
+.training-videos__title {
+  margin-bottom: 24px;
+}
+
+.training-videos__text {
+  margin: 0 auto;
+}
+
+.training-videos__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.video-card,
+.video-playlist-card {
+  min-width: 0;
+}
+
+.video-card__link,
+.video-playlist-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px;
+  border-radius: 24px;
+  background-color: var(--c-white);
+  text-decoration: none;
+}
+
+.video-card__link {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.video-card__link:hover,
+.video-card__link:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(11, 38, 57, 0.08);
+}
+
+.video-card__link:focus-visible,
+.video-playlist-card__button:focus-visible {
+  outline: 2px solid var(--c-orange);
+  outline-offset: 3px;
+}
+
+.video-card__media {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  background-color: var(--c-deepblue);
+}
+
+.video-card__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(11, 38, 57, 0.42);
+}
+
+.video-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+}
+
+.video-card__frame {
+  overflow: hidden;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  background-color: var(--c-deepblue);
+  aspect-ratio: 16 / 9;
+}
+
+.video-card__frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-card__play {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background-color: var(--c-orange);
+  transform: translate(-50%, -50%);
+}
+
+.video-card__play::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 53%;
+  width: 0;
+  height: 0;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid transparent;
+  border-left: 22px solid var(--c-white);
+  transform: translate(-50%, -50%);
+}
+
+.video-card__title {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  color: var(--c-deepblue);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+
+.video-playlist-card {
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.video-playlist-card__icon {
+  width: 52px;
+  height: 36px;
+  margin-bottom: 36px;
+  border-radius: 9px;
+  background-color: #ff0000;
+  position: relative;
+}
+
+.video-playlist-card__icon::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 13px solid var(--c-white);
+  transform: translate(-50%, -50%);
+}
+
+.video-playlist-card__title {
+  margin-bottom: 24px;
+  color: var(--c-deepblue);
+}
+
+.video-playlist-card__text {
+  margin-bottom: 40px;
+}
+
+.video-playlist-card__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 14px 32px;
+  border-radius: 999px;
+  background-color: var(--c-orange);
+  color: var(--c-white);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.video-playlist-card__button:hover {
+  background-color: var(--c-orange-h);
+}
+
+@media (max-width: 1200px) {
+  .training-videos {
+    padding: 72px 0;
+  }
+
+  .training-videos__grid {
+    gap: 24px;
+  }
+
+  .video-card__link,
+  .video-playlist-card {
+    padding: 20px;
+  }
+
+}
+@media (max-width: 991px) {
+  .training-videos__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-videos__header {
+    margin-bottom: 48px;
+  }
+
+  .video-card__title {
+    -webkit-line-clamp: 2;
+  }
+
+}
+@media (max-width: 576px) {
+  .training-videos {
+    padding: 56px 0;
+  }
+
+  .training-videos__header {
+    margin-bottom: 40px;
+  }
+
+  .video-card__link,
+  .video-playlist-card {
+    padding: 16px;
+    border-radius: 20px;
+  }
+
+  .video-card__media {
+    margin-bottom: 24px;
+  }
+
+  .video-card__play {
+    width: 88px;
+    height: 88px;
+  }
+
+  .video-playlist-card {
+    padding: 32px 24px;
+  }
+
+  .video-playlist-card__button {
+    width: 100%;
+  }
+
+}

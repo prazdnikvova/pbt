@@ -1,0 +1,128 @@
+.addons {
+  padding: 80px 0;
+  background-color: var(--c-blue-bg);
+}
+
+.addons__inner {
+  display: grid;
+  grid-template-columns: 1fr 716px;
+  gap: 24px;
+  align-items: start;
+}
+
+.addons__list {
+  display: grid;
+  gap: 24px;
+}
+
+.addons-card {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: var(--c-white);
+}
+
+.addons-card__image {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 160px;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: var(--c-lightblue);
+}
+
+.addons-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.addons-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.addons-card__title {
+  margin-bottom: 8px;
+  color: var(--c-deepblue);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.addons-card__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background-color: var(--c-orange);
+  color: var(--c-white);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.addons-card__link:hover {
+  box-shadow: 0px 4px 4px 0px #58001B33;
+}
+
+.addons-card__link:active {
+  transform: translateY(2px);
+}
+
+@media (max-width: 1200px) {
+  .addons {
+    padding: 60px 0;
+  }
+
+  .addons__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+}
+@media (max-width: 576px) {
+  .addons {
+    padding: 56px 0;
+  }
+
+  .addons__inner {
+    gap: 24px;
+  }
+
+  .addons__list {
+    gap: 16px;
+  }
+
+  .addons-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .addons-card__image {
+    min-height: 260px;
+  }
+
+  .addons-card__title {
+    margin-bottom: 8px;
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .addons-card__link {
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 16px;
+  }
+
+}

@@ -390,8 +390,15 @@ add_action('acf/init', function () {
 
   // Асети блока: підключаються лише на сторінках, де блок реально присутній.
   // Хендли реєструються в pbt_register_assets() (functions.php).
-  if (!empty($b['assets'])) {
-    $asset_handles = $b['assets'];
+  // Блоковий CSS з pbt_block_style_map() додається автоматично; основний шлях
+  // для нього — has_block у pbt_enqueue_assets (head), це страховка (footer)
+  // для рендера поза контентом і для превʼю в редакторі.
+  $style_map = pbt_block_style_map();
+  $asset_handles = $b['assets'] ?? [];
+  if (isset($style_map[$b['name']])) {
+    $asset_handles[] = 'pbt-' . $style_map[$b['name']];
+  }
+  if (!empty($asset_handles)) {
     $args['enqueue_assets'] = function () use ($asset_handles) {
       foreach ($asset_handles as $handle) {
         if (wp_script_is($handle, 'registered')) {

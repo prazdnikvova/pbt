@@ -1,0 +1,121 @@
+.partnership-advantages {
+  padding: 80px 0;
+}
+
+.partnership-advantages__header {
+  max-width: 1180px;
+  margin: 0 auto 72px;
+  text-align: center;
+}
+
+.partnership-advantages__title {
+  margin-bottom: 24px;
+}
+
+.partnership-advantages__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.partnership-advantages-card {
+  position: relative;
+  min-width: 0;
+  padding-top: 36px;
+}
+
+.partnership-advantages-card__icon {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  padding: 14px;
+  border-radius: 16px;
+  background-color: #fff0eb;
+  transform: translateX(-50%);
+}
+
+.partnership-advantages-card__icon img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.partnership-advantages-card__content {
+  display: flex;
+  flex-direction: column;
+  min-height: 196px;
+  padding: 48px 16px 24px;
+  border: 1px solid rgba(106, 122, 137, 0.22);
+  border-radius: 24px;
+  background-color: var(--c-white);
+  text-align: center;
+}
+
+.partnership-advantages-card__title {
+  margin-bottom: 14px;
+  font-size: 1.125rem;
+  line-height: 1.45;
+  color: var(--c-deepblue);
+}
+
+@media (max-width: 1200px) {
+  .partnership-advantages__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 56px 24px;
+  }
+
+}
+@media (max-width: 991px) {
+  .partnership-advantages {
+    padding: 32px 0;
+  }
+
+  .partnership-advantages__header {
+    margin-bottom: 48px;
+  }
+
+  .partnership-advantages__grid {
+    grid-template-columns: 1fr;
+    gap: 52px;
+  }
+
+}
+@media (max-width: 576px) {
+  .partnership-advantages__header {
+    margin-bottom: 40px;
+  }
+
+  .partnership-advantages__title {
+    margin-bottom: 20px;
+  }
+
+  .partnership-advantages-card__icon {
+    width: 64px;
+    height: 64px;
+    padding: 12px;
+    border-radius: 14px;
+  }
+
+  .partnership-advantages-card__icon img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .partnership-advantages-card__content {
+    min-height: 0;
+    padding: 72px 18px 20px;
+    border-radius: 22px;
+  }
+
+  .partnership-advantages-card__title {
+    margin-bottom: 12px;
+  }
+
+}

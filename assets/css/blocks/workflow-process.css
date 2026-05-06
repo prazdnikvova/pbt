@@ -1,0 +1,245 @@
+.workflow-process {
+  padding: 80px 0;
+}
+
+.workflow-process__row {
+  display: grid;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.workflow-process__row--top {
+  grid-template-columns: minmax(284px, 0.9fr) minmax(0, 1.9fr);
+  margin-bottom: 24px;
+}
+
+.workflow-process__row--bottom {
+  grid-template-columns: minmax(284px, 1fr) minmax(0, 1fr);
+}
+
+.workflow-process__intro {
+  max-width: 284px;
+  padding-top: 8px;
+}
+
+.workflow-process__title {
+  margin-bottom: 24px;
+}
+
+.workflow-process__description {
+  margin-bottom: 0;
+  color: var(--c-text);
+}
+
+.workflow-process__stack {
+  display: grid;
+  gap: 24px;
+}
+
+.workflow-process-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 28px;
+  background-color: var(--c-blue-bg);
+  isolation: isolate;
+}
+
+.workflow-process-card--equipment {
+  min-height: 292px;
+}
+
+.workflow-process-card--platform,
+.workflow-process-card--analytics {
+  min-height: 292px;
+}
+
+.workflow-process-card--control {
+  min-height: 608px;
+}
+
+.workflow-process-card__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-width: 270px;
+  padding: 24px;
+}
+
+.workflow-process-card__title {
+  margin-bottom: 14px;
+  color: var(--c-deepblue);
+}
+
+.workflow-process-card__text {
+  margin-bottom: 24px;
+  color: var(--c-text);
+}
+
+.workflow-process-card__step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  min-height: 40px;
+  margin-top: auto;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background-color: #ffe7df;
+  color: var(--c-orange);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.workflow-process-card__media {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 56%;
+  height: 100%;
+  margin: 0;
+  pointer-events: none;
+}
+
+.workflow-process-card__image {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.workflow-process-card--equipment .workflow-process-card__media {
+  width: 48%;
+}
+
+.workflow-process-card--equipment .workflow-process-card__content {
+  max-width: 250px;
+}
+
+.workflow-process-card--platform .workflow-process-card__media,
+.workflow-process-card--analytics .workflow-process-card__media {
+  width: 58%;
+}
+
+.workflow-process-card--control .workflow-process-card__media {
+  width: 82%;
+}
+
+.workflow-process-card--control .workflow-process-card__content {
+  max-width: 100%;
+}
+
+@media (max-width: 1200px) {
+  .workflow-process__row--top {
+    grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1.5fr);
+  }
+
+  .workflow-process__row--bottom {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .workflow-process-card--control {
+    min-height: 560px;
+  }
+
+  .workflow-process-card__content {
+    padding: 24px 20px 20px;
+  }
+
+}
+@media (max-width: 991px) {
+  .workflow-process {
+    padding: 32px 0;
+  }
+
+  .workflow-process__row--top,
+  .workflow-process__row--bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .workflow-process__row--top {
+    margin-bottom: 20px;
+  }
+
+  .workflow-process__intro {
+    max-width: none;
+    padding-top: 0;
+  }
+
+  .workflow-process__stack {
+    gap: 20px;
+  }
+
+  .workflow-process-card--equipment,
+  .workflow-process-card--platform,
+  .workflow-process-card--analytics,
+  .workflow-process-card--control {
+    min-height: 460px;
+  }
+
+  .workflow-process-card__content,
+  .workflow-process-card--equipment .workflow-process-card__content,
+  .workflow-process-card--control .workflow-process-card__content {
+    max-width: none;
+    padding: 24px;
+  }
+
+  .workflow-process-card__media,
+  .workflow-process-card--equipment .workflow-process-card__media,
+  .workflow-process-card--platform .workflow-process-card__media,
+  .workflow-process-card--analytics .workflow-process-card__media,
+  .workflow-process-card--control .workflow-process-card__media {
+    width: 100%;
+    height: 52%;
+  }
+
+  .workflow-process-card__image {
+    right: 0;
+    left: 0;
+    margin: 0 0 0 auto;
+  }
+
+}
+@media (max-width: 576px) {
+  .workflow-process__title {
+    margin-bottom: 20px;
+  }
+
+  .workflow-process-card--equipment,
+  .workflow-process-card--platform,
+  .workflow-process-card--analytics,
+  .workflow-process-card--control {
+    min-height: 458px;
+    border-radius: 24px;
+  }
+
+  .workflow-process-card__content {
+    padding: 22px 20px 18px;
+  }
+
+  .workflow-process-card__text {
+    margin-bottom: 20px;
+  }
+
+  .workflow-process-card__step {
+    min-height: 38px;
+    padding: 8px 16px;
+  }
+
+  .workflow-process-card__media {
+    height: 50%;
+  }
+
+}

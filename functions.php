@@ -168,6 +168,49 @@ function pbt_asset_version( $relative_path ) {
 }
 
 /**
+ * Мапа «ACF-блок → файл блокового CSS» (assets/css/blocks/<файл>.css).
+ * Хендл стилю = 'pbt-' + <файл>. Використовується трьома споживачами:
+ * реєстрація (pbt_register_assets), підключення в head через has_block
+ * (pbt_enqueue_assets) і страховка enqueue_assets у blocks/acf-blocks.php.
+ * Кілька блоків можуть ділити один файл (cta-banner / cta-banner-blue).
+ */
+function pbt_block_style_map() {
+	return array(
+		'additions-systems'       => 'additions-systems',
+		'addons-list'             => 'addons-list',
+		'all-products'            => 'all-products',
+		'automation-solutions'    => 'automation-solutions',
+		'column-2-text-img'       => 'column-2-text-img',
+		'comparison-table'        => 'comparison-table',
+		'cooperation-terms'       => 'cooperation-terms',
+		'cta-banner'              => 'cta-banner',
+		'cta-banner-blue'         => 'cta-banner',
+		'educational-videos'      => 'educational-videos',
+		'featured-solution-hero'  => 'featured-solution-hero',
+		'gallery-pictures-links'  => 'gallery-pictures-links',
+		'hero-about-us'           => 'hero-about-us',
+		'home-hero'               => 'home-hero',
+		'how-we-work'             => 'how-we-work',
+		'integration-steps'       => 'integration-steps',
+		'list-certificates'       => 'list-certificates',
+		'partners-cta-hero'       => 'partners-cta-hero',
+		'partnership-advantages'  => 'partnership-advantages',
+		'problems-section'        => 'problems-section',
+		'product-hero-details'    => 'product-hero-details',
+		'quiz'                    => 'quiz',
+		'results-metrics'         => 'results-metrics',
+		'rows-with-text-pictures' => 'rows-with-text-pictures',
+		'scenarios-grid'          => 'scenarios-grid',
+		'seo-text'                => 'seo-text',
+		'team-section'            => 'team-section',
+		'title-column-list-right' => 'title-column-list-right',
+		'usage-spheres'           => 'usage-spheres',
+		'vertical-tabs'           => 'vertical-tabs',
+		'workflow-process'        => 'workflow-process',
+	);
+}
+
+/**
  * Реєстрація всіх скриптів/стилів теми (на init — доступно і фронту, і редактору).
  * Скрипти блоків НЕ підключаються тут — їх вмикає сам блок через enqueue_assets
  * (див. blocks/acf-blocks.php), тож на сторінку їде лише те, що на ній реально є.
@@ -194,20 +237,43 @@ function pbt_register_assets() {
 	wp_register_script( 'pbt-home-hero', $dir . '/assets/js/script-home-hero.js', array(), pbt_asset_version( '/assets/js/script-home-hero.js' ), $footer );
 	wp_register_script( 'pbt-ecosystem', $dir . '/assets/js/script-ecosystem.js', array(), pbt_asset_version( '/assets/js/script-ecosystem.js' ), $footer );
 	wp_register_script( 'pbt-plans-table', $dir . '/assets/js/script-plans-table.js', array(), pbt_asset_version( '/assets/js/script-plans-table.js' ), $footer );
+
+	// Блокові стилі (assets/css/blocks/*.css) — вмикаються через has_block у head
+	// або страховкою enqueue_assets самого блока (тоді у footer).
+	foreach ( array_unique( pbt_block_style_map() ) as $file ) {
+		$deps = 'product-hero-details' === $file ? array( 'pbt-swiper', 'pbt-glightbox' ) : array();
+		wp_register_style( 'pbt-' . $file, $dir . '/assets/css/blocks/' . $file . '.css', $deps, pbt_asset_version( '/assets/css/blocks/' . $file . '.css' ) );
+	}
+
+	// Стилі сторінки 404 (шаблон, не блок)
+	wp_register_style( 'pbt-404', $dir . '/assets/css/404.css', array(), pbt_asset_version( '/assets/css/404.css' ) );
 }
 add_action( 'init', 'pbt_register_assets' );
 
 function pbt_enqueue_assets() {
 	$dir = get_template_directory_uri();
 
-	// Базові стилі (глобальні)
+	// Базові стилі (глобальні): типографіка, контейнер, крихти, visually-hidden.
+	// Каркас (хедер/футер/попап/CF7) — у кореневому style.css (blankslate-style).
 	wp_enqueue_style( 'style-new', $dir . '/assets/css/style.css', array(), pbt_asset_version( '/assets/css/style.css' ) );
-	wp_enqueue_style( 'style-head-footer-form', $dir . '/assets/css/style-head-footer-form.css', array(), pbt_asset_version( '/assets/css/style-head-footer-form.css' ) );
-	wp_enqueue_style( 'style-page', $dir . '/assets/css/style-page.css', array(), pbt_asset_version( '/assets/css/style-page.css' ) );
-	wp_enqueue_style( 'style-all', $dir . '/assets/css/style-all.css', array(), pbt_asset_version( '/assets/css/style-all.css' ) );
 
-	// Стилі галереї — заздалегідь (у head) на сторінках товарів, щоб уникнути FOUC;
-	// на інших сторінках блок product-hero-details підключить їх сам (у footer).
+	// Блокові стилі — у head для блоків, що реально є в контенті сторінки (без FOUC).
+	// Якщо блок відрендериться поза контентом (шаблон/віджет), його підхопить
+	// страховка enqueue_assets у blocks/acf-blocks.php (стиль поїде у footer).
+	if ( is_singular() ) {
+		foreach ( pbt_block_style_map() as $block => $file ) {
+			if ( has_block( 'acf/' . $block ) ) {
+				wp_enqueue_style( 'pbt-' . $file );
+			}
+		}
+	}
+
+	if ( is_404() ) {
+		wp_enqueue_style( 'pbt-404' );
+	}
+
+	// Стилі галереї — заздалегідь (у head) на сторінках товарів, щоб уникнути FOUC
+	// (дублює deps pbt-product-hero-details — лишаємо як явний намір).
 	if ( is_singular( array( 'products', 'additional-product' ) ) ) {
 		wp_enqueue_style( 'pbt-swiper' );
 		wp_enqueue_style( 'pbt-glightbox' );

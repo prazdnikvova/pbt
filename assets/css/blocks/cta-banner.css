@@ -1,0 +1,226 @@
+.cta-banner {
+  margin: 80px 0;
+}
+
+.cta-banner__inner {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 24px;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #ff5a22 0%, #f24e24 100%);
+  isolation: isolate;
+}
+
+.cta-banner__inner::before,
+.cta-banner__inner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 280px;
+  pointer-events: none;
+  opacity: 0.7;
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: -1;
+}
+
+.cta-banner__inner::before {
+  left: 0;
+  background-position: left top;
+  background-image: url("../../icons/frame-102.svg");
+}
+
+.cta-banner__inner::after {
+  right: 0;
+  background-position: right top;
+  background-image: url("../../icons/frame-103.svg");
+}
+
+.cta-banner__content {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta-banner__title {
+  margin-bottom: 16px;
+  color: var(--c-white);
+}
+
+.cta-banner__text,
+.cta-banner__text p {
+  margin: 0 auto 24px;
+  color: var(--c-white);
+}
+
+.cta-banner__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 234px;
+  min-height: 56px;
+  padding: 16px 24px;
+  border-radius: 24px;
+  background-color: #E8F0F6;
+  color: var(--c-deepblue);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition:
+  background-color 0.2s ease,
+  transform 0.2s ease;
+}
+
+.cta-banner__button:hover {
+  background-color: #cfd7de;
+}
+
+.cta-banner__button:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 1200px) {
+  .cta-banner__inner {
+    padding: 56px 24px;
+    border-radius: 32px;
+  }
+
+  .cta-banner__inner::before,
+  .cta-banner__inner::after {
+    width: 180px;
+    background-size: 150px auto;
+  }
+
+  .cta-banner__content {
+    max-width: 680px;
+  }
+
+  .cta-banner__button {
+    min-width: 280px;
+    min-height: 72px;
+  }
+
+}
+@media (max-width: 767px) {
+  .cta-banner {
+    margin: 32px 0;
+  }
+
+  .cta-banner__inner {
+    padding: 40px 20px;
+    border-radius: 28px;
+  }
+
+  .cta-banner__inner::before,
+  .cta-banner__inner::after {
+    width: 130px;
+    background-size: 120px auto;
+    opacity: 0.18;
+  }
+
+  .cta-banner__title {
+    margin-bottom: 20px;
+  }
+
+  .cta-banner__text {
+    margin-bottom: 28px;
+  }
+
+  .cta-banner__button {
+    width: 100%;
+    min-width: 0;
+    min-height: 72px;
+    padding: 16px 24px;
+  }
+
+}
+@media (max-width: 576px) {
+  .cta-banner__inner::after {
+    display: none;
+  }
+
+}
+.cta-banner--dealers .cta-banner__inner {
+  position: relative;
+  overflow: hidden;
+  background: #AACFDF;
+  isolation: isolate;
+}
+
+.cta-banner--dealers .cta-banner__title {
+  max-width: 560px;
+  margin: 0 auto 24px;
+  color: var(--c-deepblue);
+}
+
+.cta-banner--dealers .cta-banner__text {
+  max-width: 840px;
+  margin: 0 auto 36px;
+}
+
+.cta-banner--dealers .cta-banner__text p {
+  margin-bottom: 12px;
+  color: var(--c-deepblue);
+}
+
+.cta-banner--dealers .cta-banner__text p:last-child {
+  margin-bottom: 0;
+}
+
+.cta-banner--dealers .cta-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.cta-banner--dealers .cta-banner__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 260px;
+  min-height: 80px;
+  padding: 16px 32px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+  background-color 0.2s ease,
+  transform 0.2s ease,
+  color 0.2s ease;
+}
+
+.cta-banner--dealers .cta-banner__button:hover {
+  transform: translateY(-1px);
+}
+
+.cta-banner--dealers .cta-banner__button:active {
+  transform: translateY(0);
+}
+
+.cta-banner--dealers .cta-banner__button--primary {
+  background-color: var(--c-orange);
+  color: var(--c-white);
+}
+
+.cta-banner--dealers .cta-banner__button--primary:hover {
+  background-color: var(--c-orange-h);
+}
+
+.cta-banner--dealers .cta-banner__button--secondary {
+  background-color: #e8eef3;
+  color: var(--c-deepblue);
+}
+
+.cta-banner--dealers .cta-banner__button--secondary:hover {
+  background-color: #dce5ec;
+}

@@ -1,0 +1,271 @@
+.laundry-systems-hero {
+  padding: 80px 0;
+  background-color: #AACFDF;
+}
+
+.laundry-systems-hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.laundry-systems-hero__content {
+  max-width: 720px;
+}
+
+.laundry-systems-hero__title {
+  margin-bottom: 16px;
+  color: var(--c-deepblue);
+}
+
+.laundry-systems-hero__description {
+  margin-bottom: 32px;
+  color: var(--c-deepblue);
+}
+
+.laundry-systems-hero__description p {
+  color: var(--c-deepblue);
+}
+
+.laundry-systems-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.laundry-systems-hero__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 190px;
+  min-height: 56px;
+  padding: 16px 24px;
+  border: 0;
+  border-radius: 30px;
+  font: inherit;
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+  background-color 0.2s ease,
+  transform 0.2s ease,
+  color 0.2s ease;
+}
+
+.laundry-systems-hero__button:hover {
+  transform: translateY(-1px);
+}
+
+.laundry-systems-hero__button:active {
+  transform: translateY(0);
+}
+
+.laundry-systems-hero__button--primary {
+  background-color: var(--c-orange);
+  color: var(--c-white);
+}
+
+.laundry-systems-hero__button--primary:hover {
+  background-color: var(--c-orange-h);
+}
+
+.laundry-systems-hero__button--secondary {
+  background-color: #E7EFF4;
+  color: var(--c-deepblue);
+}
+
+.laundry-systems-hero__button--secondary:hover {
+  background-color: #d9e4eb;
+}
+
+.laundry-systems-hero__visual {
+  position: relative;
+  min-height: 452px;
+}
+
+.laundry-systems-hero__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.laundry-systems-hero__metric {
+  position: absolute;
+  left: 0;
+  bottom: 80px;
+  z-index: 2;
+  min-width: 156px;
+  padding: 16px;
+  border-radius: 8px;
+  background-color: var(--c-white);
+  box-shadow: 0 16px 34px rgba(11, 38, 57, 0.08);
+}
+
+.laundry-systems-hero__metric-label {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--c-deepblue);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.laundry-systems-hero__metric-value {
+  display: block;
+  color: var(--c-orange);
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.laundry-systems-hero__promo {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 2;
+  display: inline-flex;
+  width: 128px;
+  height: 128px;
+  text-decoration: none;
+}
+
+.laundry-systems-hero__promo-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation: laundryPromoSpin 18s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+.laundry-systems-hero__promo:hover .laundry-systems-hero__promo-image,
+.laundry-systems-hero__promo:focus-visible .laundry-systems-hero__promo-image,
+.laundry-systems-hero__promo.is-paused .laundry-systems-hero__promo-image {
+  animation-play-state: paused;
+}
+
+.laundry-systems-hero__promo:focus-visible {
+  outline: 2px solid var(--c-deepblue);
+  outline-offset: 6px;
+  border-radius: 50%;
+}
+
+@keyframes laundryPromoSpin {
+  from {
+  transform: rotate(0deg);
+  }
+  to {
+  transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1400px) {
+  .laundry-systems-hero__inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
+  .laundry-systems-hero__visual {
+    min-height: 450px;
+  }
+
+  .laundry-systems-hero__metric {
+    bottom: 48px;
+  }
+
+}
+@media (max-width: 1200px) {
+  .laundry-systems-hero__button {
+    min-width: 240px;
+  }
+
+  .laundry-systems-hero__visual {
+    min-height: 450px;
+  }
+
+  .laundry-systems-hero__metric {
+    min-width: 100px;
+    padding: 14px;
+  }
+
+  .laundry-systems-hero__metric-value {
+    font-size: 3.5rem;
+  }
+
+  .laundry-systems-hero__promo {
+    width: 136px;
+    height: 136px;
+  }
+
+}
+@media (max-width: 991px) {
+  .laundry-systems-hero {
+    padding: 32px 0;
+  }
+
+  .laundry-systems-hero__inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .laundry-systems-hero__visual {
+    min-height: 0;
+  }
+
+  .laundry-systems-hero__metric {
+    left: 0;
+    bottom: 36px;
+  }
+
+  .laundry-systems-hero__promo {
+    top: 10px;
+    right: 0;
+  }
+
+}
+@media (max-width: 576px) {
+  .laundry-systems-hero__actions {
+    gap: 16px;
+  }
+
+  .laundry-systems-hero__button {
+    width: 100%;
+    min-width: 0;
+    min-height: 72px;
+  }
+
+  .laundry-systems-hero__visual {
+    padding-top: 8px;
+  }
+
+  .laundry-systems-hero__metric {
+    bottom: 10px;
+    min-width: 90px;
+    padding: 9px;
+  }
+
+  .laundry-systems-hero__metric-label {
+    margin-bottom: 14px;
+    font-size: 0.875rem;
+  }
+
+  .laundry-systems-hero__metric-value {
+    font-size: 2.75rem;
+  }
+
+  .laundry-systems-hero__promo {
+    top: 0;
+    right: 0;
+    width: 108px;
+    height: 108px;
+  }
+
+  .laundry-systems-hero__promo-text {
+    font-size: 7px;
+    letter-spacing: 1.2px;
+  }
+
+}

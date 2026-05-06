@@ -1,0 +1,148 @@
+.systems-overview {
+  margin: 80px 0;
+}
+
+.systems-overview__title {
+  text-align: center;
+}
+
+.systems-overview__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.system-card {
+  height: 100%;
+}
+
+.system-card__link {
+  display: grid;
+  padding: 8px;
+  grid-template-columns: minmax(200px, 240px) minmax(0, 1fr);
+  height: 100%;
+  background-color: var(--c-blue-bg);
+  border-radius: 16px;
+  text-decoration: none;
+  overflow: hidden;
+  transition:
+  transform 0.2s ease,
+  box-shadow 0.2s ease,
+  border-color 0.2s ease;
+}
+
+.system-card__link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(11, 38, 57, 0.08);
+  border-color: #dbe4eb;
+}
+
+.system-card__link:focus-visible {
+  outline: 2px solid var(--c-orange);
+  outline-offset: 3px;
+}
+
+.system-card__media {
+  position: relative;
+  min-height: 240px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.system-card__media::before {
+  content: "";
+  position: absolute;
+  right: -25%;
+  bottom: -77%;
+  width: 150%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background-color: #AACFDF;
+}
+
+.system-card__image {
+  position: relative;
+  z-index: 1;
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.system-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 16px;
+}
+
+.system-card__title {
+  color: var(--c-black);
+}
+
+.system-card__button {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 16px;
+  background-color: var(--c-orange);
+  color: var(--c-white);
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.system-card__link:hover .system-card__button,
+.system-card__link:focus-visible .system-card__button {
+  background-color: var(--c-orange-h);
+}
+
+@media (max-width: 1200px) {
+  .systems-overview__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .system-card__link {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+
+}
+@media (max-width: 991px) {
+  .systems-overview {
+    margin: 32px 0;
+  }
+
+}
+@media (max-width: 576px) {
+  .system-card__link {
+    grid-template-columns: 1fr;
+  }
+
+  .system-card__media {
+    min-height: 260px;
+  }
+
+  .system-card__content {
+    padding: 16px 0 0;
+  }
+
+  .system-card__title {
+    margin-bottom: 8px;
+  }
+
+  .system-card__button {
+    width: 100%;
+  }
+
+}

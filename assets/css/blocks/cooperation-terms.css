@@ -1,0 +1,92 @@
+.cooperation-terms {
+  padding: 80px 0;
+  background-color: var(--c-blue-bg);
+}
+
+.cooperation-terms__header {
+  max-width: 1180px;
+  margin-bottom: 48px;
+}
+
+.cooperation-terms__title {
+  margin-bottom: 24px;
+}
+
+.cooperation-terms__description {
+  max-width: 1120px;
+  margin-bottom: 0;
+}
+
+.cooperation-terms__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cooperation-term-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 282px;
+  padding: 36px 32px;
+  border-radius: 28px;
+  background-color: var(--c-white);
+}
+
+.cooperation-term-card__title {
+  margin-bottom: auto;
+  color: var(--c-orange);
+}
+
+.cooperation-term-card__text {
+  max-width: 260px;
+  margin-top: 48px;
+  margin-bottom: 0;
+  color: var(--c-text);
+}
+
+@media (max-width: 1200px) {
+  .cooperation-terms {
+    padding: 32px 0;
+  }
+
+  .cooperation-terms__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cooperation-term-card {
+    min-height: 320px;
+    padding: 32px 24px;
+    border-radius: 24px;
+  }
+
+  .cooperation-term-card__text {
+    max-width: none;
+    margin-top: 40px;
+  }
+
+}
+@media (max-width: 576px) {
+  .cooperation-terms__header {
+    margin-bottom: 32px;
+  }
+
+  .cooperation-terms__title {
+    margin-bottom: 20px;
+  }
+
+  .cooperation-terms__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cooperation-term-card {
+    min-height: 0;
+    padding: 32px 24px;
+    border-radius: 24px;
+  }
+
+  .cooperation-term-card__text {
+    margin-top: 56px;
+  }
+
+}

@@ -1,0 +1,339 @@
+.automation-solutions {
+  padding: 80px 0;
+  background-color: var(--c-white);
+}
+
+.automation-solutions__header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.automation-solutions__header::before,
+.automation-solutions__header::after {
+  content: "";
+  display: block;
+  height: 1px;
+  background-color: rgba(106, 122, 137, 0.24);
+}
+
+.automation-solutions__title {
+  max-width: 410px;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.automation-solutions__grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 24px 22px;
+}
+
+.automation-solution-card {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 8px;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.automation-solution-card__icon,
+.automation-solution-card__content {
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  border-radius: 8px;
+}
+
+.automation-solution-card__icon {
+  justify-content: center;
+  padding: 8px;
+  background-color: var(--c-orange-bg);
+}
+
+.automation-solution-card__icon img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.automation-solution-card__content {
+  padding: 14px 8px;
+  background-color: var(--c-blue-bg);
+}
+
+.automation-solution-card__title {
+  margin-bottom: 0;
+  color: #6A7A89;
+  font-size: 0.75rem;
+  line-height: 1.25;
+  font-weight: 400;
+}
+
+.automation-solution-card--link {
+  transition: transform 0.2s ease;
+}
+
+.automation-solution-card--link:hover {
+  transform: translateY(-2px);
+}
+
+.automation-solution-card--link:focus-visible {
+  outline: 2px solid var(--c-orange);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1400px) {
+  .automation-solutions__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+@media (max-width: 991px) {
+  .automation-solutions {
+    padding: 56px 0;
+  }
+
+  .automation-solutions__header {
+    gap: 28px;
+    margin-bottom: 40px;
+  }
+
+  .automation-solutions__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+@media (max-width: 767px) {
+  .automation-solutions {
+    padding: 40px 0;
+  }
+
+  .automation-solutions__header {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 26px;
+    margin-bottom: 32px;
+  }
+
+  .automation-solutions__header::before,
+  .automation-solutions__header::after {
+    width: 100%;
+  }
+
+  .automation-solutions__title {
+    max-width: 360px;
+  }
+
+  .automation-solutions__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .automation-solution-card {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .automation-solution-card__icon,
+  .automation-solution-card__content {
+    min-height: 128px;
+    border-radius: 18px;
+  }
+
+  .automation-solution-card__icon {
+    padding: 16px;
+  }
+
+  .automation-solution-card__icon img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .automation-solution-card__content {
+    padding: 20px 16px;
+  }
+
+  .automation-solution-card__title {
+    font-size: 1rem;
+  }
+
+}
+@media (max-width: 576px) {
+  .automation-solutions__header {
+    gap: 18px;
+  }
+
+  .automation-solutions__title {
+    max-width: 248px;
+  }
+
+  .automation-solutions__header::before,
+  .automation-solutions__header::after {
+    opacity: 0.9;
+  }
+
+}
+.automation-benefits {
+  padding: 80px 0;
+  background-color: var(--c-blue-bg);
+}
+
+.automation-benefits__top {
+  display: grid;
+  grid-template-columns: minmax(420px, 1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 72px;
+}
+
+.automation-benefits__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.automation-stat {
+  min-height: 140px;
+  padding: 28px 24px;
+  border-radius: 20px;
+  background-color: var(--c-white);
+}
+
+.automation-stat__value {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--c-orange);
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.automation-stat__label {
+  display: block;
+  color: var(--c-text);
+}
+
+.automation-benefits__content {
+  max-width: 660px;
+}
+
+.automation-benefits__title {
+  margin-bottom: 32px;
+}
+
+.automation-benefits__text {
+  margin-bottom: 0;
+}
+
+.automation-benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 48px;
+}
+
+.automation-feature {
+  min-width: 0;
+}
+
+.automation-feature__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  background-color: var(--c-white);
+}
+
+.automation-feature__icon img {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.automation-feature__title {
+  margin-bottom: 16px;
+  color: var(--c-orange);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.automation-feature__text {
+  margin-bottom: 0;
+}
+
+@media (max-width: 1200px) {
+  .automation-benefits {
+    padding: 64px 0;
+  }
+
+  .automation-benefits__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 56px;
+  }
+
+  .automation-benefits__grid {
+    gap: 32px;
+  }
+
+}
+@media (max-width: 991px) {
+  .automation-benefits__top {
+    grid-template-columns: 1fr;
+  }
+
+  .automation-benefits__content {
+    max-width: 720px;
+  }
+
+  .automation-benefits__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+@media (max-width: 576px) {
+  .automation-benefits {
+    padding: 56px 0;
+  }
+
+  .automation-benefits__top {
+    gap: 36px;
+    margin-bottom: 48px;
+  }
+
+  .automation-benefits__stats {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .automation-stat {
+    min-height: 140px;
+    padding: 28px 20px;
+    border-radius: 18px;
+  }
+
+  .automation-stat__value {
+    font-size: 3.5rem;
+  }
+
+  .automation-benefits__title {
+    margin-bottom: 24px;
+  }
+
+  .automation-benefits__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .automation-feature__icon {
+    margin-bottom: 20px;
+  }
+
+}

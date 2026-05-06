@@ -1,0 +1,358 @@
+.how-we-work {
+  padding: 80px 0;
+}
+
+.how-we-work__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  grid-template-areas:
+  "intro card1"
+  "card2 card4"
+  "card3 card4";
+  gap: 20px 22px;
+  align-items: start;
+}
+
+.how-we-work__intro {
+  grid-area: intro;
+  max-width: 296px;
+  padding-top: 4px;
+}
+
+.how-we-work__title {
+  max-width: 240px;
+  margin-bottom: 24px;
+}
+
+.how-we-work__description,
+.how-we-work-card__text {
+  color: #7a8ea2;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.how-we-work__description p,
+.how-we-work-card__text p {
+  margin-bottom: 0;
+}
+
+.how-we-work-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  min-height: 258px;
+  padding: 28px 28px 0;
+  border-radius: 30px;
+  background-color: var(--c-blue-bg);
+}
+
+.how-we-work-card--1 {
+  grid-area: card1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 38%);
+  column-gap: 20px;
+  min-height: 252px;
+  padding: 26px 28px 0 36px;
+}
+
+.how-we-work-card--2 {
+  grid-area: card2;
+}
+
+.how-we-work-card--3 {
+  grid-area: card3;
+}
+
+.how-we-work-card--4 {
+  grid-area: card4;
+  min-height: 536px;
+}
+
+.how-we-work-card__content {
+  position: relative;
+  z-index: 2;
+  max-width: 360px;
+}
+
+.how-we-work-card__title {
+  margin-bottom: 16px;
+  font-size: clamp(2rem, 1.45rem + 1vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.how-we-work-card__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 24px;
+  margin-bottom: 0;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background-color: var(--c-orange-bg);
+  color: var(--c-orange);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.how-we-work-card__media {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  min-height: 188px;
+  margin-top: 24px;
+}
+
+.how-we-work-card__shape {
+  position: absolute;
+  right: -72px;
+  bottom: -86px;
+  width: min(72%, 360px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background-color: var(--c-orange);
+  z-index: 1;
+}
+
+.how-we-work-card__image {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  max-width: 352px;
+  height: auto;
+  object-fit: contain;
+  object-position: bottom right;
+}
+
+.how-we-work-card--1 .how-we-work-card__content {
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  padding-bottom: 28px;
+}
+
+.how-we-work-card--1 .how-we-work-card__media {
+  min-height: 100%;
+  margin-top: 0;
+}
+
+.how-we-work-card--1 .how-we-work-card__shape {
+  right: -78px;
+  bottom: -126px;
+  width: min(88%, 360px);
+}
+
+.how-we-work-card--1 .how-we-work-card__image {
+  max-width: 312px;
+}
+
+.how-we-work-card--2 .how-we-work-card__image,
+.how-we-work-card--3 .how-we-work-card__image {
+  margin: 0 auto;
+}
+
+.how-we-work-card--2 .how-we-work-card__image {
+  max-width: 332px;
+}
+
+.how-we-work-card--3 .how-we-work-card__image {
+  max-width: 292px;
+}
+
+.how-we-work-card--4 .how-we-work-card__content {
+  max-width: 420px;
+}
+
+.how-we-work-card--4 .how-we-work-card__media {
+  min-height: 320px;
+}
+
+.how-we-work-card--4 .how-we-work-card__shape {
+  right: -98px;
+  bottom: -118px;
+  width: min(90%, 470px);
+}
+
+.how-we-work-card--4 .how-we-work-card__image {
+  max-width: 470px;
+}
+
+@media (max-width: 1399px) {
+  .how-we-work__grid {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    gap: 18px;
+  }
+
+  .how-we-work-card {
+    border-radius: 28px;
+  }
+
+  .how-we-work-card__title {
+    font-size: clamp(1.75rem, 1.35rem + 0.9vw, 2.25rem);
+  }
+
+  .how-we-work-card__badge {
+    font-size: 1.25rem;
+  }
+
+}
+@media (max-width: 1199px) {
+  .how-we-work {
+    padding: 64px 0;
+  }
+
+  .how-we-work__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+    "intro intro"
+    "card1 card1"
+    "card2 card4"
+    "card3 card4";
+  }
+
+  .how-we-work__intro {
+    max-width: 640px;
+    padding-top: 0;
+  }
+
+  .how-we-work__title {
+    max-width: 320px;
+    margin-bottom: 20px;
+  }
+
+  .how-we-work-card {
+    min-height: 244px;
+    padding: 24px 24px 0;
+  }
+
+  .how-we-work-card--1 {
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 34%);
+    min-height: 236px;
+    padding-left: 28px;
+  }
+
+  .how-we-work-card--4 {
+    min-height: 504px;
+  }
+
+}
+@media (max-width: 991px) {
+  .how-we-work {
+    padding: 48px 0;
+  }
+
+  .how-we-work__description,
+  .how-we-work-card__text {
+    font-size: 1rem;
+  }
+
+  .how-we-work-card__title {
+    font-size: clamp(1.75rem, 1.4rem + 1vw, 2.125rem);
+  }
+
+  .how-we-work-card__badge {
+    min-height: 42px;
+    margin-top: 20px;
+    padding: 8px 16px;
+    font-size: 1.125rem;
+  }
+
+}
+@media (max-width: 767px) {
+  .how-we-work {
+    padding: 32px 0;
+  }
+
+  .how-we-work__grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+    "intro"
+    "card1"
+    "card2"
+    "card3"
+    "card4";
+    gap: 22px;
+  }
+
+  .how-we-work__intro,
+  .how-we-work__title {
+    max-width: none;
+  }
+
+  .how-we-work__title {
+    margin-bottom: 18px;
+  }
+
+  .how-we-work-card,
+  .how-we-work-card--1,
+  .how-we-work-card--4 {
+    display: flex;
+    grid-template-columns: none;
+    min-height: 456px;
+    padding: 22px 22px 0;
+    border-radius: 24px;
+  }
+
+  .how-we-work-card__content,
+  .how-we-work-card--4 .how-we-work-card__content {
+    max-width: none;
+  }
+
+  .how-we-work-card__title {
+    margin-bottom: 14px;
+    font-size: clamp(1.875rem, 1.55rem + 1.2vw, 2.25rem);
+  }
+
+  .how-we-work-card__media,
+  .how-we-work-card--1 .how-we-work-card__media,
+  .how-we-work-card--4 .how-we-work-card__media {
+    min-height: 212px;
+    margin-top: 18px;
+  }
+
+  .how-we-work-card__shape,
+  .how-we-work-card--1 .how-we-work-card__shape,
+  .how-we-work-card--4 .how-we-work-card__shape {
+    right: -34px;
+    bottom: -74px;
+    width: min(92%, 320px);
+  }
+
+  .how-we-work-card__image,
+  .how-we-work-card--1 .how-we-work-card__image,
+  .how-we-work-card--2 .how-we-work-card__image,
+  .how-we-work-card--3 .how-we-work-card__image,
+  .how-we-work-card--4 .how-we-work-card__image {
+    max-width: 100%;
+  }
+
+}
+@media (max-width: 576px) {
+  .how-we-work-card,
+  .how-we-work-card--1,
+  .how-we-work-card--4 {
+    min-height: 404px;
+    padding: 20px 20px 0;
+  }
+
+  .how-we-work-card__title {
+    font-size: 1.875rem;
+  }
+
+  .how-we-work-card__badge {
+    min-height: 38px;
+    padding: 8px 14px;
+    font-size: 1rem;
+  }
+
+  .how-we-work-card__media,
+  .how-we-work-card--1 .how-we-work-card__media,
+  .how-we-work-card--4 .how-we-work-card__media {
+    min-height: 184px;
+  }
+
+}
