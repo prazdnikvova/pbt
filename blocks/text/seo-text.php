@@ -1,28 +1,32 @@
 <?php
 $title = get_field('nazva')   ?? '';
 $description = get_field('tekst')   ?? '';
+// Унікальні id на випадок кількох блоків seo-text на одній сторінці
+$uid = isset($block['id']) ? $block['id'] : uniqid('seo');
+$text_id = 'seo-text-' . $uid;
+$title_id = 'seo-title-' . $uid;
 ?>
 
-<section class="seo-block" aria-labelledby="seo-title">
+<section class="seo-block"<?php if ($title) : ?> aria-labelledby="<?php echo esc_attr($title_id); ?>"<?php endif; ?>>
   <div class="container">
     <article class="seo-block__inner">
       <?php if ($title) : ?>
         <header class="seo-block__header">
-          <h2 id="seo-title" class="seo-block__title">
+          <h2 id="<?php echo esc_attr($title_id); ?>" class="seo-block__title">
             <?php echo esc_html($title); ?>
           </h2>
         </header>
       <?php endif; ?>
       <?php if ($description) : ?>
         <div class="seo-block__content text-block">
-          <div class="seo-block__text seo-text-container" id="seo-text">
+          <div class="seo-block__text seo-text-container" id="<?php echo esc_attr($text_id); ?>">
             <?php echo $description; ?>
           </div>
           <button
             class="seo-block__button read-more-btn"
             type="button"
             aria-expanded="false"
-            aria-controls="seo-text"
+            aria-controls="<?php echo esc_attr($text_id); ?>"
           >
             Читати більше
           </button>
