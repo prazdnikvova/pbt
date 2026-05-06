@@ -22,10 +22,36 @@ register_nav_menus( array( 'main-menu' => esc_html__( 'Main Menu', 'pbt' ) ) );
 }
 add_action( 'wp_enqueue_scripts', 'blankslate_enqueue' );
 function blankslate_enqueue() {
+// Шрифт Mulish окремим <link> (був @import у CSS — вантажився ПОСЛІДОВНО
+// після theme.css; тепер браузер відкриває з'єднання паралельно, і йому
+// допомагає preconnect нижче). ver=null — зовнішній URL, не версіонуємо.
+wp_enqueue_style( 'pbt-fonts', 'https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap', array(), null );
 // Каркас теми (reset, база, хедер/футер/попап/CF7) — колишній вміст кореневого
 // style.css, який тепер тримає лише шапку теми. Позиція в черзі та сама,
 // що була в blankslate-style — каскад збережено.
 wp_enqueue_style( 'pbt-theme', get_template_directory_uri() . '/assets/css/theme.css', array(), pbt_asset_version( '/assets/css/theme.css' ) );
+}
+
+/**
+ * Resource hints: preconnect до фонтових доменів (критичні для рендера),
+ * dns-prefetch до решти зовнішніх (reCAPTCHA, Clarity — вантажаться пізно).
+ */
+add_filter( 'wp_resource_hints', 'pbt_resource_hints', 10, 2 );
+function pbt_resource_hints( $urls, $relation_type ) {
+	if ( 'preconnect' === $relation_type ) {
+		$urls[] = array( 'href' => 'https://fonts.googleapis.com' );
+		$urls[] = array(
+			'href'        => 'https://fonts.gstatic.com',
+			'crossorigin' => 'anonymous', // шрифти тягнуться в CORS-режимі
+		);
+	}
+	if ( 'dns-prefetch' === $relation_type ) {
+		$urls[] = 'https://www.google.com';
+		$urls[] = 'https://www.gstatic.com';
+		$urls[] = 'https://scripts.clarity.ms';
+		$urls[] = 'https://www.clarity.ms';
+	}
+	return $urls;
 }
 add_action( 'wp_footer', 'blankslate_footer' );
 function blankslate_footer() {
